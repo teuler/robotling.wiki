@@ -12,7 +12,7 @@ There are many robot boards out there, simple as well as complex ones. Here, the
 
 Here, it is shown "hijacking" a [HexBug](https://www.hexbug.com/) toy spider:
 
-![](https://github.com/teuler/robotling/blob/master/pictures/2018-10-28_1_sm.png)  
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4510_sm.png)  
 
 ## Content
 
