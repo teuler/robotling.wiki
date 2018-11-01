@@ -8,7 +8,7 @@ Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgend
 
 * Einfache PCB-Platine, die ohne viel Löterfahrung zusammengebaut werden kann
 * Viele Erweiterungsmöglichkeiten
-* Flexibilität in der Mikroprozessorwahl durch Kompatibilität mit dem [Adafruit "feather"]https://www.adafruit.com/feather)-Format
+* Flexibilität in der Mikroprozessorwahl durch Kompatibilität mit dem [Adafruit "feather"](https://www.adafruit.com/feather)-Format
 * [(Micro)Python](https://micropython.org/) als Programmiersprache
 * Unterstützung für WiFi, bluetooh (z.B. für Anbindung ans Netz)
 * Offene Software und Hardware
