@@ -6,7 +6,7 @@
 * 1x Anschluss für einen [NeoPixel](https://www.adafruit.com/category/168).
 * 1x **freier I2C-Anschluss** mit 1x digital I/O, 5V- und 3.3V-Spannungsversorgung
 * 1x I2C-Sockel für ein [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html)-Modul mit einem Neigungskompensierten Kompass.
-* 1x I2C-Sockel für ein Sensormodul der [FLORA-Reihe](https://www.adafruit.com/category/839).
+* 1x I2C-Sockel für ein Sensormodul der Adafruit [FLORA](https://www.adafruit.com/category/839)-Reihe.
 * 2x Anschlüsse für **Gleichstrommotoren**, über ein Pololu [DRV8835](https://www.pololu.com/product/2135)-Modul mit  1.2A pro Kanal. Das Board kann optional für "current-sensing" ausgerüstet werden, so dass festgestellt werden kann, ob die Motoren z.B. bloockieren.
 * WiFi und/oder Bluetooth je nach verwendeter "feather" und MicroPython-Distribution
 * Unterstützt [**MicroPython**](https://micropython.org/)
@@ -33,12 +33,12 @@ Anschluss | Beschreibung | MicroPython
 --- | --- | ---
 **J2** | Wählt aus, ob GPIO32/A7 (ESP32) am I2C-Anschluss oder am DIO-Anschluss (als Kanal #3) zur Verfügung steht |
 **J3** | Sockel für ein [5V Step-Up-Spannungsregler](https://www.pololu.com/product/2562)-Modul, mit dem alle 5V-Funktionen des Boards versorgt werden. |
-**J4** | Wenn gesetzt, ist GPIO16 (ESP32) mit dem Shutdown-Pin (`shdn`) des 5V Step-Up-Spannungsreglers (J3) verbunden und ermöglicht dem Mikroprozessor die 5V-Geräte auszuschalten. | `RBL_5V_ENAB` pin
+**J4** | Wenn gesetzt, ist GPIO16 (ESP32) mit dem Shutdown-Pin (`shdn`) des 5V Step-Up-Spannungsreglers (J3) verbunden und ermöglicht dem Mikroprozessor die 5V-Geräte auszuschalten. | `RBL_5V_ENAB` Pin
 **J7** | Sockel für das Neigungskompensierte Kompass-Modul [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html). |
-**LSM303** | Connectors for accelerometer/magnetometer [LSM303](https://www.adafruit.com/product/1247) or other I2C/pin-compatible sensor boards from the [Adafruit FLORA series](https://www.adafruit.com/category/839).
-**LiPo** | JST-type Connector for a LiPo, for connector polarity and recommended batteries, see instructions [here](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) |  |
-**I2C** | General purpose I2C connector w/ 5V, digital I/O pin (see also J4), SDA, SCL, 3.3V and ground | `RBL_SCL`, `RBL_SDA` pins
-**NP** | Connector for NeoPixel w/ WS2812 controller (5V, ground, data). **Note that version v1.0 of the board uses pin 33 for the data line, which is not compatible with the Micropython `NeoPixel` class. On v1.0 boards, connect the NeoPixel to DIO #3.** | `RBL_NEOPIX` pin
-**Motors** | Connector for two DC motors (MA, MB) with up to 1.2A per channel | `RBL_A_ENAB`, `RBL_A_PHASE`, `RBL_B_ENAB`, `RBL_B_PHASE` pins
-**Analog-In** | Connector with 8 A/D input channels, each with 5V and ground. **Note that if current sensing is used, channels 6,7 are not available.** | 
-**DIO** | Connector with 4 digital I/O channels, each with 5V and ground | 
+**LSM303** | Sockel für das accelerometer/magnetometer-Modul [LSM303](https://www.adafruit.com/product/1247) oder andere Pin-kompatible Module der Adafruit [FLORA](https://www.adafruit.com/category/839)-Reihe.
+**LiPo** | JST-Anschluss für einen LiPo-Akku. Für Informationen zu Polung und passenden Akkus, siehe [hier](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) |  |
+**I2C** | I2C-Anschluss mit 5V- und 3.3V-Spannung und einem digitale I/O-Pin (siehe auch J4) | `RBL_SCL`, `RBL_SDA` Pins
+**NP** | Anschluss für NeoPixel w/ WS2812-Chip (5V, ground, data). **Bitte beachten, dass die Version 1.0 der Platine den Pin #33 verwendet, welcher inkompatiber zur  Micropython-Klasse `NeoPixel` ist. Daher können auf diesem Board Neopixel nur über den DIO-Anschluss verbunden werden, z.B. DIO Kanal #3.** | `RBL_NEOPIX` Pin
+**Motors** | Anschlüsse für zwei Gleichstrommotoren (MA, MB) mit bis zu 1.2A pro Kanal. **Bitte beachten, dass hier natürlich auch Spannungswandler und Akku entsprechend dimensioniert sein müssen.** | `RBL_A_ENAB`, `RBL_A_PHASE`, `RBL_B_ENAB`, `RBL_B_PHASE` Pins
+**Analog-In** | Anschlüsse für 8 A/D-Eingänge mit 12-bit Auflösung. Jeder Anschluß mit 5V-Spannungsversorgung. **Bitte beachten, dass wenn "current sensing" verwendet wird, die Kanäle #6 und #7 nicht extern verfügbar sind.** | 
+**DIO** | 4 digitale I/O-Anschlüsse, jeder mit 5V-Spannungsversorgung | 
