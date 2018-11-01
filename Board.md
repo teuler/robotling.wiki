@@ -16,27 +16,25 @@
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/board_1_2_sm.png)  
 
-* 1.0 - First release.
-* 1.1 - Changes:
-  * NeoPixel connector at pin #15
-  * In DIO connector, pins for 5V and GND exchanged to allow standard servo connectors to fit.
+* 1.0 - Prototyp.
+* 1.1 - Änderungen:
+  * NeoPixel-Anschluss an Pin #15
+  * Pins für 5V und GND im digital I/O (DIO)-Anschluss vertauscht, folgt nun der Buchsenbelegung bei Standard-Servos.
 
-* 1.2 - Changes:
-  * Additional connector (J7) for alternative tilt-compensated compass module 
+* 1.2 - Änderungen:
+  * Weiterer Sockel (J7) für das Neigungskompensierte Kompass-Modul 
     [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html).
-  * Optional current-sensing for the two motor channels to detect stall and high load. Two of the A/D channels (6,7) 
-    are used for this (selectable via jumper).
-  * No wires below LSM303 connector.
-  * Shuffled connectors around to make more room w/o having to resize the board, e.g. NeoPixel connector is now next to the digital I/O connector.
+  * Möglichkeit des "current-sensing" für die beiden Gleichstrommotoren über die A/D-Kanäle #6 und #7.
+  * Anschlüsse wurden umsortiert um mehr Platz auf der Platine zu schaffen.
 
-### Connections
+### Anschlüsse und Jumper
 
-Connector | Description | MicroPython
+Anschluss | Beschreibung | MicroPython
 --- | --- | ---
-**J2** | Redirect via jumper GPIO32/A7 (ESP32) either to general purpose I2C connector or to the DIO connector (channel 3) |
-**J3** | Connector for a [5V Step-Up voltage regulator](https://www.pololu.com/product/2562) breakout board to supply all 5V onboard and connected devices from the battery. |
-**J4** | When jumper is set, GPIO16 (ESP32) is connected to the shutdown (`shdn`) pin of the 5V Step-Up voltage regulator at **J3**, allowing the microprocessor to power-down the 5V board devices. | `RBL_5V_ENAB` pin
-**J7** | Connector for tilt-compensated compass module [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html) |
+**J2** | Wählt aus, ob GPIO32/A7 (ESP32) am I2C-Anschluss oder am DIO-Anschluss (als Kanal #3) zur Verfügung steht |
+**J3** | Sockel für ein [5V Step-Up-Spannungsregler](https://www.pololu.com/product/2562)-Modul, mit dem alle 5V-Funktionen des Boards versorgt werden. |
+**J4** | Wenn gesetzt, ist GPIO16 (ESP32) mit dem Shutdown-Pin (`shdn`) des 5V Step-Up-Spannungsreglers (J3) verbunden und ermöglicht dem Mikroprozessor die 5V-Geräte auszuschalten. | `RBL_5V_ENAB` pin
+**J7** | Sockel für das Neigungskompensierte Kompass-Modul [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html). |
 **LSM303** | Connectors for accelerometer/magnetometer [LSM303](https://www.adafruit.com/product/1247) or other I2C/pin-compatible sensor boards from the [Adafruit FLORA series](https://www.adafruit.com/category/839).
 **LiPo** | JST-type Connector for a LiPo, for connector polarity and recommended batteries, see instructions [here](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) |  |
 **I2C** | General purpose I2C connector w/ 5V, digital I/O pin (see also J4), SDA, SCL, 3.3V and ground | `RBL_SCL`, `RBL_SDA` pins
