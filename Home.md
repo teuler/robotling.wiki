@@ -1,20 +1,19 @@
-## What is "robotling"?
+## Was ist "robotling"?
 
-"robotling" is a simple circuit board to control small robots, for instance, for educational purpose. 
-There are many robot boards out there, simple as well as complex ones. Here, the emphasis was on the following aspects:
+"robotling" ist eine kleine Platine, die alles enthält, um kleine Roboter zu steuern. Es gibt bereits viele derartige Platinen - einfachere und kompliziertere - und daher sollte man meinen, dass es keinen Bedarf für weitere solcher Platinen gibt. Wenn man jedoch ein konkretes Projekt im Auge hat und möglichst wenige Kompromisse eingehen will, ist der Entwurf eines eigenen Konzepts ein spannender Weg. Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgende Eigenschaften auszeichnet:
 
-* Simple PCB board that can be easily assembled with little soldering experience  
-* Lots of connectors for extentions
-* Flexible microcontroller hardware; compatible to the [Adafruit feather](https://www.adafruit.com/feather) format.
-* [(Micro)Python](https://micropython.org/) as the main programming language
-* Wireless communication support e.g for telemetry, control via a web interface, etc. 
-* Open source and open hardware
+* Einfache PCB-Platine, die ohne viel Löterfahrung zusammengebaut werden kann
+* Viele Erweiterungsmöglichkeiten
+* Flexibilität in der Mikroprozessorwahl durch Kompatibilität mit dem [Adafruit "feather"]https://www.adafruit.com/feather)-Format
+* [(Micro)Python](https://micropython.org/) als Programmiersprache
+* Unterstützung für WiFi, bluetooh (z.B. für Anbindung ans Netz)
+* Offene Software und Hardware
 
-Here, it is shown "hijacking" a [HexBug](https://www.hexbug.com/) toy spider:
+Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) "übernimmt:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4510_sm.png)  
 
-## Content
+## Inhaltsverzeichnis
 
 1. [Board](https://github.com/teuler/robotling/wiki/Board)  
-2. [Assembly](https://github.com/teuler/robotling/wiki/Assemby)  
+2. [Zusammenbau](https://github.com/teuler/robotling/wiki/Assemby)  
