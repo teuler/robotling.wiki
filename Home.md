@@ -1,6 +1,10 @@
 ## Was ist "robotling"?
 
-"robotling" ist eine kleine Platine, die alles enthält, um kleine Roboter zu steuern. Es gibt bereits viele derartige Platinen - einfachere und kompliziertere - und daher sollte man meinen, dass es keinen Bedarf für weitere solcher Platinen gibt. Wenn man jedoch ein konkretes Projekt im Auge hat und möglichst wenige Kompromisse eingehen will, ist der Entwurf eines eigenen Konzepts ein spannender Weg. Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgende Eigenschaften auszeichnet:
+"robotling" ist eine kleine Platine, die alles enthält, um kleine Roboter zu steuern. 
+
+Es gibt bereits viele derartige Platinen - einfachere und kompliziertere - und daher sollte man meinen, dass es keinen Bedarf für weitere solcher Platinen gibt. Wenn man jedoch ein konkretes Projekt im Auge hat und möglichst wenige Kompromisse eingehen will, ist der Entwurf einer eigenen Platine ein spannender Weg. 
+
+Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgende Eigenschaften auszeichnet:
 
 * Einfache PCB-Platine, die ohne viel Löterfahrung zusammengebaut werden kann
 * Viele Erweiterungsmöglichkeiten
