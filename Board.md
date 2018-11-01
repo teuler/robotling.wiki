@@ -38,9 +38,7 @@ Anschluss | Beschreibung | MicroPython
 **LSM303** | Sockel für das accelerometer/magnetometer-Modul [LSM303](https://www.adafruit.com/product/1247) oder andere Pin-kompatible Module der Adafruit [FLORA](https://www.adafruit.com/category/839)-Reihe.
 **LiPo** | JST-Anschluss für einen LiPo-Akku. Für Informationen zu Polung und passenden Akkus, siehe [hier](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) |  |
 **I2C** | I2C-Anschluss mit 5V- und 3.3V-Spannung und einem digitale I/O-Pin (siehe auch J4) | `RBL_SCL`, `RBL_SDA` Pins
-**NP** | Anschluss für NeoPixel w/ WS2812-Chip (5V, ground, data). 
-
-**Bitte beachten, dass die Version 1.0 der Platine den Pin #33 verwendet, welcher inkompatiber zur  Micropython-Klasse `NeoPixel` ist. Daher können auf diesem Board Neopixel nur über den DIO-Anschluss verbunden werden, z.B. DIO Kanal #3.** | `RBL_NEOPIX` Pin
+**NP** | Anschluss für NeoPixel w/ WS2812-Chip (5V, ground, data). <br/> **Bitte beachten, dass die Version 1.0 der Platine den Pin #33 verwendet, welcher inkompatiber zur  Micropython-Klasse `NeoPixel` ist. Daher können auf diesem Board Neopixel nur über den DIO-Anschluss verbunden werden, z.B. DIO Kanal #3.** | `RBL_NEOPIX` Pin
 **Motors** | Anschlüsse für zwei Gleichstrommotoren (MA, MB) mit bis zu 1.2A pro Kanal. **Bitte beachten, dass hier natürlich auch Spannungswandler und Akku entsprechend dimensioniert sein müssen.** | `RBL_A_ENAB`, `RBL_A_PHASE`, `RBL_B_ENAB`, `RBL_B_PHASE` Pins
 **Analog-In** | Anschlüsse für 8 A/D-Eingänge mit 12-bit Auflösung. Jeder Anschluß mit 5V-Spannungsversorgung. **Bitte beachten, dass wenn "current sensing" verwendet wird, die Kanäle #6 und #7 nicht extern verfügbar sind.** | 
 **DIO** | 4 digitale I/O-Anschlüsse, jeder mit 5V-Spannungsversorgung | 
