@@ -1,19 +1,18 @@
 ## Features
 
-* Socket for a **microcontroller board** of the [Adafruit feather](https://www.adafruit.com/feather) family; currently tested with the [HUZZAH32 feather](https://www.adafruit.com/product/3619) but other feather boards may also work.
-* 4x 5V-safe **digital I/O**, each with 5V-power (e.g. for hobby servos).
-* 8x 5V-safe 12-bit **analog A/D inputs**.
-* 1x dedicated NeoPixel connector.
-* 1x **I2C general purpose connector** with 1x digital I/O line, 5V, 3V3 power
-* 1x I2C connector for tilt-compensated compass module [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html).
-* 1x connector for I2C sensors of the [Adafruit FLORA series](https://www.adafruit.com/category/839).
-* 2x **DC motor connector** using the [Pololu DRV8835 dual motor driver module](https://www.pololu.com/product/2135) with 1.2A per channel; optional **current-sensing** to detect stall/high load
-* **LiPo-powered**, with charger (on feather)
-* Wireless communication support possible (**WiFi, Bluetooth**), depending on feather and MicroPython distribution used
-* Runs [**MicroPython**](https://micropython.org/)
+* Sockel für eine **Mikroprozessor-Board** der Adafruit "feather"](https://www.adafruit.com/feather)-Familie; derzeit getestet mit dem [HUZZAH32 feather](https://www.adafruit.com/product/3619)-Board, aber andere "feather"-Boards sollten mit leichten Anpassungen an der Software auch funktionieren.
+* 4x 5V-sichere **digitale I/O-Anschlüsse**, jeder mit 5V-Spannungsversorgung (z.B. für Hobby-Servos).
+* 8x 5V-sichere 12-bit **analog A/D-Eingänge**.
+* 1x Anschluss für einen [NeoPixel](https://www.adafruit.com/category/168).
+* 1x **freier I2C-Anschluss** mit 1x digital I/O, 5V- und 3.3V-Spannungsversorgung
+* 1x I2C-Sockel für ein [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html)-Modul mit einem Neigungskompensierten Kompass.
+* 1x I2C-Sockel für ein Sensormodul der [FLORA-Reihe](https://www.adafruit.com/category/839).
+* 2x Anschlüsse für **Gleichstrommotoren**, über ein Pololu [DRV8835](https://www.pololu.com/product/2135)-Modul mit  1.2A pro Kanal. Das Board kann optional für "current-sensing" ausgerüstet werden, so dass festgestellt werden kann, ob die Motoren z.B. bloockieren.
+* WiFi und/oder Bluetooth je nach verwendeter "feather" und MicroPython-Distribution
+* Unterstützt [**MicroPython**](https://micropython.org/)
 
 ## Board 
-### Versions
+### Versionen
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/board_1_2_sm.png)  
 
