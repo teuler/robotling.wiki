@@ -18,10 +18,12 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    
 3. Die aktuelle Version von Micropython für den ESP32 findet man [hier](https://micropython.org/download/#esp32).
   
-4. Nun muss der ESP32 über ein USB-Kabel an den PC angeschlossen und die ID der Schnittstelle (e.g. COM5) bestimmt werden (Windows-Gerätemanager).
+4. Nun muss der ESP32 über ein USB-Kabel an den PC angeschlossen und die ID der Schnittstelle (e.g. COM5) 
+   bestimmt werden (Windows-Gerätemanager).
 
-5. Mit den folgenden Befehlen wird der ESP zunächst komplett gelöscht und dann die MicroPython-Software übertragen. 
-   Dafür müssen `<xx>` durch dem Namen der unter 4) bestimmten Schnittstelle und `<yyy>` durch den Namen (inkl. Pfad, wenn nötig) der Micropython-Software ersetzt werden.
+5. In einer Powershell, wird der ESP32 mit den folgenden Befehlen zunächst komplett gelöscht und dann die 
+   MicroPython-Software übertragen. Dafür müssen `<xx>` durch dem Namen der unter 4) bestimmten Schnittstelle und 
+   `<yyy>` durch den Namen (inkl. Pfad, wenn nötig) der Micropython-Software ersetzt werden. 
    ```
    python -m esptool --port COM<xx> erase_flash
    python -m esptool --port COM<xx> --baud 460800 write_flash --flash_mode dio --flash_size=detect 0x1000 <yyy>.bin
@@ -29,14 +31,13 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    python esptool.py --chip esp32 --port COM<xx> write_flash -z 0x1000 <yyy>.bin
    ```
    
-6. Now you should be ready to go. Start a terminal program (e.g. PuTTY) and 
-   connect to the COM port (at 115200 BAUD). You should see the chevrons 
-   (`>>>`) of the [REPL prompt](https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/repl.html),
-   indicating that the device is ready. Try something like 
-   `print("Hello")` to see if the device responds.
+6. Der ESP32 sollte nun bereit sein. Das testet man am besten gleich mit einem Terminal-Programm (e.g. PuTTY), das
+   man mit der oben bestimmten Schnittstelle (z.B. COM6, mit 115200 BAUD) verbindet. Das Erscheinen der MicroPython-
+   Eingabeaufforderung (`>>>`) zeigt an, dass der ESP32 bereit ist. Mit Hilfe dieses sogenannten "REPL prompts" 
+   (["Read Evaluate Print Loop"](https://docs.micropython.org/en/latest/wipy/tutorial/repl.html) kann man mit Python 
+   auf dem ESP32 interagieren. 
    
-
-8. In a powershell (or bash), use the tool `ampy` (in a powershell or bash)
+7. In a powershell (or bash), use the tool `ampy` (in a powershell or bash)
    to manipulate files on the ESP32. See https://github.com/adafruit/ampy for details.
    For example, copy a python file to the flash of the ESP32 using:
    ```
