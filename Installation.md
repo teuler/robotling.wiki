@@ -8,7 +8,7 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
 
 1. Zunächst muss der [USB-Serial-Treibers für den ESP32](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) installiert und anschließend der PC neu gestartet werden.  
     
-2. In einer Poweshell müssen mit dem aktuellen `pip` folgende Werkzeuge installiert werden:
+2. Von der Kommandozeile (z.B. Powershell) aus müssen mit dem aktuellen `pip` folgende Werkzeuge installiert werden:
    ```
    python -m pip install --upgrade pip
    pip install msgpack
@@ -21,7 +21,7 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
 4. Nun muss der ESP32 über ein USB-Kabel an den PC angeschlossen und der Name der Schnittstelle (e.g. COM5) 
    bestimmt werden (Windows-Gerätemanager).
 
-5. In einer Powershell wird der ESP32 mit den folgenden Befehlen zunächst komplett gelöscht und dann die 
+5. Von der Kommandozeile (z.B. Powershell) aus wird der ESP32 mit den folgenden Befehlen zunächst komplett gelöscht und dann die 
    MicroPython-Software übertragen. Dafür ersetzt man `<xx>` durch dem Namen der unter 4) bestimmten Schnittstelle und 
    `<yyy>` durch den Namen (inkl. Pfad, wenn nötig) der Micropython-Software. 
    ```
@@ -39,7 +39,7 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    
 ## Interaktion mit MicroPython
 
-### ... mittels `ampy` und der Powershell
+### ... über die Kommandozeile mit `ampy`
 
 Adafruit's [`ampy`](https://github.com/adafruit/ampy)-Software erlaubt, Dateien auf den ESP32 zu laden, die geladenen Dateien aufzulisten und Programme dort auszuführen. Um z.B. eine Python-Datei in den FLASH-Speicher des Mikroprozessors zu schreiben, reicht folgender Befehl:
    ```
