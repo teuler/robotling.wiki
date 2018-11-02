@@ -1,14 +1,14 @@
 ## MicroPython auf einem ESP32 installieren
 
-Im Folgenden wird die Installation on MicroPython auf dem ESP32 beschrieben. Alle Tests wurden mit einem [HUZZAH32 "feather"](https://www.adafruit.com/product/3405)-Modul von Adafruit und [MicroPython](https://micropython.org/) durchgeführt. 
+Im Folgenden wird die Installation von MicroPython auf einem ESP32 beschrieben. Alle Tests wurden mit einem [HUZZAH32 "feather"](https://www.adafruit.com/product/3405)-Modul von Adafruit und [MicroPython](https://micropython.org/) durchgeführt. 
 
-Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/what-is-circuitpython) - Adafruit's "fork" von [MicroPython](https://micropython.org/) noch nicht für das HUZZAH32-Modul verfügbar, weshalb die ESP32-Portierung von MicroPython verwendet wurde. Alternativ gibt es noch von [Boris Lovosevic](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki) einen expliziten MicroPython-"fork" für den ESP32; dieser kann alternativ eingesetzt werden; ggf. sind kleinere Änderungen am Code notwendig.
+Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/what-is-circuitpython) - Adafruit's "fork" von [MicroPython](https://micropython.org/) - noch nicht für das HUZZAH32-Modul verfügbar, weshalb hier die ESP32-Portierung von MicroPython verwendet wurde. Alternativ gibt es noch von [Boris Lovosevic](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki) einen expliziten MicroPython-"fork" für den ESP32; dieser kann alternativ eingesetzt werden; ggf. sind kleinere Änderungen am Code notwendig.
 
 ### Installation unter Windows 10
 
-1. Zunächst muss der [USB-Serial-Treibers für den ESP32](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) installiert und der PC neu gestartet werden.  
+1. Zunächst muss der [USB-Serial-Treibers für den ESP32](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) installiert und anschließend der PC neu gestartet werden.  
     
-2. Mit dem aktuellen `pip` müssen folgende Werkzeuge installiert werden:
+2. In einer Poweshell müssen mit dem aktuellen `pip` folgende Werkzeuge installiert werden:
    ```
    python -m pip install --upgrade pip
    pip install msgpack
@@ -18,12 +18,12 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    
 3. Die aktuelle Version von Micropython für den ESP32 findet man [hier](https://micropython.org/download/#esp32).
   
-4. Nun muss der ESP32 über ein USB-Kabel an den PC angeschlossen und die ID der Schnittstelle (e.g. COM5) 
+4. Nun muss der ESP32 über ein USB-Kabel an den PC angeschlossen und der Name der Schnittstelle (e.g. COM5) 
    bestimmt werden (Windows-Gerätemanager).
 
-5. In einer Powershell, wird der ESP32 mit den folgenden Befehlen zunächst komplett gelöscht und dann die 
-   MicroPython-Software übertragen. Dafür müssen `<xx>` durch dem Namen der unter 4) bestimmten Schnittstelle und 
-   `<yyy>` durch den Namen (inkl. Pfad, wenn nötig) der Micropython-Software ersetzt werden. 
+5. In einer Powershell wird der ESP32 mit den folgenden Befehlen zunächst komplett gelöscht und dann die 
+   MicroPython-Software übertragen. Dafür ersetzt man `<xx>` durch dem Namen der unter 4) bestimmten Schnittstelle und 
+   `<yyy>` durch den Namen (inkl. Pfad, wenn nötig) der Micropython-Software. 
    ```
    python -m esptool --port COM<xx> erase_flash
    python -m esptool --port COM<xx> --baud 460800 write_flash --flash_mode dio --flash_size=detect 0x1000 <yyy>.bin
