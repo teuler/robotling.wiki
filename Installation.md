@@ -37,7 +37,9 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    (["Read Evaluate Print Loop"](https://docs.micropython.org/en/latest/wipy/tutorial/repl.html) kann man mit Python 
    auf dem ESP32 interagieren. 
    
-## Interaktion mit MicroPython mittels `ampy` und der Powershell
+## Interaktion mit MicroPython
+
+### ... mittels `ampy` und der Powershell
 
 Adafruit's [`ampy`](https://github.com/adafruit/ampy)-Software erlaubt, Dateien auf den ESP32 zu laden, die geladenen Dateien aufzulisten und Programme dort auszuführen. Um z.B. eine Python-Datei in den FLASH-Speicher des Mikroprozessors zu schreiben, reicht folgender Befehl:
    ```
@@ -57,7 +59,7 @@ Um eine einfachere Syntax zu verwenden, kann man die Schnittstelle festlegen:
    ampy ls
    ```
 
-## Interaktion mit MicroPython mittels der `pymakr`-Erweiterung in Atom
+### ... mittels der `pymakr`-Erweiterung in Atom
 
 The `pymakr` plugin for [Atom](https://atom.io/) allows to interact with a 
 ESP32 via the REPL. In addition, one can also use it to upload all files of 
