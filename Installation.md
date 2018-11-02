@@ -65,34 +65,27 @@ The `pymakr` plugin for [Atom](https://atom.io/) allows to interact with a
 ESP32 via the REPL. In addition, one can also use it to upload all files of 
 a project (in a specified folder) or run individual `.py` files directly.
 
+### ... mittels `jupyter notebook` 
 
-### Using Jupyter to interact with a ESP32 over its serial REPL
+Ein kleines Beispiel für ein jupyter notebook, das mit dem MikroPython Kernel auf dem ESP32 über eine USB-Verbindung interagiert, findet man [hier](https://github.com/teuler/micropython_ESP32/blob/master/MicroPython_Huzzah32_FirstSteps.ipynb).
 
-For instructions see [this](https://github.com/teuler/micropython_ESP32/blob/master/MicroPython_Huzzah32_FirstSteps.ipynb)
-exemplary notebook.
+## Überlegungen zum Speicherplatz 
 
-### Recompiling the firmware
+Folgt.
 
-For the "official way", see [MicroPython](https://micropython.org/) website.
+## Neukompilierung der MicroPython-Software für den ESP32
 
-In addition, there is a fork by [Boris Lovosevic](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo) that is useful in several ways. For example:
+Bei Speicherplatzproblemen kann man auch Teile des eigenen Codes in die MikroPython-Software einbinden. Darauf 
+soll aber hier nicht im Detail eingegangen werden. Informationen dazu findet man u.a. auf der [MicroPython](https://micropython.org/)-Seite. 
 
-- It supports different ESP32 boards, also ones with more RAM (psRAM)
-- The [wiki](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki)
-  describes the hardware-related API specifically with respect to the ESP32.
-- There are different [pre-compiled versions](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/firmwares)
-  readily available. For example, the version that includes all libraries, also supports [displays](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/display), such as the TFT feather from Adafruit out of the box. Also, it is possible
-  to compile to firmware to use both ESP32 cores, 
-- ...
-  
-The instructions for [building the firmware under Windows](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/winsetup)
-worked (for me) using the MINGW32 toolchain; in principle, it should also work with the Linux subsystem under Windows 10. Some comments concerning the instructions:
+Alternativ sei auf die Seite von [Boris Lovosevic](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo) verwiesen, dessen ESP32-spezifischer "fork" viele Möglichkeiten bietet, MikroPython an die Benutzerwünsche anzupassen. Unter Windows 10 ist es mir die Neu-Kompilierung von MicroPython bislang nur über die "MINGW32 tool chain" gelungen (siehe entsprechendes Kapitel in ["building the firmware under Windows"](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/winsetup)). Dazu folgende Anmerkungen:
 
-- Installing the esptools with `pip install esptool` for me worked only after `./BUILD.sh menuconfig` was excecuted once and
-  the PC was rebooted. 
-- Like windows, the COM port connected to the ESP is defined just as `COMx`, that is without any path.
-- The same environment can also be used to install prebuild firmware following the instructions [there](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/firmwares).
+- Die Installation der ESP Tools (mit `pip install esptool`) in der MINGW32 Shell klappte erst, nachdem 
+  `./BUILD.sh menuconfig` ausgeführt worden war und der PC neu gestartet wurde. 
+- Wie immer unter Windows, die Schnittstelle für den ESP32 wird einfach als `COMx` ohne Pfad angegeben.
+- Die MINGW32 Shell eignet sich auch sehr gut dafür, die [vor-kompilierten Versionen](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/firmwares) auf einen ESP32 zu laden.
 
+Die Seite von Boris Lovosevic hält unterschiedliche vor-kompilierte Versionen der Software vorrätig, die sich u.a. in der Zusammensetzung der eingebundenen Bibliotheken unterscheiden, z.B. auch eine Version, die [TFT-Displays](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/display) unterstützt. Außerdem erklärt er die Möglichkeit, die Software so zu konfigurieren, dass beide ESP32-Kerne verwendet werden. Zu beachten ist, dass die die Syntax der Hardware-nahen Befehle und Objekte von der offiziellen Mikropython-Distribution unterscheiden können.
 
 ## Quellen und Resourcen
 
