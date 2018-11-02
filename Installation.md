@@ -6,14 +6,9 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
 
 ### Installation unter Windows 10
 
-1. Install USB to Serial driver for the ESP32:  
-    [Download driver here](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
+1. Zunächst muss der [USB-Serial-Treibers für den ESP32](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) installiert und der PC neu gestartet werden.  
     
-    
-2. Restart computer
-
-
-3. Update pip and install some tools:
+2. Mit dem aktuellen `pip` müssen folgende Werkzeuge installiert werden:
    ```
    python -m pip install --upgrade pip
    pip install msgpack
@@ -21,22 +16,18 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    pip install adafruit-ampy
    ```
    
-4. Download the latest Micropython software binary for ESP32:  
-    [Download firmware here](https://micropython.org/download/#esp32)
+3. Die aktuelle Version von Micropython für den ESP32 findet man [hier](https://micropython.org/download/#esp32).
   
-  
-5. Connect the device to the PC using an USB cable, and check the serial
-   interface number where the ESP32 is connected (e.g. COM5).
+4. Nun muss der ESP32 über ein USB-Kabel an den PC angeschlossen und die ID der Schnittstelle (e.g. COM5) bestimmt werden (Windows-Gerätemanager).
 
-
-6. In a (power)shell, erase the flash of the ESP32, with `<xx>` indicating
-   the current COM port and `<yyy>` the name of the firmware file.
+5. Mit den folgenden Befehlen wird der ESP zunächst komplett gelöscht und dann die MicroPython-Software übertragen. 
+   Dafür müssen `<xx>` durch dem Namen der unter 4) bestimmten Schnittstelle und `<yyy>` durch den Namen (inkl. Pfad, wenn nötig) der Micropython-Software ersetzt werden.
    ```
    python -m esptool --port COM<xx> erase_flash
    python -m esptool --port COM<xx> --baud 460800 write_flash --flash_mode  dio --flash_size=detect 0x1000 <yyy>.bin
    ```
    
-7. Now you should be ready to go. Start a terminal program (e.g. PuTTY) and 
+6. Now you should be ready to go. Start a terminal program (e.g. PuTTY) and 
    connect to the COM port (at 115200 BAUD). You should see the chevrons 
    (`>>>`) of the [REPL prompt](https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/repl.html),
    indicating that the device is ready. Try something like 
