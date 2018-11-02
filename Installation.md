@@ -1,4 +1,4 @@
-## MicroPython on an ESP32
+## MicroPython auf einem ESP32 installieren
 
 Im Folgenden wird die Installation on MicroPython auf dem ESP32 beschrieben. Alle Tests wurden mit einem [HUZZAH32 "feather"](https://www.adafruit.com/product/3405)-Modul von Adafruit und [MicroPython](https://micropython.org/) durchgeführt. 
 
@@ -37,36 +37,27 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    (["Read Evaluate Print Loop"](https://docs.micropython.org/en/latest/wipy/tutorial/repl.html) kann man mit Python 
    auf dem ESP32 interagieren. 
    
-7. In a powershell (or bash), use the tool `ampy` (in a powershell or bash)
-   to manipulate files on the ESP32. See https://github.com/adafruit/ampy for details.
-   For example, copy a python file to the flash of the ESP32 using:
+## Interaktion mit MicroPython mittels `ampy` und der Powershell
+
+Adafruit's [`ampy`](https://github.com/adafruit/ampy)-Software erlaubt, Dateien auf den ESP32 zu laden, die geladenen Dateien aufzulisten und Programme dort auszuführen. Um z.B. eine Python-Datei in den FLASH-Speicher des Mikroprozessors zu schreiben, reicht folgender Befehl:
    ```
    ampy --port COM<xx> put <pythonfilename>.py
    ```
-   List the files in the ESP32's flash memory:
+Hiermit listet man die Dateien im FLASH des ESP32:
    ```
    ampy --port COM<xx> ls
    ```
-   View a file in the flash:
-   ```
-   ampy --port COM<xx> get <filename>
-   ```
-   Remove a file from the flash:
+Um eine Datei zu entfernen, verwendet man:
    ```
    ampy --port COM<xx> rm <filename>
    ```
-   Set default COM port to use shorter commands:
+Um eine einfachere Syntax zu verwenden, kann man die Schnittstelle festlegen:
    ```
    $env:AMPY_PORT = 'COM<xx>'
    ampy ls
    ```
 
-   _Note:_ In principle, similar commands ae also available from a jupyter 
-   notebook connected to a python kernel running on the device (see below, 
-   and see `%lsmagic` for commands), but I could not get them to work reliably.
-
-
-### Using Atom to interact with MicroPython on an ESP32
+## Interaktion mit MicroPython mittels der `pymakr`-Erweiterung in Atom
 
 The `pymakr` plugin for [Atom](https://atom.io/) allows to interact with a 
 ESP32 via the REPL. In addition, one can also use it to upload all files of 
