@@ -1,10 +1,10 @@
 ## MicroPython on an ESP32
 
-Im Folgenden wird die Installation on MicroPython auf dem ESP32 beschrieben. Alle Tests wurden mit einem [HUZZAH32 "feather"](https://www.adafruit.com/product/3405)-Modul von Adafruit und dem "offiziellen" MicroPython durchgeführt. 
+Im Folgenden wird die Installation on MicroPython auf dem ESP32 beschrieben. Alle Tests wurden mit einem [HUZZAH32 "feather"](https://www.adafruit.com/product/3405)-Modul von Adafruit und [MicroPython](https://micropython.org/) durchgeführt. 
 
-Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/what-is-circuitpython) - Adafruit's "fork" von [MicroPython](https://micropython.org/) noch nicht für das HUZZAH32-Modul verfügbar, weshalb ich die ESP32-Portierung von MicroPython verwendet habe. Alternativ gibt es noch von [Boris Lovosevic](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki) einen expliziten MicroPython-"fork" für den ESP32; dieser kann alternativ verwendet werden.
+Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/what-is-circuitpython) - Adafruit's "fork" von [MicroPython](https://micropython.org/) noch nicht für das HUZZAH32-Modul verfügbar, weshalb die ESP32-Portierung von MicroPython verwendet wurde. Alternativ gibt es noch von [Boris Lovosevic](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki) einen expliziten MicroPython-"fork" für den ESP32; dieser kann alternativ eingesetzt werden; ggf. sind kleinere Änderungen am Code notwendig.
 
-### Setting up MicroPython on the ESP32 under Windows 10:
+### Installation unter Windows 10
 
 1. Install USB to Serial driver for the ESP32:  
     [Download driver here](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
