@@ -5,12 +5,7 @@ usage of MicroPython on an ESP32, here tested using an **Adafruit Huzzah32**. No
 fork of MicroPython ("CircuitPython") is not yet available for 
 this board.
 
-_Acknowledgements:_ These notes heavely relied on the following earlier, very helpful resources:
-- Installation:  
-  - https://lemariva.com/blog/2017/10/micropython-getting-started  
-  - https://github.com/pvanallen/esp32-getstarted
-- Jupyter notebook for MicroPython:
-  - https://github.com/goatchurchprime/jupyter_micropython_kernel/
+
 
 ### Setting up MicroPython on the ESP32 under Windows 10:
 
@@ -114,15 +109,17 @@ worked (for me) using the MINGW32 toolchain; in principle, it should also work w
 - Like windows, the COM port connected to the ESP is defined just as `COMx`, that is without any path.
 - The same environment can also be used to install prebuild firmware following the instructions [there](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/firmwares).
 
-### More resources
 
-- https://github.com/lemariva/ESP32MicroPython
-- https://github.com/pvanallen/esp32-getstarted
-  (Useful starting up info)
+## Quellen und Resourcen
+
+Um mit Micropython auf einem ESP32 zu beginnen, sind die Installationsanleitung und Tipps von [Mauro Riva](https://lemariva.com/blog/2017/10/micropython-getting-started) und (Philip van Allen)[https://github.com/pvanallen/esp32-getstarted) sehr hilfreich. 
+
+Jupyter notebooks für MicroPython werden von auf den Seiten von [Julian Todd](https://github.com/goatchurchprime/jupyter_micropython_kernel/) und [Marcelo Rovai](https://medium.com/@rovai/micropython-on-esp-using-jupyter-6f366ff5ed9) ausgiebig beschrieben.
+
+Andere nützliche Quellen sind:
+
 - https://github.com/espressif/esptool
 - https://learn.adafruit.com/micropython-hardware-ili9341-tft-and-featherwing/micropython
 - https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki
-- On using with Jupyter notebooks:
-  https://medium.com/@rovai/micropython-on-esp-using-jupyter-6f366ff5ed9
-  
+ 
 
