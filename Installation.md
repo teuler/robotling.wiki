@@ -85,7 +85,9 @@ Alternativ sei auf die Seite von [Boris Lovosevic](https://github.com/loboris/Mi
 - Wie immer unter Windows, die Schnittstelle für den ESP32 wird einfach als `COMx` ohne Pfad angegeben.
 - Die MINGW32 Shell eignet sich auch sehr gut dafür, die [vor-kompilierten Versionen](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/firmwares) auf einen ESP32 zu laden.
 
-Die Seite von Boris Lovosevic hält unterschiedliche vor-kompilierte Versionen der Software vorrätig, die sich u.a. in der Zusammensetzung der eingebundenen Bibliotheken unterscheiden, z.B. auch eine Version, die [TFT-Displays](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/display) unterstützt. Außerdem erklärt er die Möglichkeit, die Software so zu konfigurieren, dass beide ESP32-Kerne verwendet werden. Zu beachten ist, dass die die Syntax der Hardware-nahen Befehle und Objekte von der offiziellen Mikropython-Distribution unterscheiden können.
+Die Seite von Boris Lovosevic hält unterschiedliche vor-kompilierte Versionen der Software vorrätig, die sich u.a. in der Zusammensetzung der eingebundenen Bibliotheken unterscheiden, z.B. auch eine Version, die [TFT-Displays](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/display) unterstützt. Außerdem erklärt er die Möglichkeit, die Software so zu konfigurieren, dass beide ESP32-Kerne verwendet werden. 
+
+**Zu beachten ist, dass die die Syntax der Hardware-nahen Befehle und Objekte bei Boris Lovosevics MicroPython von der offiziellen Mikropython-Distribution unterscheiden können**.
 
 ## Quellen und Resourcen
 
