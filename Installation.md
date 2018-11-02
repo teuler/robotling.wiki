@@ -1,11 +1,8 @@
 ## MicroPython on an ESP32
 
-The following is a collection of notes on the installation and the 
-usage of MicroPython on an ESP32, here tested using an **Adafruit Huzzah32**. Note that while the Huzzah32 was created by Adafruit, their
-fork of MicroPython ("CircuitPython") is not yet available for 
-this board.
+Im Folgenden wird die Installation on MicroPython auf dem ESP32 beschrieben. Alle Tests wurden mit einem [HUZZAH32 "feather"](https://www.adafruit.com/product/3405)-Modul von Adafruit und dem "offiziellen" MicroPython durchgeführt. 
 
-
+Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/what-is-circuitpython) - Adafruit's "fork" von [MicroPython](https://micropython.org/) noch nicht für das HUZZAH32-Modul verfügbar, weshalb ich die ESP32-Portierung von MicroPython verwendet habe. Alternativ gibt es noch von [Boris Lovosevic](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki) einen expliziten MicroPython-"fork" für den ESP32; dieser kann alternativ verwendet werden.
 
 ### Setting up MicroPython on the ESP32 under Windows 10:
 
@@ -112,9 +109,9 @@ worked (for me) using the MINGW32 toolchain; in principle, it should also work w
 
 ## Quellen und Resourcen
 
-Um mit Micropython auf einem ESP32 zu beginnen, sind die Installationsanleitung und Tipps von [Mauro Riva](https://lemariva.com/blog/2017/10/micropython-getting-started) und (Philip van Allen)[https://github.com/pvanallen/esp32-getstarted) sehr hilfreich. 
+Um mit Micropython auf einem ESP32 zu beginnen, sind die Installationsanleitung und Tipps von [Mauro Riva](https://lemariva.com/blog/2017/10/micropython-getting-started) und [Philip van Allen](https://github.com/pvanallen/esp32-getstarted) sehr hilfreich. 
 
-Jupyter notebooks für MicroPython werden von auf den Seiten von [Julian Todd](https://github.com/goatchurchprime/jupyter_micropython_kernel/) und [Marcelo Rovai](https://medium.com/@rovai/micropython-on-esp-using-jupyter-6f366ff5ed9) ausgiebig beschrieben.
+[Jupyter notebooks](http://jupyter.org/) für MicroPython werden von auf den Seiten von [Julian Todd](https://github.com/goatchurchprime/jupyter_micropython_kernel/) und [Marcelo Rovai](https://medium.com/@rovai/micropython-on-esp-using-jupyter-6f366ff5ed9) ausgiebig beschrieben.
 
 Andere nützliche Quellen sind:
 
