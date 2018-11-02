@@ -24,7 +24,9 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    Dafür müssen `<xx>` durch dem Namen der unter 4) bestimmten Schnittstelle und `<yyy>` durch den Namen (inkl. Pfad, wenn nötig) der Micropython-Software ersetzt werden.
    ```
    python -m esptool --port COM<xx> erase_flash
-   python -m esptool --port COM<xx> --baud 460800 write_flash --flash_mode  dio --flash_size=detect 0x1000 <yyy>.bin
+   python -m esptool --port COM<xx> --baud 460800 write_flash --flash_mode dio --flash_size=detect 0x1000 <yyy>.bin
+
+   python esptool.py --chip esp32 --port COM<xx> write_flash -z 0x1000 <yyy>.bin
    ```
    
 6. Now you should be ready to go. Start a terminal program (e.g. PuTTY) and 
