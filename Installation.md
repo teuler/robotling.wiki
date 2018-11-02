@@ -61,7 +61,7 @@ Um eine einfachere Syntax zu verwenden, kann man die Schnittstelle festlegen:
 
 ### ... mittels der `pymakr`-Erweiterung in Atom
 
-The `pymakr` plugin for [Atom](https://atom.io/) allows to interact with a 
+Das `pymakr` Plugin macht aus [Atom](https://atom.io/) eine bequeme Entwicklungsumgebung für den ESP32. erlaubt  to interact with a 
 ESP32 via the REPL. In addition, one can also use it to upload all files of 
 a project (in a specified folder) or run individual `.py` files directly.
 
