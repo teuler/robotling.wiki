@@ -1,3 +1,3 @@
 ## HexBug-Spinne zerlegen  
 
-Folgt
+Folgt.
