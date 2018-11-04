@@ -16,7 +16,10 @@
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/board_1_2_sm.png)  
 
-* 1.0 - Prototyp.
+* 1.0 - Prototyp.  
+
+![](https://github.com/teuler/robotling/blob/master/pictures/board_1_0_picture_sm.png)  
+
 * 1.1 - Änderungen:
   * NeoPixel-Anschluss an Pin #15
   * Pins für 5V und GND im digital I/O (DIO)-Anschluss vertauscht, folgt nun der Buchsenbelegung bei Standard-Servos.
