@@ -11,13 +11,15 @@ Servo (blau), der den Arm (grau) mit einem Infrarot-Distanzsensor trägt und bew
 
 Der Adapter besteht im Wesentlichen aus drei Teilen: einer Platte, auf der Akku, Servo und Platine montiert sind,
 einem "Hals", der die Verbindung zur Spinne herstellt und dem Arm für den Infrarot-Distanzsensor. Dazu kommen noch
-kleinere Befestigungsringe für den Akku (hier nicht gezeigt).
+kleinere Befestigungsringe für den Akku (hier nicht gezeigt). Hier nur die gedruckten Teile:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/parts_only_printed_sm.png)  
 
-Die Platte alleine:
+Die Platte alleine:  
+
 ![](https://github.com/teuler/robotling/blob/master/pictures/parts_head_sm.png)  
 
-Der "Hals" alleine:
+Der "Hals" alleine:  
+
 ![](https://github.com/teuler/robotling/blob/master/pictures/parts_only_neck_sm.png)  
 
