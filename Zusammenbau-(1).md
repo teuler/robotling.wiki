@@ -1,8 +1,6 @@
 ## Übersicht
 
-Um die HexBug-Spinne mit der "robotling"-Platine auszurüsten, muss man den "Kopf" der Spinne entfernen und durch einen
-Adapter ersetzen. Dieser Adapter wurde mit [OpenSCAD](www.openscad.org/) entworfen und mit einem einfachen Filament-3D-
-Drucker hergestellt. 
+Um die [HexBug](https://www.hexbug.com/)-Spinne mit der "robotling"-Platine auszurüsten, muss man den "Kopf" der Spinne entfernen und durch einen Adapter ersetzen. Dieser Adapter wurde mit [OpenSCAD](www.openscad.org/) entworfen und mit einem günstigen Filament-3D-Drucker, dem leider nicht mehr produzierten [Fabrikator II Mini](https://www.heise.de/make/artikel/Ausprobiert-3D-Drucker-Fabrikator-Mini-V2-3908297.html)), hergestellt. 
 
 Der komplette Adapter sieht folgendermaßen aus - gezeigt werden hier auch die Platine (grün), der Akku (gelb) und der 
 Servo (blau), der den Arm (grau) mit einem Infrarot-Distanzsensor trägt und bewegt. Gedruckte Teile sind orange bzw. im Falle des Arms grau.
