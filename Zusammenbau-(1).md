@@ -21,3 +21,4 @@ Der "Hals" alleine:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/parts_only_neck_sm.png)  
 
+Weiter zu [Zusammenbau - Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2))    
