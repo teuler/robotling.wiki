@@ -61,9 +61,11 @@ Um eine einfachere Syntax zu verwenden, kann man die Schnittstelle festlegen:
 
 ### ... mittels der `pymakr`-Erweiterung in Atom
 
-Das `pymakr` Plugin macht aus [Atom](https://atom.io/) eine bequeme Entwicklungsumgebung für den ESP32. erlaubt  to interact with a 
-ESP32 via the REPL. In addition, one can also use it to upload all files of 
-a project (in a specified folder) or run individual `.py` files directly.
+Das `pymakr` Plugin macht aus [Atom](https://atom.io/) eine bequeme Entwicklungsumgebung für den ESP32. 
+
+![](https://github.com/teuler/robotling/blob/master/pictures/Atom_w_pymakr_sm.png)  
+
+Man kann über eine USB-Verbindung via REPL mit dem ESP32 interagieren, Dateien und/oder ganze Verzeichnisse hochladen, und `.py` Skripte direkt ausführen. Dabei kann man genau definieren, welche Arten von Dateien hochgeladen werden.
 
 ### ... mittels `jupyter notebook` 
 
