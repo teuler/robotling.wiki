@@ -42,3 +42,5 @@ Anschluss | Beschreibung | MicroPython
 **Motors** | Anschlüsse für zwei Gleichstrommotoren (MA, MB) mit bis zu 1.2A pro Kanal.<br/> **Bitte beachten, dass hier natürlich auch Spannungswandler und Akku entsprechend dimensioniert sein müssen.** | `RBL_A_ENAB`, `RBL_A_PHASE`, `RBL_B_ENAB`, `RBL_B_PHASE` Pins
 **Analog-In** | Anschlüsse für 8 A/D-Eingänge mit 12-bit Auflösung. Jeder Anschluß mit 5V-Spannungsversorgung. <br/>**Bitte beachten, dass wenn "current sensing" verwendet wird, die Kanäle #6 und #7 nicht extern verfügbar sind.** | 
 **DIO** | 4 digitale I/O-Anschlüsse, jeder mit 5V-Spannungsversorgung | 
+
+Weiter zu [Installation](https://github.com/teuler/robotling/wiki/Installation) 
