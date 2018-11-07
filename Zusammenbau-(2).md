@@ -1,8 +1,8 @@
 ## Bauteile  
 
-
-Bauteil &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Beschreibung &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Quelle &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-:--- | :-------------- | :----------- 
+Bauteil | Beschreibung | Quelle 
+:--- | :--- | :---
+<img width=200/> | <img width=500/> | <img width=200/>
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 1x Adapter |  der "Hals" zwischen Basis und Spinne| [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_a_neck.stl)
 1x Basis  | für die Montage von Akku, Platine und Servo | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_a_head.stl)
@@ -10,13 +10,16 @@ Bauteil &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Beschreibung &nbsp;&nbsp;&nbsp;&nbsp;&n
 3x Scheiben | für die Befestigung des Akkus | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_1_disc.stl)
 1x "robotling"-Platine  | | [Platine](https://github.com/teuler/robotling/tree/master/board)
 1x Modellbauservo | Analog, low-voltage, Micro-Format, ca. 19 x 8 x 23 mm | z.B. [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
+{ width=100% }
 
 ### Optional für "current sensing"
-Bauteil &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Beschreibung &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Quelle &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+
+Bauteil | Beschreibung | Quelle 
 :--- | :--- | :---
+<img width=200/> | <img width=500/> | <img width=200/>
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | z.B. [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
 2x 0.5 Ω | Hochlast-Widerstand | z.B. [Conrad](https://www.conrad.de/de/bourns-pwr220t-20-r500f-hochlast-widerstand-05-radial-bedrahtet-to-220-20-w-1-1-st-1055838.html)
-
+{ width=100% }
 
 
 
