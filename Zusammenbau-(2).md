@@ -7,6 +7,8 @@ Bauteil | Beschreibung  | Quelle
 1x Basis  | für die Montage von Akku, Platine und Servo | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_a_head.stl)
 1x Sensorarm  | für den Infrarot-Distanzsensor | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_1_sensor_arm.stl)
 3x Scheiben | für die Befestigung des Akkus | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_1_disc.stl)
+Bauteil | Beschreibung  | Quelle 
+:--- | :--- | :---
 1x "robotling"-Platine  | | [Platine](https://github.com/teuler/robotling/tree/master/board)
 1x Modellbauservo | Analog, low-voltage, Micro-Format, ca. 19 x 8 x 23 mm | z.B. [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
 2x Schrauben | kleine, selbstschneidende Schrauben zur Befestigung des Servos |
