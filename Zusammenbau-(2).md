@@ -1,12 +1,5 @@
 ## Bauteile  
 
-body{
-  display: table;
-  width: 100%;
-  background: #dedede;
-  text-align: center;
-}
-
 <table>
 <style type="text/css">
 .special:after {
