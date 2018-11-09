@@ -1,6 +1,20 @@
 ## Bauteile  
 
-<table witdth=100>
+body{
+  display: table;
+  width: 100%;
+  background: #dedede;
+  text-align: center;
+}
+
+<table>
+<style type="text/css">
+.special:after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 0px;
+}
 <thead>
 <tr>
 <th>abc</th>
