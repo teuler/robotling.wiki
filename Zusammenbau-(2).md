@@ -17,7 +17,7 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 1x Micro-Modellbauservo | Analog, low-voltage, ca. 19 x 8 x 23 mm | [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
 1x RGB-LED | WS2812 Breakout oder NeoPixel | [Watterott](https://www.watterott.com/de/WS2812-Breakout)
 1x Platinenstecker/Buchse | 4-adrig, für Anschluss der Motoren an die Platine | |  
-- | verschiedene Buchsen- und Steckerleisten, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | | |
+| - | verschiedene Buchsen- und Steckerleisten, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | 
 | | | 
 | **Befertigungsmaterial** | |
 2x Schrauben | selbstschneidend, zur Befestigung des Servos |
