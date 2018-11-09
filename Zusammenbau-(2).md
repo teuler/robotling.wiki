@@ -1,6 +1,6 @@
 ## Bauteile  
 
-&nbsp;&nbsp;&nbsp; Bauteil &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; Beschreibung &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; Quelle &nbsp;&nbsp;&nbsp;
+____ Bauteil ___________ | ____ Beschreibung _________________________________________ | ____ Quelle ____
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 1x Adapter |  der "Hals" zwischen Basis und Spinne| [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_a_neck.stl)
