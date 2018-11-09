@@ -1,14 +1,16 @@
 ## Bauteile  
 
-<table>
-<style type="text/css">
-.special:after {
-    content: "";
-    display: block;
-    width: 100px;
-    height: 0px;
+<style>
+table:nth-of-type(1) {
+    display:table;
+    width:100%;
+}
+table:nth-of-type(1) th:nth-of-type(2) {
+    width:10%;
 }
 </style>
+
+<table>
 <thead>
 <tr>
 <th>abc</th>
