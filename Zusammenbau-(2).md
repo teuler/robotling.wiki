@@ -14,7 +14,7 @@ Bauteil | Beschreibung  | Quelle
 1x "robotling"-Platine  | | [Platine](https://github.com/teuler/robotling/tree/master/board)
 1x HUZZAH32 | ESP32-basiertes "feather"-Modul von Adafruit | z.B. [Eckstein](https://eckstein-shop.de/Adafruit-Wireless-HUZZAH32-ESP32-WROOM32-Feather-Board-Arduino-IDE)
 1x Sharp Infrarot-Distanzsensor | z.B. Sharp GP2Y0A41SK0F, 4-30 cm Bereich, mit passendem Kabel | z.B. [Eckstein](https://eckstein-shop.de/Sharp-GP2Y0A41SK0F-Analog-Distance-Sensor-4-30cm)
-1x Modellbauservo | Analog, low-voltage, Micro-Format, ca. 19 x 8 x 23 mm | z.B. [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
+1x Micro-Modellbauservo | Analog, low-voltage, ca. 19 x 8 x 23 mm | z.B. [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
 1x RGB-LED | WS2812 Breakout oder NeoPixel | z.B. [Watterott](https://www.watterott.com/de/WS2812-Breakout)
 1x Platinenstecker/Buchse | 4-adrig, für Anschluss der Motoren an die Platine | 
 | | | 
