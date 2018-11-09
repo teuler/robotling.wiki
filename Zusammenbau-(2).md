@@ -1,6 +1,6 @@
 ## Bauteile  
 
-<table>
+<table witdth=100>
 <thead>
 <tr>
 <th>abc</th>
