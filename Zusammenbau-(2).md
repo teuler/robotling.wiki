@@ -1,6 +1,6 @@
 ## Bauteile  
 
-____ Bauteil ___________ | ____ Beschreibung _________________________________________ | ____ Quelle ____
+____ Bauteil ________ | ____ Beschreibung _______________________________ | ____ Quelle ____
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 1x Adapter |  der "Hals" zwischen Basis und Spinne| [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_a_neck.stl)
@@ -12,8 +12,7 @@ ____ Bauteil ___________ | ____ Beschreibung ___________________________________
 
 ### Optional für "current sensing"
 
-____ Bauteil ___________ | ____ Beschreibung _________________________________________ | ____ Quelle ____
-:--- | :--- | :---
+____ Bauteil ________ | ____ Beschreibung _______________________________ | ____ Quelle ____:--- | :--- | :---
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | z.B. [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
 2x 0.5 Ω | Hochlast-Widerstand | z.B. [Conrad](https://www.conrad.de/de/bourns-pwr220t-20-r500f-hochlast-widerstand-05-radial-bedrahtet-to-220-20-w-1-1-st-1055838.html)
 
