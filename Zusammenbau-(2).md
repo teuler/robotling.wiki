@@ -3,21 +3,23 @@
 Bauteil | Beschreibung  | Quelle 
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
+| | | 
+**Teile aus dem 3D-Drucker** | |
 1x Adapter |  der "Hals" zwischen Basis und Spinne| [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_a_neck.stl)
 1x Basis  | für die Montage von Akku, Platine und Servo | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_a_head.stl)
 1x Sensorarm  | für den Infrarot-Distanzsensor | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_1_sensor_arm.stl)
 3x Scheiben | für die Befestigung des Akkus | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_1_disc.stl)
-Bauteil | Beschreibung  | Quelle 
-:--- | :--- | :---
-1x "robotling"-Platine  | | [Platine](https://github.com/teuler/robotling/tree/master/board)
-1x Modellbauservo | Analog, low-voltage, Micro-Format, ca. 19 x 8 x 23 mm | z.B. [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
-2x Schrauben | kleine, selbstschneidende Schrauben zur Befestigung des Servos |
-1x Sharp Infrarot-Distanzsensor | z.B. Sharp GP2Y0A41SK0F, 4-30 cm Bereich, mit passendem Kabel | z.B. [Eckstein](https://eckstein-shop.de/Sharp-GP2Y0A41SK0F-Analog-Distance-Sensor-4-30cm)
-1x Platinenstecker/Buchse | 4-adrig, für Anschluss der Motoren an die Platine | 
-1x HUZZAH32 | ESP32-basiertes "feather"-Modul von Adafruit | z.B. [Eckstein](https://eckstein-shop.de/Adafruit-Wireless-HUZZAH32-ESP32-WROOM32-Feather-Board-Arduino-IDE)
 | | | 
-**Optional** | |
+**Platine und Elektronikteile** | |
+1x "robotling"-Platine  | | [Platine](https://github.com/teuler/robotling/tree/master/board)
+1x HUZZAH32 | ESP32-basiertes "feather"-Modul von Adafruit | z.B. [Eckstein](https://eckstein-shop.de/Adafruit-Wireless-HUZZAH32-ESP32-WROOM32-Feather-Board-Arduino-IDE)
+1x Sharp Infrarot-Distanzsensor | z.B. Sharp GP2Y0A41SK0F, 4-30 cm Bereich, mit passendem Kabel | z.B. [Eckstein](https://eckstein-shop.de/Sharp-GP2Y0A41SK0F-Analog-Distance-Sensor-4-30cm)
+1x Modellbauservo | Analog, low-voltage, Micro-Format, ca. 19 x 8 x 23 mm | z.B. [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
 1x RGB-LED | WS2812 Breakout oder NeoPixel | z.B. [Watterott](https://www.watterott.com/de/WS2812-Breakout)
+1x Platinenstecker/Buchse | 4-adrig, für Anschluss der Motoren an die Platine | 
+| | | 
+**Befertigungsmaterial** | |
+2x Schrauben | kleine, selbstschneidende Schrauben zur Befestigung des Servos |
 | | | 
 **Optional für "current sensing"** | | 
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | z.B. [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
