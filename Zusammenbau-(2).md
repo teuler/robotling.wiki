@@ -8,6 +8,7 @@
     width: 100px;
     height: 0px;
 }
+</style>
 <thead>
 <tr>
 <th>abc</th>
