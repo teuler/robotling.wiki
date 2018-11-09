@@ -1,32 +1,10 @@
 ## Bauteile  
 
 <style>
-table:nth-of-type(1) {
-    display:table;
+table {
     width:100%;
 }
-table:nth-of-type(1) th:nth-of-type(2) {
-    width:10%;
-}
 </style>
-
-<table>
-<thead>
-<tr>
-<th>abc</th>
-<th>def</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>bar</td>
-<td>baz</td>
-</tr>
-<tr>
-<td>bar</td>
-<td></td>
-</tr></tbody></table>
-<p>bar</p>
 
 Bauteil | Beschreibung | Quelle
 :--- | :--- | :---
