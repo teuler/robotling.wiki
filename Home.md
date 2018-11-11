@@ -15,7 +15,7 @@ Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgend
 
 Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) steuert, und dabei Hindernissen und Abgründen aus dem Weg geht:
 
-<img src="pictures/IMG_4559_sm.png" alt="Drawing" style="width: 200px;"/>
+<img src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png" alt="Drawing" style="width: 200px;"/>
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png)  
 
