@@ -15,7 +15,7 @@ Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgend
 
 Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) "übernimmt:
 
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4510_sm.png)  
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png)  
 
 ## Inhaltsverzeichnis
 
