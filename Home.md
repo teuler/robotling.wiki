@@ -2,7 +2,7 @@
 
 "robotling" ist eine kleine Platine, die alles enthält, um kleine Roboter zu steuern. 
 
-<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png" alt="Drawing" width="360"/>
+<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png" alt="Drawing" width="240"/>
 
 Es gibt bereits viele derartige Platinen - einfachere und kompliziertere - und daher sollte man meinen, dass es keinen Bedarf für weitere solcher Platinen gibt. Wenn man jedoch ein konkretes Projekt im Auge hat und möglichst wenige Kompromisse eingehen will, ist der Entwurf einer eigenen Platine ein spannender Weg. 
 
