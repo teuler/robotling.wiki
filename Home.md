@@ -2,9 +2,9 @@
 
 "robotling" ist eine kleine Platine, die alles enthält, um kleine Roboter zu steuern. 
 
-<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png" alt="Drawing" width="400"/>
-
 Es gibt bereits viele derartige Platinen - einfachere und kompliziertere - und daher sollte man meinen, dass es keinen Bedarf für weitere solcher Platinen gibt. Wenn man jedoch ein konkretes Projekt im Auge hat und möglichst wenige Kompromisse eingehen will, ist der Entwurf einer eigenen Platine ein spannender Weg. 
+
+<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png" alt="Drawing" width="400"/>
 
 Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgende Eigenschaften auszeichnet:
 
@@ -14,8 +14,6 @@ Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgend
 * [(Micro)Python](https://micropython.org/) als Programmiersprache
 * Unterstützung für WiFi, bluetooh (z.B. für Anbindung ans Netz)
 * Offene Software und Hardware
-
-<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png" alt="Drawing" width="200"/>
 
 Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) steuert, und dabei Hindernissen und Abgründen aus dem Weg geht.
 
