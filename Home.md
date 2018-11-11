@@ -13,9 +13,11 @@ Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgend
 * Unterstützung für WiFi, bluetooh (z.B. für Anbindung ans Netz)
 * Offene Software und Hardware
 
+<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png" alt="Drawing" width="200"/>
+
 Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) steuert, und dabei Hindernissen und Abgründen aus dem Weg geht:
 
-<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png" alt="Drawing" width="200"/>
+
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png)  
 
