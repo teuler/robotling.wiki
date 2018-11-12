@@ -22,8 +22,14 @@ Fertig montiert sieht das so aus:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4539_sm.png) 
 
+## Montage der Platte
+
 Um die Platte auf dem Adapter ("Hals") zu montieren, benötigt man drei M3-Schrauben (~7 mm lang, z.B. Nylon) mit Muttern sowie drei der Ringe aus dem 3D-Drucker. Diese dienen auf der Oberseite der Platte als Unterlegscheiben und um ein Gummiband über den Akku zu spannen.
 
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_45340_sm.png) 
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4540_sm.png) 
+
+Fertig montiert sieht das von oben so aus:
+
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4541_sm.png) 
 
 Weiter zu [Zusammenbau - Montage von Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))   
