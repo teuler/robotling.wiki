@@ -6,8 +6,8 @@
 3.1. [Übersicht](https://github.com/teuler/robotling/wiki/Zusammenbau-(1))  
 3.2. [Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2))    
 3.3. [HexBug-Spinne zerlegen](https://github.com/teuler/robotling/wiki/Zusammenbau-(3))    
-3.4. [Montage des Adapters und des Sensorarms](https://github.com/teuler/robotling/wiki/Zusammenbau-(4))    
-3.5. [Montage von Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))    
+3.4. [Adapter und Sensorarm](https://github.com/teuler/robotling/wiki/Zusammenbau-(4))    
+3.5. [Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))    
 4. ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
 
 
