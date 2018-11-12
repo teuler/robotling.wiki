@@ -6,4 +6,4 @@ Das Unterteil der Spinne sollte dann folgendermaßen aussehen:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4533_sm.png)
 
-Weiter zu [Zusammenbau - Montage des Adapters](https://github.com/teuler/robotling/wiki/Zusammenbau-(4))    
+Weiter zu [Zusammenbau - Montage des Adapters und des Sensorarms](https://github.com/teuler/robotling/wiki/Zusammenbau-(4))    
