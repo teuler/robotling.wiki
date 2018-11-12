@@ -1,6 +1,6 @@
 ## Montage des Adapters
 
-"Hals" aus dem 3D-Drucker auf das Unterteil der Spinne aufsetzen; das gedruckte Teil muß sorgfältig entgratet sein, damit es passt. Mit den Originalschrauben auf dem Unterteil befestigen. Das sieht dann so aus:
+Den "Hals" aus dem 3D-Drucker auf das Unterteil der Spinne aufsetzen; das gedruckte Teil muß sorgfältig entgratet sein, damit es passt. Mit den Originalschrauben auf dem Unterteil befestigen. Das sieht dann so aus:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4534_sm.png)
 
@@ -18,9 +18,12 @@ Der Servoarm muss nun an den befestigten Servo angeschraubt werden:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4538_sm.png) 
 
-Fertig montiert:
+Fertig montiert sieht das so aus:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4539_sm.png) 
 
+Um die Platte auf dem Adapter ("Hals") zu montieren, benötigt man drei M3-Schrauben (~7 mm lang, z.B. Nylon) mit Muttern sowie drei der Ringe aus dem 3D-Drucker. Diese dienen auf der Oberseite der Platte als Unterlegscheiben und um ein Gummiband über den Akku zu spannen.
 
-Weiter zu [Zusammenbau - Montage von Servo, Sensoren, Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))   
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_45340_sm.png) 
+
+Weiter zu [Zusammenbau - Montage von Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))   
