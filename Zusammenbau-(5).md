@@ -13,7 +13,7 @@ Bei der Bestückung ist eigentlich nur folgendes zu beachten:
 * Der 4-polige Stecker für die Motoren sollte auf der Unterseite der Platine montiert werden; so lassen sich die Motoren leichter anschließen
 * Man kann für die ICs auch Sockel auflöten; ich habe die ICs der Einfachheit halber direkt aufgelötet
 * beim Flora-Modul auf Abstandhalter achten; besser wäre noch eine Lösung zum Stecken
-* **Beim Battery-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!**
+* **Beim Akku-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!**
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4544_sm.png) 
 
