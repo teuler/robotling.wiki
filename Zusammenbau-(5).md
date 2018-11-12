@@ -6,16 +6,27 @@ Den Akku befestigt man mit einem Gummiband:
 
 ## Montage der Plantine
 
+Hier wird die Version 1.0 der ["robotling"-Platine](https://github.com/teuler/robotling/wiki/Board) verwendet. Empfohlen wird aber mindestens die Version 1.1, bei der ein paar Verbesserungen gemacht wurden. Die Version 1.2 wurde noch nicht vollständig getestet. 
+
+Bei der Bestückung ist eigentlich nur folgendes zu beachten:
+
+* Der 4-polige Stecker für die Motoren sollte auf der Unterseite der Platine montiert werden; so lassen sich die Motoren leichter anschließen
+* Man kann für die ICs auch Sockel auflöten; ich habe die ICs der Einfachheit halber direkt aufgelötet
+* beim Flora-Modul auf Abstandhalter achten; besser wäre noch eine Lösung zum Stecken
+* **Beim Battery-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!**
+
 Die bestückte "robotling"-Platine - noch ohne HUZZAH32-Modul und Step-Up-Spannungswandler - wird zunächst mit vier 10 mm-hohen Platinenabstandhaltern versehen, die mit M3-Schrauben (~5 mm lang, z.B. Nylon) von oben durch die vier Montagelöcher befestigt werden:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4545_sm.png) 
 
-Hier wird die Version 1.0 der "robotling"-Platine verwendet. Auf der Oberseite der Spinne montiert ist sie in der folgenden Abbildung gezeigt. Die Kabel vom Akku und vom Servo sind durch das Loch in der Platine gefädelt.
+Auf der Oberseite der Spinne montiert ist die Platine in der folgenden Abbildung gezeigt. Die Kabel vom Akku und vom Servo sind durch das Loch in der Platine gefädelt.
 
-**Achtung: Test**
+**Achtung: Der Abstand zwischen Platinenunterseite und dem Akku muss groß genug sein, damit etwaige spitze Drähte und Lötstelle die Akkuhülle nicht beschädigen!**  
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4546_sm.png) 
 
+Das Kabel von den Motoren im Unterteil der Spinne, das aus dem Loch seitlich im Adapter geführt wurde, kann nun von unten an die Platine angeschlossen werden: 
 
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4547_sm.png) 
 
 Weiter zu ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
