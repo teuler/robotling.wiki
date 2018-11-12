@@ -12,15 +12,15 @@ Benötigt werden der Sharp IR-Distanzsensor, der gedruckte Sensorhalter und zwei
 
 Der Sensor muß so montiert werden, dass der Stecker nach oben zeigt und die kürzere Seite des Halters (wie im Bild) nach vorne. Nun benötigt man den Micro-Servo, ein passendes einseitiges Servohorn mit Schraube und zwei selbstschneidende Schrauben (~7 mm, Metall, passend zum Servo). Außerdem braucht man die Platte aus dem 3D-Drucker (im Bild rechts).
 
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4537_sm.png) |
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4537_sm.png) 
 
 Der Servoarm muss nun an den befestigten Servo angeschraubt werden:
 
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4538_sm.png) |
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4538_sm.png) 
 
 Fertig montiert:
 
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4539_sm.png) |
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4539_sm.png) 
 
 
 Weiter zu [Zusammenbau - Montage von Servo, Sensoren, Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))   
