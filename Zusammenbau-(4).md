@@ -14,5 +14,13 @@ Der Sensor muß so montiert werden, dass der Stecker nach oben zeigt und die kü
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4537_sm.png) |
 
+Der Servoarm muss nun an den befestigten Servo angeschraubt werden:
+
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4538_sm.png) |
+
+Fertig montiert:
+
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4539_sm.png) |
+
 
 Weiter zu [Zusammenbau - Montage von Servo, Sensoren, Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))   
