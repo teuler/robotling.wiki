@@ -1,7 +1,14 @@
-## Montage des Adapters und des Sensorarms
+## Montage des Adapters
 
-Folgt.
+"Hals" aus dem 3D-Drucker auf das Unterteil der Spinne aufsetzen; das gedruckte Teil muß sorgfältig entgratet sein, damit es passt. Mit den Originalschrauben auf dem Unterteil befestigen.
 
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4533_sm.png)
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4534_sm.png)
+
+## Zusammenbau des Sensorarms
+
+Benötigt werden der Sharp IR-Distanzsensor, der gedruckte Sensorhalter und zwei M3-Schrauben (~ 5mm lang, z.B. Nylon) mit Muttern:
+
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4535_sm.png)
+
 
 Weiter zu [Zusammenbau - Montage von Servo, Sensoren, Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))   
