@@ -1,6 +1,6 @@
 ## Montage des Adapters
 
-Den "Hals" aus dem 3D-Drucker auf das Unterteil der Spinne aufsetzen; das gedruckte Teil muß sorgfältig entgratet sein, damit es passt. Mit den Originalschrauben auf dem Unterteil befestigen. Das sieht dann so aus:
+Den "Hals" aus dem 3D-Drucker auf das Unterteil der Spinne aufsetzen; das gedruckte Teil muß sorgfältig entgratet sein, damit es passt. Mit den Originalschrauben auf dem Unterteil befestigen. Das Kabel von den Motoren muss seitlich durch das Loch im Adapter („Hals“) herausgeführt werden. Das sieht dann so aus:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4534_sm.png)
 
