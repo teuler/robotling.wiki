@@ -4,11 +4,12 @@
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4534_sm.png)
 
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4535_sm.png" alt="Drawing" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4535_sm.png)
+
 ## Zusammenbau des Sensorarms
 
-Benötigt werden der Sharp IR-Distanzsensor, der gedruckte Sensorhalter und zwei M3-Schrauben (~ 5mm lang, z.B. Nylon) mit Muttern:
+Benötigt werden der Sharp IR-Distanzsensor, der gedruckte Sensorhalter und zwei M3-Schrauben (~ 5mm lang, z.B. Nylon) mit Muttern.
 
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4535_sm.png)
 
 
 Weiter zu [Zusammenbau - Montage von Servo, Sensoren, Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))   
