@@ -15,6 +15,8 @@ Bei der Bestückung ist eigentlich nur folgendes zu beachten:
 * beim Flora-Modul auf Abstandhalter achten; besser wäre noch eine Lösung zum Stecken
 * **Beim Battery-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!**
 
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4544_sm.png) 
+
 Die bestückte "robotling"-Platine - noch ohne HUZZAH32-Modul und Step-Up-Spannungswandler - wird zunächst mit vier 10 mm-hohen Platinenabstandhaltern versehen, die mit M3-Schrauben (~5 mm lang, z.B. Nylon) von oben durch die vier Montagelöcher befestigt werden:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4545_sm.png) 
