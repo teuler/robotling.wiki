@@ -18,8 +18,7 @@ and so on ...
 ... ready.
 ```
 
-Der NeoPixel sollte nun anfangen blau zu pulsieren. 
+Der NeoPixel sollte nun anfangen blau zu pulsieren. Jetzt kann man das USB-Kabel abziehen.  
 
-Der Schalter auf dem "robotling"-Board muss nun auf `an` geschaltet werden, um die 5V Versorgung zu aktivieren. Anschließend kann man das USB-Kabel abziehen.
- 
+Sobald man den Roboter aufrecht stellt, beginnt er zu laufen. Der IR-Distanzsensor richtet sich schräg auf den Boden vor dem Roboter; so können halbwegs zuverlässig Hindernisse (gemessene Entfernung näher als der Boden, d.h. < ~10 cm) und "Klippen" (z.B. Tischkanten, > ~12 cm) detektiert werden. Solange nichts im Weg ist, läuft der Roboter mehr oder weniger gerade aus und der NeoPixel pulsiert grün. Der Sensor wird dabei etwas hin und her bewegt, um einen breiteren Bereich vor dem Roboter zu überwachen. Wird ein Hindernis erkannt, pulsiert die LED orange, der Roboter stoppt und dreht sich solange, bis ein freier Weg gefunden ist. Erkennt der Roboter eine Kante, so pulsiert der NeoPixel violet
 
