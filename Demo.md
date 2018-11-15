@@ -20,8 +20,26 @@ and so on ...
 
 Der NeoPixel sollte nun anfangen blau zu pulsieren. Jetzt kann man das USB-Kabel abziehen.  
 
-Sobald man den Roboter aufrecht stellt, beginnt er zu laufen. Der IR-Distanzsensor richtet sich schräg auf den Boden vor dem Roboter; so können halbwegs zuverlässig Hindernisse (gemessene Entfernung näher als der Boden, d.h. < ~10 cm) und "Klippen" (z.B. Tischkanten, > ~12 cm) detektiert werden. Solange nichts im Weg ist, läuft der Roboter mehr oder weniger gerade aus und der NeoPixel pulsiert grün. Der Sensor wird dabei etwas hin und her bewegt, um einen breiteren Bereich vor dem Roboter zu überwachen. Wird ein Hindernis erkannt, pulsiert die LED orange, der Roboter stoppt und dreht sich solange, bis ein freier Weg gefunden ist. Erkennt der Roboter eine Kante, so pulsiert der NeoPixel violet, der Roboter bewegt sich ein paar Schritte rückwärts und dreht sich dann, bis weder ein Hindernis noch eine Kante detektiert wird. Kippt der Roboter um mehr als ~25°, wird der NeoPixel blau und alle Motoren stoppen.
+Sobald man den Roboter aufrecht stellt, beginnt er zu laufen. Der IR-Distanzsensor richtet sich schräg auf den Boden vor dem Roboter; so können halbwegs zuverlässig Hindernisse (gemessene Entfernung näher als der Boden, d.h. < ~10 cm) und "Klippen" (z.B. Tischkanten, > ~12 cm) detektiert werden. 
 
-def getDist(self, angle=0, trials=1):
+Solange nichts im Weg ist, läuft der Roboter mehr oder weniger gerade aus und der NeoPixel pulsiert grün. Der Sensor wird dabei etwas hin und her bewegt, um einen breiteren Bereich vor dem Roboter zu überwachen. Wird ein Hindernis erkannt, pulsiert die LED orange, der Roboter stoppt und dreht sich solange, bis ein freier Weg gefunden ist. Erkennt der Roboter eine Kante, so pulsiert der NeoPixel violet, der Roboter bewegt sich ein paar Schritte rückwärts und dreht sich dann, bis weder ein Hindernis noch eine Kante detektiert wird. Kippt der Roboter um mehr als ~25°, wird der NeoPixel blau und alle Motoren stoppen.
+
+### Troubleshooting
+
+- Erkennt der Roboter zu oft Hindernisse oder Klippen, wo keine sind, so muss man im Code die Schwellenwerte für die 
+  Erkennung in `main.py` anpassen:
+  ```
+  DIST_OBST_CM     = const(7)    # Lower distances are considered obstacles
+  DIST_CLIFF_CM    = const(13)   # Farer distances are considered cliffs
+  ```
+  Um die richtigen Werte zu finden, kann man eine Hilfsfuntion verwenden. Dazu muss der Roboter aber per USB-Kabel an
+  den PC angeschlossen werden. Sobald man eine REPL-Verbindung zu MicroPython hat, unterbricht man die Ausführung der
+  Demo (Ctr-C) und ruft die Hilfsroutine folgendermaßen auf:
+  ``` 
+  r.getDist(angle=-25, trials=100)
+  ```
+  `angle` gibt den Winkel für den Servomotor mit dem Distanzsensor an; `trials` die Anzahl der Messungen. Die Ergebnisse
+  werden ständig ausgegeben, so dass man nun die Entfernung des Bodens vor dem Roboer ohne Hindernis oder Klippe 
+  bestimmen kann.
 
 
