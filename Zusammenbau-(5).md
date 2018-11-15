@@ -34,6 +34,8 @@ Das Kabel von den Motoren im Unterteil der Spinne, das aus dem Loch seitlich im 
 Nun noch die Kabel anschließen: 
 1) vom Infrarot-Distanzsensor zum Kanel #0 der Anschlussleiste des A/D-Wandlers  
 2) vom Akku zur Akkubuchse auf der "robotling"-Platine (nicht der Buchse auf dem HUZZAH32-Modul)
-3) das Servo-Kabel zum Kanal #0 der DIO-Anschlussleiste. **Achtung: beim Board v1.0 stimmt die Belegung NICHT mit der der Standard-Servobuchse überein - 5V und GND sind vertauscht. Der Stecker die einzelnen Buchsen müssen, falls möglch, vertauscht oder eine neue Buchse muss angelötet werden
+3) das Servo-Kabel zum Kanal #0 der DIO-Anschlussleiste. **Achtung: beim Board v1.0 stimmt die Belegung NICHT mit der der Standard-Servobuchse überein - 5V und GND sind vertauscht. Der Stecker die einzelnen Buchsen müssen, falls möglch, vertauscht oder eine neue Buchse muss angelötet werden!**  
+
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4549_sm.png) 
+
 Weiter zu ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
