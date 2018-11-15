@@ -38,6 +38,8 @@ Nun noch die Kabel anschließen:
    **Achtung: beim Board v1.0 stimmt die Belegung NICHT mit der der Standard-Servobuchse überein - 5V und GND sind vertauscht. Der Stecker die einzelnen Buchsen müssen, falls möglch, vertauscht oder eine neue Buchse muss angelötet werden!**  
 4) das Anschlusskabel vom NeoPixel an den NeoPixel-Anschluss (Board v1.1 oder höher) bzw. an Position #3 der DIO-Anschlussleiste (Board v1.0).
 
+Am Schluss muss nur noch das HUZZAH32-Modul aufgesteckt werden.
+
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4550_sm.png) 
 
 Weiter zu ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
