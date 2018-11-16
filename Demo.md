@@ -37,7 +37,7 @@ Solange nichts im Weg ist, läuft der Roboter mehr oder weniger gerade aus und d
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4562_sm.png) 
 
-### Troubleshooting
+## Troubleshooting
 
 - Erkennt der Roboter zu oft Hindernisse oder Klippen, wo keine sind, so muss man im Code die Schwellenwerte für die 
   Erkennung in `main.py` anpassen. Um die richtigen Werte zu finden, kann man eine Hilfsfuntion verwenden. Dazu muss der 
