@@ -13,9 +13,20 @@ Erst schaltet man das "robotling"-Board an (Schalter neben dem Akku-Anschluß), 
 Nun drückt man den `upload`-Knopf; damit werden vorhandene Dateien im FLASH des ESP32 gelöscht und der Inhalt des gesetzten Verzeichnisses inklusive aller Unterordner in den FLASH geschrieben. Anschließend bootet der ESP32 und MicroPython führt zunächst `boot.py` und dann `main.py` aus. Wenn alles korrekt installiert und angeschlossen ist, sollten Bootmeldungen den erfolgreichen Start der Demo anzeigen:
 
 ```
-robotling ...
-and so on ...
-... ready.
+[...]
+Robotling v1.00 running MicroPython 1.9.4 (esp32)
+Initializing ...
+[mcp3208] 8-channel A/D converter    : ok
+[drv8835] 2-channel DC motor driver  : ok
+NeoPixel ready.
+[lsm303 ] magnetometer/accelerometer : ok
+Compass (LSM303) is ready.
+... done.
+Servo is ready.
+Sensor 'IR distance' on channel #0 is ready.
+DC motor A is ready.
+DC motor B is ready.
+Entering loop ...
 ```
 
 Der NeoPixel sollte nun anfangen blau zu pulsieren. Jetzt kann man das USB-Kabel abziehen.  
