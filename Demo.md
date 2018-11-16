@@ -38,19 +38,37 @@ Solange nichts im Weg ist, läuft der Roboter mehr oder weniger gerade aus und d
 ### Troubleshooting
 
 - Erkennt der Roboter zu oft Hindernisse oder Klippen, wo keine sind, so muss man im Code die Schwellenwerte für die 
-  Erkennung in `main.py` anpassen:
+  Erkennung in `main.py` anpassen. Um die richtigen Werte zu finden, kann man eine Hilfsfuntion verwenden. Dazu muss der 
+  Roboter aber per USB-Kabel an den PC angeschlossen und die Ausführung der Demo mit "Ctr-C" unterbrochen werden:
+  ```
+  Loop stopped.
+  Memory     : 35% of 109kB heap RAM used.
+  Battery    : 4.2V, ~100% charged
+  Performance: timer callback  6.842ms @ 20.0Hz ~14%
+  ---
+  MicroPython v1.9.4-683-gd94aa577a on 2018-11-11; ESP32 module with ESP32
+  Type "help()" for more information.
+  >>>
+  ```
+  Nun hat man eine REPL-Verbindung zu MicroPython und ruft die Hilfsroutine auf. Dabei gibt `angle` den Winkel 
+  für den Servomotor mit dem Distanzsensor an; `trials` die Anzahl der Messungen. Die Ergebnisse werden ständig 
+  ausgegeben, so dass man nun die Entfernung des Bodens vor dem Roboer ohne Hindernis oder Klippe bestimmen kann.
+  ``` 
+  >>> r.getDist(angle=-25, trials=100)
+  11.2496 cm
+  11.29977 cm
+  10.94253 cm
+  11.29977 cm
+  11.2496 cm
+  10.91124 cm
+  10.91124 cm
+  11.02159 cm
+  [...]
+  ```
+  Nun ändert man den Erkenungsbereich entsprechend in `main.py`:
   ```
   DIST_OBST_CM     = const(7)    # Lower distances are considered obstacles
   DIST_CLIFF_CM    = const(13)   # Farer distances are considered cliffs
   ```
-  Um die richtigen Werte zu finden, kann man eine Hilfsfuntion verwenden. Dazu muss der Roboter aber per USB-Kabel an
-  den PC angeschlossen werden. Sobald man eine REPL-Verbindung zu MicroPython hat, unterbricht man die Ausführung der
-  Demo (Ctr-C) und ruft die Hilfsroutine folgendermaßen auf:
-  ``` 
-  r.getDist(angle=-25, trials=100)
-  ```
-  `angle` gibt den Winkel für den Servomotor mit dem Distanzsensor an; `trials` die Anzahl der Messungen. Die Ergebnisse
-  werden ständig ausgegeben, so dass man nun die Entfernung des Bodens vor dem Roboer ohne Hindernis oder Klippe 
-  bestimmen kann.
 
 
