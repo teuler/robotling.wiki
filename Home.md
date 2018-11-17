@@ -29,3 +29,20 @@ Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne vo
 3.5 [Montage von Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))    
 4. ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
 
+## Verzeichnisstruktur
+
+```
+├───board                # Platine als .fzz Fritzing-Dateien, verschiedene Iterationen, Bestückungslisten
+├───code                 # Quelldateien der Treiber etc. (.py)
+│   ├───driver           #   - Treiber für ICs und Module auf der Platine 
+│   ├───misc             #   - Hilfsfunktionen
+│   ├───motors           #   - Motor-Klassen
+│   └───sensors          #   - Sensor-Klassen 
+├───code_demo            # Quelldateien der Demo und "vorkompilierte" (.mpy) Treiber
+│   ├───driver           
+│   ├───misc
+│   ├───motors
+│   └───sensors
+├───pictures             # Bilder für Wiki
+└───printed_parts        # Teile für den 3D-Drucker als .stl und .scad (OpenSCAD-Skript)
+```
