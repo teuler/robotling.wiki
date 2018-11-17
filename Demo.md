@@ -36,7 +36,7 @@ Da die Demo sofort startet und der Roboter nicht mit dem Kabel losrennt, sollte 
 
 Erst schaltet man das "robotling"-Board an (Schalter neben dem Akku-Anschluß), um die 5V-Versorgung zu aktivieren.  
 
-Nun drückt man den `upload`-Knopf; damit werden vorhandene Dateien im FLASH des ESP32 gelöscht und der Inhalt des gesetzten Verzeichnisses inklusive aller Unterordner in den FLASH geschrieben. Anschließend bootet der ESP32 und MicroPython führt zunächst `boot.py` und dann `main.py` aus. Wenn alles korrekt installiert und angeschlossen ist, sollten Bootmeldungen den erfolgreichen Start der Demo anzeigen:
+Nun drückt man den `upload`-Knopf in der `pymakr`-GUI, damit werden vorhandene Dateien im FLASH des ESP32 gelöscht und der Inhalt des gesetzten Verzeichnisses inklusive aller Unterordner in den FLASH geschrieben. Anschließend bootet der ESP32 und MicroPython führt zunächst `boot.py` und dann `main.py` aus. Wenn alles korrekt installiert und angeschlossen ist, sollten Bootmeldungen den erfolgreichen Start der Demo anzeigen:
 
 ```
 [...]
@@ -98,5 +98,4 @@ Solange nichts im Weg ist, läuft der Roboter mehr oder weniger gerade aus und d
   DIST_OBST_CM     = const(7)    # Lower distances are considered obstacles
   DIST_CLIFF_CM    = const(13)   # Farer distances are considered cliffs
   ```
-
 
