@@ -4,7 +4,7 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 Anmerkungen:
 
-1. Die Demo wurde bisher nur mir Platinenversion v1.0 getestet. Wird eine spätere Version verwendet, muss das der Demo 
+1. Die Demo wurde bisher nur mit Platinenversion v1.0 getestet. Wird eine spätere Version verwendet, muss das der Demo 
    mitgeteilt werden (in `robotling_board_version.py`):
    ```
    from micropython import const
