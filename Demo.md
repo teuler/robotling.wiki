@@ -2,7 +2,32 @@
 
 Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Software entweder mit `ampy` oder der `pymakr`-Erweiterung von Atom hochladen (siehe [Installation](https://github.com/teuler/robotling/wiki/Installation)). Im folgenden wird die `pymakr`-Option beschrieben. 
 
-Dazu schließt man das HUZZAH32-Modul (mit dem ESP32) über ein USB-Kabel an den PC an; die gelbe LED auf dem HUZZAH32-Modul sollte je nach Ladezustand des Akkus aufleuchten. Dauerhaftes Leuchten bedeutet, dass der Akku geladen wird; flickert die LED, ist der Akku voll und die Ladung wird erhalten. In der `pymakr`-Erweiterung setzt man die richtige USB-Schnittstelle (den virtuellen COM-Port) und das Verzeichnis mit der Demo-Software (`...\source`). 
+Anmerkungen:
+
+1. Die Demo wurde bisher nur mir Platinenversion v1.0 getestet. Wird eine spätere Version verwendet, muss das der Demo 
+   mitgeteilt werden (in `robotling_board_version.py`):
+   ```
+   from micropython import const
+   BOARD_VER   = const(100)
+   ```
+2. Die Demo verwendet kein WLAN, weswegen diese Funktion in `boot.py` deaktiviert ist:
+   ```
+   [...]
+   # REPL via WLAN
+   """
+   do_connect()
+   import webrepl
+   webrepl.start()
+   """
+   Falls sich der Roboter mit dem WLAN verbinden soll, muss man die Zeile `do_connect()` entkommentieren und die
+   entsprechenden Zugangsdaten in `NETWORK.py` definieren:
+   ```
+   ssid_    = "YOUR_SSID"
+   wp2_pass = "YOUR_PASSWORD"
+   ```
+   Über die `webrepl`-Option kann man [hier](http://docs.micropython.org/en/v1.9.4/esp8266/esp8266/tutorial/repl.html?highlight=webrepl) nachlesen.
+
+Nun schließt man das HUZZAH32-Modul (mit dem ESP32) über ein USB-Kabel an den PC an; die gelbe LED auf dem HUZZAH32-Modul sollte je nach Ladezustand des Akkus aufleuchten. Dauerhaftes Leuchten bedeutet, dass der Akku geladen wird; flickert die LED, ist der Akku voll und die Ladung wird erhalten. In der `pymakr`-Erweiterung setzt man die richtige USB-Schnittstelle (den virtuellen COM-Port) und das Verzeichnis mit der Demo-Software (`...\source`). 
 
 Da die Demo sofort startet und der Roboter nicht mit dem Kabel losrennt, sollte man ihn vor dem Laden der Demo-Software auf die Seite legen. Der Demo-Code liest den Lagesensor ("accelerometer") aus und wenn der Roboter nicht aufrecht ist, werden alle Motoren abgeschaltet - er hört auf zu zappeln - und der NeoPixel pulsiert blau.
 
