@@ -19,6 +19,7 @@ Anmerkungen:
    import webrepl
    webrepl.start()
    """
+   ```
    Falls sich der Roboter mit dem WLAN verbinden soll, muss man die Zeile `do_connect()` entkommentieren und die
    entsprechenden Zugangsdaten in `NETWORK.py` definieren:
    ```
