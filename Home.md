@@ -32,17 +32,17 @@ Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne vo
 ## Verzeichnisstruktur
 
 ```
-├───board                # Platine als .fzz Fritzing-Dateien, verschiedene Iterationen, Bestückungslisten
+├───board                # Platine als .fzz (Fritzing), Bestückungsliste
 ├───code                 # Quelldateien der Treiber etc. (.py)
 │   ├───driver           #   - Treiber für ICs und Module auf der Platine 
 │   ├───misc             #   - Hilfsfunktionen
 │   ├───motors           #   - Motor-Klassen
 │   └───sensors          #   - Sensor-Klassen 
-├───code_demo            # Quelldateien der Demo und "vorkompilierte" (.mpy) Treiber
+├───code_demo            # Demo und "vorkompilierte" (.mpy) Treiber
 │   ├───driver           
 │   ├───misc
 │   ├───motors
 │   └───sensors
 ├───pictures             # Bilder für Wiki
-└───printed_parts        # Teile für den 3D-Drucker als .stl und .scad (OpenSCAD-Skript)
+└───printed_parts        # zu druckende Teile als .stl und .scad (OpenSCAD-Skript)
 ```
