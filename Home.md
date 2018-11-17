@@ -29,7 +29,7 @@ Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne vo
 3.5 [Montage von Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))    
 4. ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
 
-## Verzeichnisstruktur
+## Repository-Struktur 
 
 ```
 ├───board                # Platine als .fzz (Fritzing), Bestückungsliste
