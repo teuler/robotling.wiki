@@ -12,7 +12,7 @@ Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgend
 * Viele Erweiterungsmöglichkeiten
 * Flexibilität in der Mikroprozessorwahl durch Kompatibilität mit dem ["feather"](https://www.adafruit.com/feather)-Format von [Adafruit](https://www.adafruit.com/)
 * [(Micro)Python](https://micropython.org/) als Programmiersprache
-* Unterstützung für WiFi, bluetooh (z.B. für Anbindung ans Netz)
+* Unterstützung für WiFi, bluetooth (z.B. für Anbindung ans Netz)
 * Offene Software und Hardware
 
 Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) steuert, und dabei Hindernissen und Abgründen aus dem Weg geht.
