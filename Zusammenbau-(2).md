@@ -16,6 +16,7 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 1x U1V11F5 <br> oder U1V10F5 | 5V Step-Up-Spannungsregler-Modul | [Pololu](https://www.pololu.com/product/2562) oder [Pololu](https://www.pololu.com/product/2564)
 1x LiPo-Akku | JST-PH-Connector, 3.7V, z.B. 1200m Ah, <br> zur Wahl des Akkus siehe Information [hier](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) | [Eckstein](https://eckstein-shop.de/LiPo-Akku-Lithium-Ion-Polymer-Batterie-37V-1200mAh-JST-PH-Connector)
 1x Sharp Infrarot-Distanzsensor | z.B. Sharp GP2Y0A41SK0F, 4-30 cm Bereich, mit passendem Kabel | [Eckstein](https://eckstein-shop.de/Sharp-GP2Y0A41SK0F-Analog-Distance-Sensor-4-30cm)
+1x Flora LSM303 | "accelerometer/magnetometer"-Modul | [Eckstein](https://eckstein-shop.de/Adafruit-FLORA-Accelerometer-Compass-Sensor-LSM303-v10)
 1x Micro-Modellbauservo | Analog, low-voltage, ca. 19 x 8 x 23 mm | [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
 1x RGB-LED | WS2812 Breakout oder NeoPixel | [Watterott](https://www.watterott.com/de/WS2812-Breakout)
 1x DRV8835 | Pololu DRV8835 Dual-Motortreiber-Modul | [Eckstein](https://eckstein-shop.de/Pololu-DRV8835-Dual-Motortreiber-Carrier)
@@ -35,10 +36,7 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 5x Muttern | M3 |
 1x Gummiband | |
 | | | 
-**Optional** | | 
-1x Flora LSM303 | "accelerometer/magnetometer"-Modul | [Adafruit](https://www.adafruit.com/product/1247)
-| | | 
-**Optional für "current sensing" (ab v1.2)** | | 
+**Optional für "current sensing"** |  (ab v1.2, noch nicht abschließend getestet) | 
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
 2x 0.5 Ω | Hochlast-Widerstand | [Conrad](https://www.conrad.de/de/bourns-pwr220t-20-r500f-hochlast-widerstand-05-radial-bedrahtet-to-220-20-w-1-1-st-1055838.html)
 
