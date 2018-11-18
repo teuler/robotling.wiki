@@ -25,7 +25,8 @@
 
 [<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/board_1_2_sm.png" alt="Drawing" width="250"/>](https://github.com/teuler/robotling/blob/master/pictures/board_1_2_sm.png)
 
-* 1.2 - Änderungen (**in Vorbereitung, noch nicht vollständig getestet**):
+* 1.2 - Änderungen  
+  (**in Vorbereitung, noch nicht vollständig getestet**):
   * Weiterer Sockel (J7) für das Neigungskompensierte Kompass-Modul 
     [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html).
   * Möglichkeit des "current-sensing" für die beiden Gleichstrommotoren über die A/D-Kanäle #6 und #7.
