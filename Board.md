@@ -16,7 +16,7 @@
 
 * 1.0 - Prototyp.  
 
-[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/board_1_1_sm.png" alt="Drawing" width="120"/>](https://github.com/teuler/robotling/blob/master/pictures/board_1_1_sm.png)
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/board_1_1_sm.png" alt="Drawing" width="240"/>](https://github.com/teuler/robotling/blob/master/pictures/board_1_1_sm.png)
 
 * 1.1 - Änderungen:
   * NeoPixel-Anschluss an Pin #15
