@@ -33,16 +33,11 @@ Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne vo
 
 ```
 ├───board                # Platine als .fzz (Fritzing), Bestückungsliste
-├───code                 # Quelldateien der Treiber etc. (.py)
+├───code                 # Demo (.py)
 │   ├───driver           #   - Treiber für ICs und Module auf der Platine 
 │   ├───misc             #   - Hilfsfunktionen
 │   ├───motors           #   - Motor-Klassen
 │   └───sensors          #   - Sensor-Klassen 
-├───code_demo            # Demo und "vorkompilierte" (.mpy) Treiber
-│   ├───driver           
-│   ├───misc
-│   ├───motors
-│   └───sensors
 ├───pictures             # Bilder für Wiki
 └───printed_parts        # zu druckende Teile als .stl und .scad (OpenSCAD-Skript)
 ```
