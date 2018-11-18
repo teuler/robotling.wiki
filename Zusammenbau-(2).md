@@ -18,6 +18,11 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 1x Sharp Infrarot-Distanzsensor | z.B. Sharp GP2Y0A41SK0F, 4-30 cm Bereich, mit passendem Kabel | [Eckstein](https://eckstein-shop.de/Sharp-GP2Y0A41SK0F-Analog-Distance-Sensor-4-30cm)
 1x Micro-Modellbauservo | Analog, low-voltage, ca. 19 x 8 x 23 mm | [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
 1x RGB-LED | WS2812 Breakout oder NeoPixel | [Watterott](https://www.watterott.com/de/WS2812-Breakout)
+1x DRV8835 | Pololu DRV8835 Dual-Motortreiber-Modul | [Eckstein](https://eckstein-shop.de/Pololu-DRV8835-Dual-Motortreiber-Carrier)
+1x MCP3208 | 12-bit A/D Converter mit SPI, 8-Kanal / DIL-16 | [Reichelt](https://www.reichelt.de/12-bit-a-d-converter-mit-spi-8-kanal-dil-16-mcp-3208-ci-p-p90079.html)
+1x SN72AHCT125N | Quad Level-Shifter (3V to 5V) | [Amazon](https://www.amazon.de/gp/product/B016MTW0YG/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1)
+1x LED | 3 mm | 
+1x Schiebeschalter | | [Amazon](https://www.amazon.de/gp/product/B00NAY3O9M/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1)
 1x Platinenstecker/Buchse | 4-adrig, für Anschluss der Motoren an die Platine | |  
 | - | verschiedene Buchsen- und Steckerleisten, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | 
 | - | verschiedene Kondensatoren und Widerstände, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | 
