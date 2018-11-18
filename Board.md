@@ -29,8 +29,6 @@
   * Möglichkeit des "current-sensing" für die beiden Gleichstrommotoren über die A/D-Kanäle #6 und #7.
   * Anschlüsse wurden umsortiert um mehr Platz auf der Platine zu schaffen.
 
-  ![](https://github.com/teuler/robotling/blob/master/pictures/board_1_2_sm.png)
-
 ### Anschlüsse und Jumper
 
 Anschluss | Beschreibung | MicroPython
