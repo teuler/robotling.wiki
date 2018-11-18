@@ -14,12 +14,13 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 1x "robotling"-Platine  | | [Platine](https://github.com/teuler/robotling/tree/master/board)
 1x HUZZAH32 | ESP32-basiertes "feather"-Modul von Adafruit | [Eckstein](https://eckstein-shop.de/Adafruit-Wireless-HUZZAH32-ESP32-WROOM32-Feather-Board-Arduino-IDE)
 1x U1V11F5 <br> oder U1V10F5 | 5V Step-Up-Spannungsregler-Modul | [Pololu](https://www.pololu.com/product/2562) oder [Pololu](https://www.pololu.com/product/2564)
-1x LiPo-Akku | JST-PH-Connector, 3.7V, z.B. 1200m Ah <br> zur Wahl des Akkus siehe Information [hier](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) | [Eckstein](https://eckstein-shop.de/LiPo-Akku-Lithium-Ion-Polymer-Batterie-37V-1200mAh-JST-PH-Connector)
+1x LiPo-Akku | JST-PH-Connector, 3.7V, z.B. 1200m Ah, <br> zur Wahl des Akkus siehe Information [hier](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) | [Eckstein](https://eckstein-shop.de/LiPo-Akku-Lithium-Ion-Polymer-Batterie-37V-1200mAh-JST-PH-Connector)
 1x Sharp Infrarot-Distanzsensor | z.B. Sharp GP2Y0A41SK0F, 4-30 cm Bereich, mit passendem Kabel | [Eckstein](https://eckstein-shop.de/Sharp-GP2Y0A41SK0F-Analog-Distance-Sensor-4-30cm)
 1x Micro-Modellbauservo | Analog, low-voltage, ca. 19 x 8 x 23 mm | [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
 1x RGB-LED | WS2812 Breakout oder NeoPixel | [Watterott](https://www.watterott.com/de/WS2812-Breakout)
 1x Platinenstecker/Buchse | 4-adrig, für Anschluss der Motoren an die Platine | |  
 | - | verschiedene Buchsen- und Steckerleisten, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | 
+| - | verschiedene Kondensatoren und Widerstände, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | 
 | | | 
 | **Befertigungsmaterial** | |
 2x Schrauben | selbstschneidend, zur Befestigung des Servos |
@@ -27,6 +28,7 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 10x Schrauben | ~7 mm, M3, Nylon, zur Montage der Platine und des IR-Sensors |
 3x Schrauben | ~10 mm, M3, Nylon, zur Verbindung von "Hals" und Platte |
 5x Muttern | M3 |
+1x Gummiband | |
 | | | 
 **Optional** | | 
 1x Flora LSM303 | "accelerometer/magnetometer"-Modul | [Adafruit](https://www.adafruit.com/product/1247)
