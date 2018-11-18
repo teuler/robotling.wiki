@@ -22,9 +22,12 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 | **Befertigungsmaterial** | |
 2x Schrauben | selbstschneidend, zur Befestigung des Servos |
 4x Abstandshalter | ~10 mm, M3, Nylon, mit Innengewinde, zur Montage der Platine |
-10x Maschinenschrauben | ~7 mm, M3, Nylon, zur Montage der Platine und des IR-Sensors |
-3x Maschinenschrauben | ~10 mm, M3, Nylon, zur Verbindung von "Hals" und Platte |
+10x Schrauben | ~7 mm, M3, Nylon, zur Montage der Platine und des IR-Sensors |
+3x Schrauben | ~10 mm, M3, Nylon, zur Verbindung von "Hals" und Platte |
 5x Muttern | M3 |
+| | | 
+**Optional** | | 
+1x [Flora LSM303](https://www.adafruit.com/product/1247) |  accelerometer/magnetometer-Modul |
 | | | 
 **Optional für "current sensing" (ab v1.2)** | | 
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
