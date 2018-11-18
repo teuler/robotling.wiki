@@ -12,11 +12,12 @@
 * Unterstützt [**MicroPython**](https://micropython.org/)
 
 ## Board 
+
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/board_1_1_sm.png" alt="Drawing" width="280"/>](https://github.com/teuler/robotling/blob/master/pictures/board_1_1_sm.png)
+
 ### Versionen
 
 * 1.0 - Prototyp.  
-
-[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/board_1_1_sm.png" alt="Drawing" width="240"/>](https://github.com/teuler/robotling/blob/master/pictures/board_1_1_sm.png)
 
 * 1.1 - Änderungen:
   * NeoPixel-Anschluss an Pin #15
