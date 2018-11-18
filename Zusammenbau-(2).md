@@ -13,6 +13,7 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 **Platine und Elektronikteile** | |
 1x "robotling"-Platine  | | [Platine](https://github.com/teuler/robotling/tree/master/board)
 1x HUZZAH32 | ESP32-basiertes "feather"-Modul von Adafruit | [Eckstein](https://eckstein-shop.de/Adafruit-Wireless-HUZZAH32-ESP32-WROOM32-Feather-Board-Arduino-IDE)
+1x U1V11F5 oder U1V10F5 | 5V Step-Up-Spannungsregler-Modul | [Pololu](https://www.pololu.com/product/2562) oder [Pololu](https://www.pololu.com/product/2564)
 1x Sharp Infrarot-Distanzsensor | z.B. Sharp GP2Y0A41SK0F, 4-30 cm Bereich, mit passendem Kabel | [Eckstein](https://eckstein-shop.de/Sharp-GP2Y0A41SK0F-Analog-Distance-Sensor-4-30cm)
 1x Micro-Modellbauservo | Analog, low-voltage, ca. 19 x 8 x 23 mm | [Conrad](https://www.conrad.de/de/reely-micro-servo-s-0403-analog-servo-getriebe-material-kunststoff-stecksystem-jr-1365554.html)
 1x RGB-LED | WS2812 Breakout oder NeoPixel | [Watterott](https://www.watterott.com/de/WS2812-Breakout)
@@ -27,7 +28,7 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 5x Muttern | M3 |
 | | | 
 **Optional** | | 
-1x [Flora LSM303](https://www.adafruit.com/product/1247) |  accelerometer/magnetometer-Modul |
+1x Flora LSM303 | "accelerometer/magnetometer"-Modul | [Adafruit](https://www.adafruit.com/product/1247)
 | | | 
 **Optional für "current sensing" (ab v1.2)** | | 
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
