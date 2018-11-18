@@ -7,7 +7,7 @@
 * 1x **freier I2C-Anschluss** mit 1x digital I/O, 5V- und 3.3V-Spannungsversorgung
 * 1x I2C-Sockel für ein [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html)-Modul mit einem Neigungskompensierten Kompass.
 * 1x I2C-Sockel für ein Sensormodul der Adafruit [FLORA](https://www.adafruit.com/category/839)-Reihe.
-* 2x Anschlüsse für **Gleichstrommotoren**, über ein Pololu [DRV8835](https://www.pololu.com/product/2135)-Modul mit  1.2A pro Kanal. Das Board kann optional für "current-sensing" ausgerüstet werden, so dass festgestellt werden kann, ob die Motoren z.B. bloockieren.
+* 2x Anschlüsse für **Gleichstrommotoren**, über ein Pololu [DRV8835](https://www.pololu.com/product/2135)-Modul mit  1.2A pro Kanal. Das Board kann optional für "current-sensing" ausgerüstet werden, so dass festgestellt werden kann, ob die Motoren z.B. blockieren (ab Platinenversion v1.2, in Vorbereitung).
 * WiFi und/oder Bluetooth je nach verwendeter "feather" und MicroPython-Distribution
 * Unterstützt [**MicroPython**](https://micropython.org/)
 
@@ -20,14 +20,13 @@
   * NeoPixel-Anschluss an Pin #15
   * Pins für 5V und GND im digital I/O (DIO)-Anschluss vertauscht, folgt nun der Buchsenbelegung bei Standard-Servos.
 
-* 1.2 - Änderungen:
+![](https://github.com/teuler/robotling/blob/master/pictures/board_1_1_sm.png)  
+
+* 1.2 - Änderungen (**in Vorbereitung, noch nicht vollständig getestet**):
   * Weiterer Sockel (J7) für das Neigungskompensierte Kompass-Modul 
     [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html).
   * Möglichkeit des "current-sensing" für die beiden Gleichstrommotoren über die A/D-Kanäle #6 und #7.
   * Anschlüsse wurden umsortiert um mehr Platz auf der Platine zu schaffen.
-
-![](https://github.com/teuler/robotling/blob/master/pictures/board_1_2_sm.png)  
-
 
 ### Anschlüsse und Jumper
 
