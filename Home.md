@@ -6,7 +6,7 @@ Es gibt bereits viele derartige Platinen - einfachere und kompliziertere - und d
 
 [<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png" alt="Drawing" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4559_sm.png)
 
-Das Ergebnis ist das hier beschriebene "robotling"-Board, was sich durch folgende Eigenschaften auszeichnet:
+Das Ergebnis ist das hier beschriebene "robotling"-Board mit folgenden Eigenschaften:
 
 * Einfache PCB-Platine, die ohne viel Löterfahrung zusammengebaut werden kann
 * Viele Erweiterungsmöglichkeiten
