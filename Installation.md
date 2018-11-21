@@ -27,8 +27,6 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    ```
    python -m esptool --port COM<xx> erase_flash
    python -m esptool --port COM<xx> --baud 460800 write_flash --flash_mode dio --flash_size=detect 0x1000 <yyy>.bin
-
-   python -M esptool --chip esp32 --port COM<xx> write_flash -z 0x1000 <yyy>.bin
    ```
    
 6. Der ESP32 sollte nun bereit sein. Das testet man am besten gleich mit einem Terminal-Programm (e.g. PuTTY), das
