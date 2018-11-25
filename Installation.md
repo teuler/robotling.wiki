@@ -59,11 +59,20 @@ Um eine einfachere Syntax zu verwenden, kann man die Schnittstelle festlegen:
 
 ### ... mittels der `pymakr`-Erweiterung in Atom
 
-Das `pymakr` Plugin macht aus [Atom](https://atom.io/) eine bequeme Entwicklungsumgebung für den ESP32. 
+Das `pymakr` Plugin macht aus [Atom](https://atom.io/) eine bequeme Entwicklungsumgebung für MicroPython auf dem ESP32. 
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/Atom_w_pymakr_sm.png)  
 
 Man kann über eine USB-Verbindung via REPL mit dem ESP32 interagieren, Dateien und/oder ganze Verzeichnisse hochladen, und `.py` Skripte direkt ausführen. Dabei kann man genau definieren, welche Arten von Dateien hochgeladen werden.
+
+Weitere nützliche Pakete für Atom sind:
+* "Syntax Highlighter" [MagicPython](https://atom.io/packages/magicpython)
+* Falls man mit CircuitPython experimentiert und Atom als Editor verwenden möchte, empfiehlt es sich, Adafruits ["CircuitPython Force to Drive"](https://atom.io/packages/circuitpython-force-to-drive) zu installieren, um etwaige
+Probleme mit dem CircuitPython-Laufwerk des Moduls zu verwmeiden (nicht notwendig für den hier hauptsächlich 
+verwendeten HUZZAH32 mit dem Standard MicroPython).
+
+
+
 
 ### ... mittels `jupyter notebook` 
 
