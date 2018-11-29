@@ -23,8 +23,9 @@ Anmerkungen:
    Falls sich der Roboter mit dem WLAN verbinden soll, muss man die Zeile `do_connect()` aktivieren und die
    entsprechenden Zugangsdaten in `NETWORK.py` definieren:
    ```
-   ssid_    = "YOUR_SSID"
-   wp2_pass = "YOUR_PASSWORD"
+   my_ssid     = "YOUR-NETWORK-SSID"
+   my_wp2_pwd  = "YOUR-PASSWORD"
+   [...]
    ```
    Über die `webrepl`-Option kann man [hier](http://docs.micropython.org/en/v1.9.4/esp8266/esp8266/tutorial/repl.html?highlight=webrepl) nachlesen.
 
