@@ -8,7 +8,7 @@ Anmerkungen:
    mitgeteilt werden (in `robotling_board_version.py`):
    ```
    from micropython import const
-   BOARD_VER   = const(100)
+   BOARD_VER = const(100)
    ```
 2. Die Demo verwendet kein WLAN, weswegen diese Funktion in `boot.py` deaktiviert ist:
    ```
