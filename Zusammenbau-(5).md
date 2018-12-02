@@ -40,6 +40,6 @@ Nun noch die Kabel anschließen:
 
 Am Schluss muss nur noch das HUZZAH32-Modul aufgesteckt werden.
 
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4550_sm.png) 
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4550_sm.jpg) 
 
 Weiter zu ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
