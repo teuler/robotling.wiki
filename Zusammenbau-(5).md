@@ -53,4 +53,10 @@ Am Schluss muss nur noch das HUZZAH32-Modul aufgesteckt werden.
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4550_sm.jpg) 
 
+Hier noch ein Bild von der Platine v1.2. :
+
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4661_sm.png) 
+
+
+
 Weiter zu ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
