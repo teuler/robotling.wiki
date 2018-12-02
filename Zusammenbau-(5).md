@@ -6,9 +6,9 @@ Den Akku befestigt man mit einem Gummiband:
 
 ## Montage der Plantine
 
-Hier wird die Version 1.0 der ["robotling"-Platine](https://github.com/teuler/robotling/wiki/Board) verwendet. Empfohlen wird aber mindestens die Version 1.1, bei der ein paar Verbesserungen gemacht wurden. Die Version 1.2 wurde noch nicht vollständig getestet. 
+Da sich die verschiedenen Versionen der ["robotling"-Platine](https://github.com/teuler/robotling/wiki/Board) in wichtigen Punkten unterscheiden, muss hier auf die spezifischen Intruktionen für die jeweilige Platinenversion geachtet werden. Wenn nicht anderes gekennzeichnet, zeigen die Bilder den Prototyp (v1.0) der Platine.
 
-Bei der Bestückung ist eigentlich nur folgendes zu beachten:
+Bei der Bestückung ist generell Folgendes zu beachten:
 
 * Der 4-polige Stecker für die Motoren sollte auf der Unterseite der Platine montiert werden; so lassen sich die Motoren leichter anschließen
 * Man kann für die ICs auch Sockel auflöten; ich habe die ICs der Einfachheit halber direkt aufgelötet
@@ -17,7 +17,7 @@ Bei der Bestückung ist eigentlich nur folgendes zu beachten:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4544_sm.png) 
 
-Die bestückte "robotling"-Platine - noch ohne HUZZAH32-Modul und Step-Up-Spannungswandler - wird zunächst mit vier 10 mm-hohen Platinenabstandhaltern versehen, die mit M3-Schrauben (~5 mm lang, z.B. Nylon) von oben durch die vier Montagelöcher befestigt werden:
+Die bestückte v1.0 "robotling"-Platine - noch ohne HUZZAH32-Modul und Step-Up-Spannungswandler - wird zunächst mit vier 10 mm-hohen Platinenabstandhaltern versehen, die mit M3-Schrauben (~5 mm lang, z.B. Nylon) von oben durch die vier Montagelöcher befestigt werden:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4545_sm.png) 
 
@@ -32,11 +32,14 @@ Das Kabel von den Motoren im Unterteil der Spinne, das aus dem Loch seitlich im 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4547_sm.png) 
 
 Nun noch die Kabel anschließen: 
+**Platine v1.0:**
 1) das Kabel des Infrarot-Distanzsensors an Position #0 der Anschlussleiste des A/D-Wandlers  
 2) das Akkukabel an die Akkubuchse auf der "robotling"-Platine (nicht an die Buchse auf dem HUZZAH32-Modul)
 3) das Servo-Kabel an die Position #0 der DIO-Anschlussleiste.  
    **Achtung: beim Board v1.0 stimmt die Belegung NICHT mit der der Standard-Servobuchse überein - 5V und GND sind vertauscht. Der Stecker die einzelnen Buchsen müssen, falls möglch, vertauscht oder eine neue Buchse muss angelötet werden!**  
 4) das Anschlusskabel vom NeoPixel an den NeoPixel-Anschluss (Board v1.1 oder höher) bzw. an Position #3 der DIO-Anschlussleiste (Board v1.0).
+
+
 
 Am Schluss muss nur noch das HUZZAH32-Modul aufgesteckt werden.
 
