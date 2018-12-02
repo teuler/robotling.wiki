@@ -10,7 +10,7 @@ Da sich die verschiedenen Versionen der ["robotling"-Platine](https://github.com
 
 **Wenn nicht anderes gekennzeichnet, zeigen die Bilder den Prototyp (v1.0) der Platine.**
 
-### Bestückung der Platine (ab v1.0)
+### Bestückung der Platine
 
 Bei der Bestückung ist generell Folgendes zu beachten:
 
