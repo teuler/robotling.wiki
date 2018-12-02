@@ -19,6 +19,7 @@ Bei der Bestückung ist generell Folgendes zu beachten:
 * beim Flora-Modul auf Abstandhalter achten; besser wäre noch eine Lösung zum Stecken
 * **Wichtig: Beim Akku-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!**  
 
+  
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4544_sm.png) 
 
 ### Bestückung der Platine
