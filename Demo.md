@@ -4,13 +4,23 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 Anmerkungen:
 
-1. Die Demo wurde bisher nur mit Platinenversion v1.0 getestet. Wird eine spätere Version verwendet, muss das der Demo 
-   mitgeteilt werden (in `robotling_board_version.py`):
+1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in `robotling_board_version.py`):
    ```
    from micropython import const
    BOARD_VER = const(100)
    ```
-2. Die Demo verwendet kein WLAN, weswegen diese Funktion in `boot.py` deaktiviert ist:
+2. Je nachdem, mit welchem Kompass das Board bestückt ist, muss in `main.py` noch die "Geräteliste" anpassen, die der Instanz des Roboters (`HexBug`-Klasse) übergeben wird. Zum Beispiel: 
+   ```
+   # Create instance of HexBug, derived from the Robotling class
+   r = HexBug(["lsm303"])
+   ```
+   oder:
+   ```
+   # Create instance of HexBug, derived from the Robotling class
+   r = HexBug(["compass_cmps12"])
+   ```
+
+3. Die Demo verwendet kein WLAN, weswegen diese Funktion in `boot.py` deaktiviert ist:
    ```
    [...]
    # REPL via WLAN
