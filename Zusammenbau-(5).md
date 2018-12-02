@@ -4,11 +4,13 @@ Den Akku befestigt man mit einem Gummiband:
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4543_sm.png) 
 
-## Montage der Plantine
+## Platine
 
 Da sich die verschiedenen Versionen der ["robotling"-Platine](https://github.com/teuler/robotling/wiki/Board) in wichtigen Punkten unterscheiden, muss hier auf die spezifischen Intruktionen für die jeweilige Platinenversion geachtet werden. 
 
 **Wenn nicht anderes gekennzeichnet, zeigen die Bilder den Prototyp (v1.0) der Platine.**
+
+### Bestückung der Platine
 
 Bei der Bestückung ist generell Folgendes zu beachten:
 
@@ -18,6 +20,9 @@ Bei der Bestückung ist generell Folgendes zu beachten:
 * **Wichtig: Beim Akku-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!**  
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4544_sm.png) 
+
+### Bestückung der Platine
+
 
 Die bestückte "robotling"-Platine - noch ohne HUZZAH32-Modul und Step-Up-Spannungswandler - wird zunächst mit vier 10 mm-hohen Platinenabstandhaltern versehen, die mit M3-Schrauben (~5 mm lang, z.B. Nylon) von oben durch die vier Montagelöcher befestigt werden:
 
