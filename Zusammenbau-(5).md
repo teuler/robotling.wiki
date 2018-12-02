@@ -22,8 +22,7 @@ Bei der Bestückung ist generell Folgendes zu beachten:
   
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4544_sm.png) 
 
-### Bestückung der Platine
-
+### Montage der Platine
 
 Die bestückte "robotling"-Platine - noch ohne HUZZAH32-Modul und Step-Up-Spannungswandler - wird zunächst mit vier 10 mm-hohen Platinenabstandhaltern versehen, die mit M3-Schrauben (~5 mm lang, z.B. Nylon) von oben durch die vier Montagelöcher befestigt werden:
 
@@ -39,14 +38,25 @@ Das Kabel von den Motoren im Unterteil der Spinne, das aus dem Loch seitlich im 
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4547_sm.png) 
 
-Nun noch die Kabel anschließen: 
+### Anschluss der Kabel
+
+1) das Kabel des Infrarot-Distanzsensors an Position #0 der Anschlussleiste des A/D-Wandlers  
+
 **Platine v1.0:**
+
 1) das Kabel des Infrarot-Distanzsensors an Position #0 der Anschlussleiste des A/D-Wandlers  
 2) das Akkukabel an die Akkubuchse auf der "robotling"-Platine (nicht an die Buchse auf dem HUZZAH32-Modul)
 3) das Servo-Kabel an die Position #0 der DIO-Anschlussleiste.  
    **Achtung: beim Board v1.0 stimmt die Belegung NICHT mit der der Standard-Servobuchse überein - 5V und GND sind vertauscht. Der Stecker die einzelnen Buchsen müssen, falls möglch, vertauscht oder eine neue Buchse muss angelötet werden!**  
 4) das Anschlusskabel vom NeoPixel an den NeoPixel-Anschluss (Board v1.1 oder höher) bzw. an Position #3 der DIO-Anschlussleiste (Board v1.0).
 
+**Platine v1.2:**
+
+1) das Kabel des Infrarot-Distanzsensors an Position #0 der Anschlussleiste des A/D-Wandlers  
+2) das Akkukabel an die Akkubuchse auf der "robotling"-Platine (nicht an die Buchse auf dem HUZZAH32-Modul)
+3) das Servo-Kabel an die Position #0 der DIO-Anschlussleiste.  
+   **Achtung: beim Board v1.0 stimmt die Belegung NICHT mit der der Standard-Servobuchse überein - 5V und GND sind vertauscht. Der Stecker die einzelnen Buchsen müssen, falls möglch, vertauscht oder eine neue Buchse muss angelötet werden!**  
+4) das Anschlusskabel vom NeoPixel an den NeoPixel-Anschluss (Board v1.1 oder höher) bzw. an Position #3 der DIO-Anschlussleiste (Board v1.0).
 
 
 Am Schluss muss nur noch das HUZZAH32-Modul aufgesteckt werden.
