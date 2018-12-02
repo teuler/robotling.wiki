@@ -40,7 +40,7 @@ Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne vo
 ├───platform             - Klassen für Plattformunabhängigkeit
 │   ├───huzzah32           - für Adafruit Feather HUZZAH32 mit ESP32
 │   └───m4ex               - für Adafruit Feather M4 Express (TODO)
-│   └───sensors          #   - Sensor-Klassen 
-├───pictures             # Bilder für Wiki
-└───printed_parts        # zu druckende Teile als .stl und .scad (OpenSCAD-Skript)
+│   └───sensors          - Sensor-Klassen 
+├───pictures             Bilder für Wiki
+└───printed_parts        zu druckende Teile als .stl und .scad (OpenSCAD-Skript)
 ```
