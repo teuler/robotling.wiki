@@ -43,7 +43,7 @@ Das Kabel von den Motoren im Unterteil der Spinne, das aus dem Loch seitlich im 
 1) das Kabel des Infrarot-Distanzsensors an Position #0 der Anschlussleiste des A/D-Wandlers  
 2) das Akkukabel an die Akkubuchse auf der "robotling"-Platine (nicht an die Buchse auf dem HUZZAH32-Modul)
 3) das Servo-Kabel an die Position #0 der DIO-Anschlussleiste.  
-   **v1.0**: **Achtung! Hier stimmt die Belegung NICHT mit der der Standard-Servobuchse überein - 5V und GND sind vertauscht, d.h. man muss den Stecker entsprechend anpassen.**  
+   **v1.0**: **Achtung! Hier stimmt die Belegung NICHT mit der der Standard-Servobuchse überein - 5V und GND sind vertauscht, d.h. man muss die Buchse am Servo-Kabel entsprechend anpassen. Oft kann man einfach die Pins für 5V und Masse im Stecker vertauschen.**  
    **v1.2**: Hier entspricht die Belegung der Standard-Servobuchse (Masse, 5V, Signal).
 4) das Anschlusskabel vom NeoPixel ...  
    **v1.0**: an Position #3 der DIO-Anschlussleiste  
