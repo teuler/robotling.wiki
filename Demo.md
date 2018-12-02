@@ -9,14 +9,12 @@ Anmerkungen:
    from micropython import const
    BOARD_VER = const(100)
    ```
-2. Je nachdem, mit welchem Kompass das Board bestückt ist, muss in `main.py` noch die "Geräteliste" anpassen, die der Instanz des Roboters (`HexBug`-Klasse) übergeben wird. Zum Beispiel: 
+2. Je nachdem, mit welchem Kompass das Board bestückt ist, muss in `main.py` (ziemlich am Ende der Datei) noch die "Geräteliste" anpassen, die der Instanz des Roboters (`HexBug`-Klasse) übergeben wird. Zum Beispiel: 
    ```
-   # Create instance of HexBug, derived from the Robotling class
    r = HexBug(["lsm303"])
    ```
    oder:
    ```
-   # Create instance of HexBug, derived from the Robotling class
    r = HexBug(["compass_cmps12"])
    ```
 
