@@ -13,7 +13,7 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 **Platine und Elektronikteile** | |
 1x "robotling"-Platine  | | [Platine](https://github.com/teuler/robotling/tree/master/board)
 1x HUZZAH32 | ESP32-basiertes "feather"-Modul von Adafruit | [Eckstein](https://eckstein-shop.de/Adafruit-Wireless-HUZZAH32-ESP32-WROOM32-Feather-Board-Arduino-IDE)
-1x U1V11F5 <br> oder U1V10F5 | 5V Step-Up-Spannungsregler-Modul | [Pololu](https://www.pololu.com/product/2562) oder [Pololu](https://www.pololu.com/product/2564)
+1x U1V10F5 | 5V Step-Up-Spannungsregler-Modul | [Pololu](https://www.pololu.com/product/2564)
 1x LiPo-Akku | JST-PH-Connector, 3.7V, z.B. 1200m Ah, <br> zur Wahl des Akkus siehe Information [hier](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) | [Eckstein](https://eckstein-shop.de/LiPo-Akku-Lithium-Ion-Polymer-Batterie-37V-1200mAh-JST-PH-Connector)
 1x Sharp Infrarot-Distanzsensor | z.B. Sharp GP2Y0A41SK0F, 4-30 cm Bereich, mit passendem Kabel | [Eckstein](https://eckstein-shop.de/Sharp-GP2Y0A41SK0F-Analog-Distance-Sensor-4-30cm)
 1x Flora LSM303 | "accelerometer/magnetometer"-Modul | [Eckstein](https://eckstein-shop.de/Adafruit-FLORA-Accelerometer-Compass-Sensor-LSM303-v10)
