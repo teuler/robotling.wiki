@@ -32,8 +32,8 @@ Vorbereitung:
    # Servo settings
    MIN_DIST_SERVO   = const(45)   # Limits of servo that holds the arm with the
    MAX_DIST_SERVO   = const(-45)  # .. IR distance sensor in [°]
-   MIN_US_SERVO     = const(1322) # Minimun timing of servo
-   MAX_US_SERVO     = const(2350) # Maximum timing of servo
+   MIN_US_SERVO     = const(1322) # Minimum timing of servo in [us]
+   MAX_US_SERVO     = const(2350) # Maximum timing of servo in [us]
    SCAN_DIST_SERVO  = const(-25)  # Angle of IR distance sensor arm
  
    # Period of timer that keeps sensor values updated, the NeoPixel pulsing,
