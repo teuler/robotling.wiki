@@ -19,7 +19,7 @@ Anmerkungen:
    ```
    Anmerkung: im letzten Release des Codes war dieser Parameter noch in `main.py` (ziemlich am Ende der Datei).
   
-   Hier die gesamte (derzeitige) Datei `` mit den Parameters und kurzen Erläuterungen:
+   Hier die gesamte (derzeitige) Datei `exbug_config.py` mit den Parameters und kurzen Erläuterungen:
    ```
    # Tilt-sensing
    PIRO_MAX_ANGLE   = const(25)   # Maximal tilt (i.e. pitch/roll) allowed
