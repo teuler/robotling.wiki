@@ -2,7 +2,7 @@
 
 Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Software entweder mit `ampy` oder der `pymakr`-Erweiterung von Atom hochladen (siehe [Installation](https://github.com/teuler/robotling/wiki/Installation)). Im folgenden wird die `pymakr`-Option beschrieben. 
 
-Anmerkungen:
+Vorbereitung:
 
 1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in `robotling_board_version.py`):
    ```
@@ -17,9 +17,9 @@ Anmerkungen:
    MORE_DEVICES     = ["compass_cmps12"]
    #MORE_DEVICES    = ["lsm303"]
    ```
-   Anmerkung: im letzten Release des Codes war dieser Parameter noch in `main.py` (ziemlich am Ende der Datei).
+   **Anmerkung**: im letzten Release des Codes war dieser Parameter noch in `main.py` (ziemlich am Ende der Datei).
   
-   Hier die gesamte (derzeitige) Datei `exbug_config.py` mit den Parameters und kurzen Erläuterungen:
+   Hier die gesamte (derzeitige) Datei `hexbug_config.py` mit den Parameters und kurzen Erläuterungen:
    ```
    # Tilt-sensing
    PIRO_MAX_ANGLE   = const(25)   # Maximal tilt (i.e. pitch/roll) allowed
