@@ -55,7 +55,7 @@ Am Schluss muss nur noch das HUZZAH32-Modul aufgesteckt werden.
 
 Hier noch ein Bild von der Platine v1.2. Der 5V-Step-Up-Spannungswandler und das Kompassmodul (CMPS12) sind noch nicht aufgesteckt:
 
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4611_sm_mod.png) 
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4611_mod.png) 
 
 
 Weiter zu ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
