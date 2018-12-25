@@ -4,10 +4,10 @@ Deckel, der das Batteriefach schützt, abnehmen. Die drei Schrauben lösen, die 
 
 Wenn man von vorne auf die Seite der Platine schaut, so dass der Motoranschluss an der rechten Vorderkante liegt, sollte
 
-(1) das weiße Kabel des **oberen Motors** an den **linken MA-Pin**,
-(2) das schwarze Kabel des **oberen Motors** an den **rechten MA-Pin**,
-(3) das weiße Kabel des **unteren Motors** an den **linken MB-Pin**,
-(4) das schwarze Kabel des **unteren Motors** an den **rechten MB-Pin**.
+  (1) das weiße Kabel des **oberen Motors** an den **linken MA-Pin**,
+  (2) das schwarze Kabel des **oberen Motors** an den **rechten MA-Pin**,
+  (3) das weiße Kabel des **unteren Motors** an den **linken MB-Pin**,
+  (4) das schwarze Kabel des **unteren Motors** an den **rechten MB-Pin**.
 
 Das Unterteil der Spinne sollte dann folgendermaßen aussehen:
 
