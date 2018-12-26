@@ -68,7 +68,7 @@ Man kann über eine USB-Verbindung via REPL mit dem ESP32 interagieren, Dateien 
 Weitere nützliche Pakete für Atom sind:
 * "Syntax Highlighter" [MagicPython](https://atom.io/packages/magicpython)
 * Falls man mit CircuitPython experimentiert und Atom als Editor verwenden möchte, empfiehlt es sich, Adafruits ["CircuitPython Force to Drive"](https://atom.io/packages/circuitpython-force-to-drive) zu installieren, um etwaige
-Probleme mit dem CircuitPython-Laufwerk des Moduls zu verwmeiden (nicht notwendig für den hier hauptsächlich 
+Probleme mit dem CircuitPython-Laufwerk des Moduls zu vermeiden (nicht notwendig für den hier hauptsächlich 
 verwendeten HUZZAH32 mit dem Standard MicroPython).
 
 
