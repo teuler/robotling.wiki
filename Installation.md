@@ -18,7 +18,7 @@ Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/
    
 3. Die aktuelle Version von Micropython für den ESP32 findet man [hier](https://micropython.org/download/#esp32).
   
-4. Nun muss der ESP32 über ein USB-Kabel an den PC angeschlossen und der Name der Schnittstelle (e.g. COM5) 
+4. Nun muss der ESP32 über ein USB-Kabel an den PC angeschlossen und der Name der Schnittstelle (z.B. COM5) 
    bestimmt werden (Windows-Gerätemanager).
 
 5. Von der Kommandozeile (z.B. Powershell) aus wird der ESP32 mit den folgenden Befehlen zunächst komplett gelöscht und dann die 
