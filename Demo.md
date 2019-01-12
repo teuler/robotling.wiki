@@ -83,17 +83,16 @@ Erst schaltet man das "robotling"-Board an (Schalter neben dem Akku-Anschluß), 
 Nun drückt man den `upload`-Knopf in der `pymakr`-GUI, damit werden vorhandene Dateien im FLASH des ESP32 gelöscht und der Inhalt des gesetzten Verzeichnisses inklusive aller Unterordner in den FLASH geschrieben. Anschließend bootet der ESP32 und MicroPython führt zunächst `boot.py` und dann `main.py` aus. Wenn alles korrekt installiert und angeschlossen ist, sollten Bootmeldungen den erfolgreichen Start der Demo anzeigen, z.B.:
 
 ```
-[...]
-Robotling v1.00 running MicroPython 1.9.4 (esp32)
+Robotling (board v1.20, software v0.1.4.0) w/ MicroPython 1.9.4 (esp32)
 Initializing ...
-[mcp3208] 8-channel A/D converter     (0.1.1.0): ok
-[drv8835] 2-channel DC motor driver   (0.1.1.0): ok
+[     mcp3208] 8-channel A/D converter             (0.1.1.0): ok
+[     drv8835] 2-channel DC motor driver           (0.1.1.0): ok
+[   CMPS12_v2] Compass w/ tilt-compensation        (0.1.0.0): ok
 NeoPixel ready.
-[ lsm303] magnetometer/accelerometer  (0.1.0.0): ok
-Compass (LSM303) is ready.
 ... done.
+[GP2Y0A41SK0F] IR ranging (Sharp), A/D channel #0  (0.1.0.0): ok
+Using IR ranging (Sharp) as ranging sensor
 Servo is ready.
-Sensor 'IR distance' on channel #0 is ready.
 DC motor A is ready.
 DC motor B is ready.
 Entering loop ...
@@ -115,12 +114,12 @@ Solange nichts im Weg ist, läuft der Roboter mehr oder weniger gerade aus und d
   ```
   Loop stopped.
   Memory     : 37% of 109kB heap RAM used.
-  Battery    : 4.2V, ~100% charged
-  Performance: timer callback  7.695ms @ 20.0Hz ~15%
+  Battery    : 4.3V, ~101% charged
+  Performance: spin:  8.106ms @ 20.0Hz ~16%
   ---
   MicroPython v1.9.4-683-gd94aa577a on 2018-11-11; ESP32 module with ESP32
   Type "help()" for more information.
-  >>>  
+  >>>
   ```
   Nun hat man eine REPL-Verbindung zu MicroPython und ruft die Hilfsroutine auf. Dabei gibt `angle` den Winkel 
   für den Servomotor mit dem Distanzsensor an; `trials` die Anzahl der Messungen. Die Ergebnisse werden ständig 
