@@ -12,6 +12,13 @@
 * Unterstützt [**MicroPython**](https://micropython.org/)
 
 ## Board 
+
+### Aktuelle Platine
+
+Die aktuelle Platine v1.2. Kompassmodul (CMPS12), HUZZAH32 und 5V-Step-Up-Spannungswandler sind noch nicht aufgesteckt:
+
+![](https://github.com/teuler/robotling/blob/master/pictures/pic_board_1_2_sm.png) 
+
 ### Versionen
 
 * 1.0 - Prototyp.  
