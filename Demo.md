@@ -114,7 +114,11 @@ Sobald man den Roboter aufrecht stellt, beginnt er zu laufen. Der IR-Distanzsens
 
 Solange nichts im Weg ist, läuft der Roboter mehr oder weniger gerade aus und der NeoPixel pulsiert grün. Der Sensor wird dabei etwas hin und her bewegt, um einen breiteren Bereich vor dem Roboter zu überwachen. Wird ein Hindernis erkannt, pulsiert die LED orange, der Roboter stoppt und dreht sich solange, bis ein freier Weg gefunden ist. Erkennt der Roboter eine Kante, so pulsiert der NeoPixel violet, der Roboter bewegt sich einen Schritt rückwärts und dreht sich, bis weder ein Hindernis noch eine Kante detektiert wird. Kippt der Roboter um mehr als ~25°, wird der NeoPixel blau und alle Motoren stoppen.
 
+Hier der Roboter mit der Platinenversion v1.0:
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4562_sm.png) 
+
+Hier der Roboter mit der Platinenversion v1.2:
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4857_sm.png) 
 
 ## Troubleshooting
 
