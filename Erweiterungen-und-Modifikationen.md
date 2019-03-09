@@ -4,7 +4,9 @@
 
 [<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png" alt="Drawing" width="360"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png) 
 
-Auf das Feather-Modul mit dem Mikroprozessor können sogenannte FeatherWings aufgesteckt werden, wie z.B. das [Adafruit DotStar FeatherWing](https://www.adafruit.com/product/3449), das eine 6x12 Matrix aus RGB-LEDs enthält.
+Auf das Feather-Modul mit dem Mikroprozessor können sogenannte FeatherWings aufgesteckt werden, wie z.B. das [Adafruit DotStar FeatherWing](https://www.adafruit.com/product/3449), das eine 6x12 Matrix aus RGB-LEDs enthält. Im Bild rechts sieht man das Modul auf einen HexBot aufgesteckt. 
+
+Durch das Hinzufügen von `"dotstar_feather"` in die Liste `MORE_DEVICES` in `hexbug_config.py` wird der entsprechende Treiber geladen. Der Demo-Code benutzt dann die 6x12 RGB-Matrix, um den Zustand des Roboters zu visualieren.
 
 [<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4903_sm.png" alt="Drawing" width="360"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4903_sm.png) 
 
