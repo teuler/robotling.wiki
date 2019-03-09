@@ -23,5 +23,7 @@ Die der Python-Treiber (`...\driver\dotstar.py`) basiert auf dem [entsprechenden
 
 Der Demo-Code wurde auch mit CircuitPython und [Adafruits Feather M4 Express](https://www.adafruit.com/product/3857) getestet. Das M4 Express-Modul enthält statt eines ESP32 einen ATSAMD51 Cortex M4-Mikrokontroller.
 
+Dafür muss aber eine Kabelbrücke an das M4 Express-Modul gelötet werden, die `A0` und `A3` verbindet (siehe Abbildung unten). Der Hintergrund ist der, dass das M4 Express-Modul an Pin A0 keine PWM-Funktionalität unterstützt, dieser Pin vom robotling-Board aber für die Ansteuerung von einem Kanal des Motortreibers benötigt wird.
+
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4901_sm.png) 
 
