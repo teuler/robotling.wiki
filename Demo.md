@@ -152,3 +152,4 @@ Solange nichts im Weg ist, läuft der Roboter mehr oder weniger gerade aus und d
   DIST_CLIFF_CM    = const(13)   # Farer distances are considered cliffs
   ```
 
+Weiter zu [Erweiterungen und Modifikationen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)  
