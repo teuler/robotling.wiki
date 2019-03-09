@@ -15,21 +15,13 @@ Durch das Hinzufügen von `"dotstar_feather"` zur String-Liste in der Variable `
 
 Die der Python-Treiber (`...\driver\dotstar.py`) basiert auf dem [entsprechenden CircuitPython-Modul](https://github.com/adafruit/Adafruit_CircuitPython_DotStar) von Adafruit.
 
-
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4903_sm.png) 
-
-
-[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4903_sm.png" alt="Drawing" width="360"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4903_sm.png) 
-
-
-
 
 ## Modifikationen
 
-### 
+### Andere Feather-Module
 
-https://www.adafruit.com/product/3857
-Adafruit Feather M4 Express - Featuring ATSAMD51 - ATSAMD51 Cortex M4
+Der Demo-Code wurde auch mit CircuitPython und [Adafruits Feather M4 Express](https://www.adafruit.com/product/3857) getestet. Das M4 Express-Modul enthält statt eines ESP32 einen ATSAMD51 Cortex M4-Mikrokontroller.
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4901_sm.png) 
 
