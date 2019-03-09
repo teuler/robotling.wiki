@@ -6,8 +6,8 @@
 
 Auf das Feather-Modul mit dem Mikroprozessor können sogenannte FeatherWings aufgesteckt werden, wie z.B. das [Adafruit DotStar FeatherWing](https://www.adafruit.com/product/3449), das eine 6x12 Matrix aus RGB-LEDs enthält. Im Bild rechts sieht man das Modul auf einen HexBot aufgesteckt. 
 
-Dafür müssen die Steuerleitungen der DotStar-Matrix an den I²C Bus-angeschlossen werden:
-1) zunächst durchtrennt man die Verbindungen bei `DIN` und `CIN` vorsichtig mit einem spitzen Messer,
+Dafür müssen die Steuerleitungen der DotStar-Matrix an den I²C Bus-angeschlossen werden (siehe Abbildung unten):
+1) Zunächst durchtrennt man die Verbindungen bei `DIN` und `CIN` vorsichtig mit einem spitzen Messer,
 2) dann lötet man ein kurzes Kabel von `DIN` zu `MOSI` (Pin 18) ...
 3) und ein weiteres kurzes Kabel von `CIN` zu `SCK` (Pin 5).
 
