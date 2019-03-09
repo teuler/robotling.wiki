@@ -118,7 +118,7 @@ Hier der Roboter mit der Platinenversion v1.0:
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4562_sm.png) 
 
 Hier der Roboter mit der Platinenversion v1.2:
-![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4857_sm.png) 
+![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4857.png) 
 
 ## Troubleshooting
 
