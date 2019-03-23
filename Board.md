@@ -23,11 +23,13 @@ Die aktuelle Platine v1.2. In der oberen Abbildung sind Kompassmodul (CMPS12), H
 
 * 1.0 - Prototyp.  
 
-* 1.1 - Änderungen:
+* 1.1 
+  Änderungen:
   * NeoPixel-Anschluss an Pin #15
   * Pins für 5V und GND im digital I/O (DIO)-Anschluss vertauscht, folgt nun der Buchsenbelegung bei Standard-Servos.
 
-* 1.2 - Änderungen  
+* 1.2 - **Aktuelle Platine**
+  Änderungen:
   * Weiterer Sockel (J7) für das Neigungskompensierte Kompass-Modul 
     [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html).
   * Möglichkeit des "current-sensing" für die beiden Gleichstrommotoren über die A/D-Kanäle #6 und #7.
