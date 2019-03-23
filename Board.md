@@ -46,8 +46,8 @@ Anschluss | Beschreibung | MicroPython
 **J2** | Wählt aus, ob GPIO32/A7 (ESP32) am I2C-Anschluss oder am DIO-Anschluss (als Kanal #3) zur Verfügung steht |
 **J3** | Sockel für ein [5V Step-Up-Spannungsregler](https://www.pololu.com/product/2562)-Modul, mit dem alle 5V-Funktionen des Boards versorgt werden. |
 **J4** | Wenn gesetzt, ist GPIO16 (ESP32) mit dem Shutdown-Pin (`shdn`) des 5V Step-Up-Spannungsreglers (J3) verbunden und ermöglicht dem Mikroprozessor die 5V-Geräte auszuschalten. | `RBL_5V_ENAB` Pin
-**J7** | Sockel für das Neigungskompensierte Kompass-Modul [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html). <br/> **ab v1.2** |
-**J8** | Kompatibilität zu Feather M4 Express: Wählt aus, ob Pin A0 (z.B. HUZZAH32 Feather) oder Pin A3 zur Ansteuerung des einen Motorkanals verwendet werden soll. <br/> **ab v1.3** |  
+**J7** <br/> ab v1.2 | Sockel für das Neigungskompensierte Kompass-Modul [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html).  |
+**J8** <br/> ab v1.3 | Kompatibilität zu Feather M4 Express: Wählt aus, ob Pin A0 (z.B. HUZZAH32 Feather) oder Pin A3 zur Ansteuerung des einen Motorkanals verwendet werden soll. |  
 **LSM303** | Sockel für das accelerometer/magnetometer-Modul [LSM303](https://www.adafruit.com/product/1247) oder andere Pin-kompatible Module der Adafruit [FLORA](https://www.adafruit.com/category/839)-Reihe.
 **LiPo** | JST-Anschluss für einen LiPo-Akku. Für Informationen zu Polung und passenden Akkus, siehe [hier](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) |  |
 **I2C** | I2C-Anschluss mit 5V- und 3.3V-Spannung und einem digitale I/O-Pin (siehe auch J4) | `RBL_SCL`, `RBL_SDA` Pins
