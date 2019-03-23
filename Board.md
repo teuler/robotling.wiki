@@ -15,7 +15,7 @@
 
 ### Aktuelle Platine
 
-Die aktuelle Platine v1.2. In der oberen Abbildung sind Kompassmodul (CMPS12), HUZZAH32 und 5V-Step-Up-Spannungswandler sind noch nicht aufgesteckt.
+Die aktuelle Platine **v1.2**. In der oberen Abbildung sind Kompassmodul (CMPS12), HUZZAH32 und 5V-Step-Up-Spannungswandler sind noch nicht aufgesteckt.
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/pic_board_1_2_a_sm.png) 
 
@@ -23,13 +23,11 @@ Die aktuelle Platine v1.2. In der oberen Abbildung sind Kompassmodul (CMPS12), H
 
 * 1.0 - Prototyp.  
 
-* 1.1 
-  Änderungen:
+* 1.1 - Änderungen:
   * NeoPixel-Anschluss an Pin #15
   * Pins für 5V und GND im digital I/O (DIO)-Anschluss vertauscht, folgt nun der Buchsenbelegung bei Standard-Servos.
 
-* 1.2 - **Aktuelle Platine**
-  Änderungen:
+* 1.2 - Änderungen:
   * Weiterer Sockel (J7) für das Neigungskompensierte Kompass-Modul 
     [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html).
   * Möglichkeit des "current-sensing" für die beiden Gleichstrommotoren über die A/D-Kanäle #6 und #7.
@@ -37,7 +35,7 @@ Die aktuelle Platine v1.2. In der oberen Abbildung sind Kompassmodul (CMPS12), H
 
   ![](https://github.com/teuler/robotling/blob/master/pictures/board_1_2_sm.png)
 
-* 1.3 - Änderungen
+* 1.3 - Änderungen:
   * Jumper (J8) zur Anpassung an Feather M4 Express. 
 
 
