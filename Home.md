@@ -34,6 +34,8 @@ Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne vo
 
 ```
 ├───board                       Platine als .fzz (Fritzing), Bestückungsliste
+│   ├───1_2_extended_Gerber     - Gerber-Dateien für die Platinenversion v1.2
+│   ├───1_3_extended_Gerber     - Gerber-Dateien für die Platinenversion v1.3 
 ├───code                        Demo (.py)
 │   ├───driver                  - Treiber für ICs und Module auf der Platine 
 │   ├───misc                    - Hilfsfunktionen
