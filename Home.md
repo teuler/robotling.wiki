@@ -46,5 +46,5 @@ Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne vo
 │   │       └───circuitpython     
 │   └───sensors                 - Sensor-Klassen 
 ├───pictures                    Bilder für Wiki
-└───printed_parts               zu druckende Teile als .stl und .scad (OpenSCAD-Skript)
+└───printed_parts               zu druckende Teile, .stl und .scad (OpenSCAD-Skript)
 ```
