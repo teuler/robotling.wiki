@@ -23,7 +23,6 @@ In der [Make:](https://www.heise.de/make/) Ausgabe 02/2019 und 3/2019 wurden Mic
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/Make_2_2019.png) ![](https://github.com/teuler/robotling/blob/master/pictures/Make_3_2019.png)
 
-https://github.com/teuler/robotling/blob/master/pictures/Make_2_2019.png
 _Cover-Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen._
 
 ## Inhaltsverzeichnis
