@@ -17,6 +17,10 @@ Das Ergebnis ist das hier beschriebene "robotling"-Board mit folgenden Eigenscha
 
 Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) steuert, und dabei Hindernissen und Abgründen aus dem Weg geht ([Video 1](https://youtu.be/wil41YtIeN8), [Video 2](https://youtu.be/cLstXW3RsBA)).
 
+## Publikationen
+
+Two articles were published in the German [Make:](https://www.heise.de/make/) Magazine, titled ["Mit MicroPython: Krabbel-Roboter programmieren"]() and ["Krabbeltier mit Python-Antrieb"](https://www.heise.de/select/make/2019/3/1561283431622408)
+
 ## Inhaltsverzeichnis
 
 1. [Board](https://github.com/teuler/robotling/wiki/Board)  
