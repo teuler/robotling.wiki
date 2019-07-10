@@ -36,6 +36,10 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 5x Muttern | M3 |
 1x Gummiband | |
 | | | 
+**Optional** | |
+| | | 
+1x CMPS12 | Neigungskompensierter Kompass (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
+| | | 
 **Optional für "current sensing"** |  (ab v1.2, noch nicht abschließend getestet) | 
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
 2x 0.5 Ω | Hochlast-Widerstand | [Conrad](https://www.conrad.de/de/bourns-pwr220t-20-r500f-hochlast-widerstand-05-radial-bedrahtet-to-220-20-w-1-1-st-1055838.html)
