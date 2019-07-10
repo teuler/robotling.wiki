@@ -21,11 +21,8 @@ Die aktuelle Platine **v1.2**. In der oberen Abbildung sind Kompassmodul (CMPS12
 
 ### Versionen
 
-* 1.0 - Prototyp.  
-
-* 1.1 - Änderungen:
-  * NeoPixel-Anschluss an Pin #15
-  * Pins für 5V und GND im digital I/O (DIO)-Anschluss vertauscht, folgt nun der Buchsenbelegung bei Standard-Servos.
+* 1.3 - Änderungen:
+  * Jumper (J8) zur Anpassung an Feather M4 Express. 
 
 * 1.2 - Änderungen:
   * Weiterer Sockel (J7) für das Neigungskompensierte Kompass-Modul 
@@ -35,9 +32,11 @@ Die aktuelle Platine **v1.2**. In der oberen Abbildung sind Kompassmodul (CMPS12
 
   ![](https://github.com/teuler/robotling/blob/master/pictures/board_1_2_sm.png)
 
-* 1.3 - Änderungen:
-  * Jumper (J8) zur Anpassung an Feather M4 Express. 
+* 1.1 - Änderungen:
+  * NeoPixel-Anschluss an Pin #15
+  * Pins für 5V und GND im digital I/O (DIO)-Anschluss vertauscht, folgt nun der Buchsenbelegung bei Standard-Servos.
 
+* 1.0 - Prototyp.  
 
 ### Anschlüsse und Jumper
 
