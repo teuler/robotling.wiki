@@ -19,7 +19,8 @@ Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne vo
 
 ## Publikationen
 
-Two articles were published in the German [Make:](https://www.heise.de/make/) Magazine, titled ["Mit MicroPython: Krabbel-Roboter programmieren"]() and ["Krabbeltier mit Python-Antrieb"](https://www.heise.de/select/make/2019/3/1561283431622408)
+In der [Make:](https://www.heise.de/make/) Ausgabe 02/2019 und 3/2019 wurden MicroPython (["Einstieg in MicroPython"](https://www.heise.de/select/make/2019/2/1555934066448052)) und der Robotling (["Krabbeltier mit Python-Antrieb"](https://www.heise.de/select/make/2019/3/1561283431622408)) vorgestellt.
+
 
 ## Inhaltsverzeichnis
 
