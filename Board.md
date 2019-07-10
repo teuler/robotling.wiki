@@ -5,7 +5,7 @@
 * 8x 5V-sichere 12-bit **analog A/D-Eingänge**.
 * 1x Anschluss für einen [NeoPixel](https://www.adafruit.com/category/168).
 * 1x **freier I2C-Anschluss** mit 1x digital I/O, 5V- und 3.3V-Spannungsversorgung
-* 1x I2C-Sockel für ein [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html)-Modul mit einem Neigungskompensierten Kompass.
+* 1x I2C-Sockel für ein [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html)-Modul mit einem Neigungskompensierten Kompass. Dieses kann anstelle des Flora LSM303 Kompassmoduls verwendet werden. Der CMPS12 ist zwar teurer, gibt aber direkt ein kalibriertes, neigungskompensiertes Richtungssignal aus. 
 * 1x I2C-Sockel für ein Sensormodul der Adafruit [FLORA](https://www.adafruit.com/category/839)-Reihe.
 * 2x Anschlüsse für **Gleichstrommotoren**, über ein Pololu [DRV8835](https://www.pololu.com/product/2135)-Modul mit  1.2A pro Kanal. Das Board kann optional für "current-sensing" ausgerüstet werden, so dass festgestellt werden kann, ob die Motoren z.B. blockieren (ab Platinenversion v1.2, in Vorbereitung).
 * WiFi und/oder Bluetooth je nach verwendeter "feather" und MicroPython-Distribution
@@ -29,8 +29,7 @@ Die aktuelle Platine **v1.2**. In der oberen Abbildung sind Kompassmodul (CMPS12
 
 * 1.2 - Änderungen:
   * Weiterer Sockel (J7) für das Neigungskompensierte Kompass-Modul 
-    [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html). Dieses ist zwar 
-    teurer als das Flora LSM303-Modul, gibt aber direkt ein stabiles, neigungskompensiertes Richtungssignal aus. 
+    [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html). 
   * Möglichkeit des "current-sensing" für die beiden Gleichstrommotoren über die A/D-Kanäle #6 und #7.
   * Anschlüsse wurden umsortiert um mehr Platz auf der Platine zu schaffen.
 
@@ -47,7 +46,7 @@ Anschluss | Beschreibung | MicroPython
 **J2** | Wählt aus, ob GPIO32/A7 (ESP32) am I2C-Anschluss oder am DIO-Anschluss (als Kanal #3) zur Verfügung steht |
 **J3** | Sockel für ein [5V Step-Up-Spannungsregler](https://www.pololu.com/product/2562)-Modul, mit dem alle 5V-Funktionen des Boards versorgt werden. |
 **J4** | Wenn gesetzt, ist GPIO16 (ESP32) mit dem Shutdown-Pin (`shdn`) des 5V Step-Up-Spannungsreglers (J3) verbunden und ermöglicht dem Mikroprozessor die 5V-Geräte auszuschalten. | `RBL_5V_ENAB` Pin
-**J7** <br/> ab v1.2 | Sockel für das Neigungskompensierte Kompass-Modul [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html). Dieses ist zwar teurer als das Flora LSM303-Modul, gibt aber direkt ein stabiles, neigungskompensiertes Richtungssignal aus.  |
+**J7** <br/> ab v1.2 | Sockel für das Neigungskompensierte Kompass-Modul [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html). Alternativ zum Flora LSM303-Modul.  |
 **J8** <br/> ab v1.3 | Kompatibilität zu Feather M4 Express: Wählt aus, ob Pin A0 (z.B. HUZZAH32 Feather) oder Pin A3 zur Ansteuerung des einen Motorkanals verwendet werden soll. |  
 **LSM303** | Sockel für das accelerometer/magnetometer-Modul [LSM303](https://www.adafruit.com/product/1247) oder andere Pin-kompatible Module der Adafruit [FLORA](https://www.adafruit.com/category/839)-Reihe.
 **LiPo** | JST-Anschluss für einen LiPo-Akku. Für Informationen zu Polung und passenden Akkus, siehe [hier](https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/power-management) |  |
