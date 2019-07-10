@@ -29,7 +29,8 @@ Die aktuelle Platine **v1.2**. In der oberen Abbildung sind Kompassmodul (CMPS12
 
 * 1.2 - Änderungen:
   * Weiterer Sockel (J7) für das Neigungskompensierte Kompass-Modul 
-    [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html).
+    [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html). Dieses ist zwar 
+    teurer als das Flora LSM303-Modul, gibt aber direkt ein stabiles, neigungskompensiertes Richtungssignal aus. 
   * Möglichkeit des "current-sensing" für die beiden Gleichstrommotoren über die A/D-Kanäle #6 und #7.
   * Anschlüsse wurden umsortiert um mehr Platz auf der Platine zu schaffen.
 
