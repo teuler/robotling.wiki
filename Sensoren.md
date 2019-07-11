@@ -7,4 +7,5 @@ GP2Y0A41SK0F | Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur 
 | | | 
 | **Kompass-Module** | | 
 Flora LSM303 | Kompass mit Lagesensor; wird derzeit nur zur Lageerkennung (Roboter aufrecht oder nicht) genutzt. | 
+CMPS12 | Alternativer neigungskompensierter Kompass mit Lagesensor; wird derzeit nur zur Lageerkennung (Roboter aufrecht oder nicht) genutzt. | Treiber: [compass_cmps12.py](https://github.com/teuler/robotling/blob/master/code/sensors/compass_cmps12.py)
 | | | 
