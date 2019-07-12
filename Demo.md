@@ -176,4 +176,4 @@ Hier der Roboter mit der Platinenversion v1.2:
   DIST_CLIFF_CM    = const(13)   # Farer distances are considered cliffs
   ```
 
-Weiter zu [Erweiterungen und Modifikationen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)  
+Weiter zu [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren)  
