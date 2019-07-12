@@ -36,7 +36,8 @@ _Cover-Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen._
 3.4 [Montage des Adapters und des Sensorarms](https://github.com/teuler/robotling/wiki/Zusammenbau-(4))    
 3.5 [Montage von Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))    
 4. ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
-5. [Erweiterungen und Modifikationen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)   
+5. [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren)  
+6. [Erweiterungen und Modifikationen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)   
 
 ## Repository-Struktur 
 
