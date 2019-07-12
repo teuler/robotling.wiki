@@ -9,6 +9,7 @@
 3.4. [Adapter und Sensorarm](https://github.com/teuler/robotling/wiki/Zusammenbau-(4))    
 3.5. [Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))    
 4. ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
-5. [Erweiterungen ...](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)  
+5. [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren)  
+6. [Erweiterungen ...](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)  
 
 
