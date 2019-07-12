@@ -12,3 +12,5 @@ CMPS12 | Alternativer Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop); l
 | |  
 | **Verschiedenes** |  
 dotstar FeatherWing | Anzeige mit 6x12 RGB-LEDs vom Typ "DotStars" zum Aufstecken auf das HUZZAH32-Modul. <br> Treiber: [`dotstar.py`](https://github.com/teuler/robotling/blob/master/code/driver/dotstar.py); zum Einbinden `"dotstar_feather"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen. <br> Das Modul muss modifiziert werden, damit es bei der aktuellen Pin-Belegung angesteuert werden kann. Siehe dazu [Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen).
+
+Weiter zu [Erweiterungen und Modifikationen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)  
