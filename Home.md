@@ -51,7 +51,7 @@ _Cover-Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen._
 │   ├───motors                  - Motor-Klassen
 │   ├───platform                - Klassen für Plattformunabhängigkeit
 │   │   ├───huzzah32              - für Adafruit Feather HUZZAH32 mit ESP32
-│   │   └───m4ex                  - für Adafruit Feather M4 Express (TODO)
+│   │   └───m4ex                  - für Adafruit Feather M4 Express
 │   │       └───circuitpython     
 │   └───sensors                 - Sensor-Klassen 
 ├───pictures                    Bilder für Wiki
