@@ -1,8 +1,8 @@
 ## Erweiterungen
 
-[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png" alt="Drawing" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png) 
-
 ### "DotStar FeatherWing"
+
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png" alt="Drawing" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png) 
 
 Auf das Feather-Modul mit dem Mikroprozessor können sogenannte FeatherWings aufgesteckt werden, wie z.B. das [Adafruit DotStar FeatherWing](https://www.adafruit.com/product/3449), das eine 6x12 Matrix aus RGB-LEDs enthält. Im Bild rechts sieht man das Modul auf einen HexBot aufgesteckt. 
 
