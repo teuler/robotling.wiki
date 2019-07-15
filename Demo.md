@@ -2,7 +2,7 @@
 
 Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Software entweder mit `ampy` oder der `pymakr`-Erweiterung von Atom hochladen (siehe [Installation](https://github.com/teuler/robotling/wiki/Installation)). Im folgenden wird die `pymakr`-Option beschrieben. 
 
-### Vorbereitung
+### Vorbereiten, ...
 
 1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling_board_version.py)):
    ```
