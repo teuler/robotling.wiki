@@ -3,7 +3,7 @@
 - [GP2Y0A41SK0F](#GP2Y0A41SK0F) - Sharp Infrarot-Distanzsensor
 - [VL6180X](#VL6180X) - "time-of-flight" Distanzsensor
 - [Flora LSM303](#LSM303) - Kompass mit Lagesensor (Beschleunigungssensor)
-- Flora LSM9DS0](#LSM9DS0) - Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop)
+- [Flora LSM9DS0](#LSM9DS0) - Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop)
 - [CMPS12](#CMPS12) - Neigungskompensierter Kompass (Beschleunigungssensor/Gyroskop)
 
 #### <a name="GP2Y0A41SK0F"></a> GP2Y0A41SK0F 
