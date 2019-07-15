@@ -6,6 +6,10 @@
 - [Flora LSM9DS0](#LSM9DS0) - Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop)
 - [CMPS12](#CMPS12) - Neigungskompensierter Kompass (Beschleunigungssensor/Gyroskop)
 
+## Sensoren 
+
+### Distanzsensoren
+
 #### <a name="GP2Y0A41SK0F"></a> GP2Y0A41SK0F 
 Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur Detektion von Hindernissen und Abgründen. 
 
@@ -21,7 +25,7 @@ Zum Einbinden `"vl6180x"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https
 
 Treiber: [`vl6180x.py`](https://github.com/teuler/robotling/blob/master/code/sensors/adafruit_tof_ranging.py)
 
-## Sensoren - Kompass-Module
+### Kompass-Module
   
 ####  <a name="LSM303"></a> Flora LSM303 
 
@@ -51,11 +55,9 @@ Treiber: [`compass_cmps12.py`](https://github.com/teuler/robotling/blob/master/c
 
 #### dotstar FeatherWing 
 
-Anzeige mit 6x12 RGB-LEDs vom Typ "DotStars" zum Aufstecken auf das HUZZAH32-Modul. 
+Anzeige mit 6x12 RGB-LEDs vom Typ "DotStars" zum Aufstecken auf das HUZZAH32-Modul. **Achtung:** Das Modul muss modifiziert werden, damit es bei der aktuellen Pin-Belegung angesteuert werden kann. Siehe dazu [Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen).
 
 Zum Einbinden `"dotstar_feather"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen. 
-
-**Achtung:** Das Modul muss modifiziert werden, damit es bei der aktuellen Pin-Belegung angesteuert werden kann. Siehe dazu [Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen).
 
 Treiber: [`dotstar.py`](https://github.com/teuler/robotling/blob/master/code/driver/dotstar.py)
 
