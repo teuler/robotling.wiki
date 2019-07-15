@@ -1,10 +1,12 @@
 ## Sensoren 
 
 - [GP2Y0A41SK0F](#GP2Y0A41SK0F) - Sharp Infrarot-Distanzsensor
-- [VL6180X](#VL6180X)
-- Distanzsensoren
+- [VL6180X](#VL6180X) - "time-of-flight" Distanzsensor
+- [Flora LSM303](#LSM303) - Kompass mit Lagesensor (Beschleunigungssensor)
+- Flora LSM9DS0](#LSM9DS0) - Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop)
+- [CMPS12](#CMPS12) - Neigungskompensierter Kompass (Beschleunigungssensor/Gyroskop)
 
-#### GP2Y0A41SK0F 
+#### <a name="GP2Y0A41SK0F"></a> GP2Y0A41SK0F 
 Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur Detektion von Hindernissen und Abgründen. 
 
 Der Sensor wird automatisch eingebunden, falls kein anderer Entfernungssensor angemeldet wurde. Die Nummer des AI-Pins, an den der Sensor angeschlossen ist, muss in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) unter `AI_CH_IR_RANGING` definiert werden.
@@ -21,7 +23,7 @@ Treiber: [`vl6180x.py`](https://github.com/teuler/robotling/blob/master/code/sen
 
 ## Sensoren - Kompass-Module
   
-#### Flora LSM303 
+####  <a name="LSM303"></a> Flora LSM303 
 
 Kompass mit Lagesensor (Beschleunigungssensor). 
 
@@ -29,7 +31,7 @@ Zum Einbinden `"lsm303"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https:
 
 Treiber: [`lsm303.py`](https://github.com/teuler/robotling/blob/master/code/driver/lsm303.py)
 
-#### Flora LSM9DS0 
+####  <a name="LSM9DS0"></a> Flora LSM9DS0 
 
 Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop). 
 
@@ -37,7 +39,7 @@ Zum Einbinden `"lsm9ds0"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https
 
 Treiber: [`lsm9ds0.py`](https://github.com/teuler/robotling/blob/master/code/driver/lsm9ds0.py)
 
-#### CMPS12 
+####  <a name="CMPS12"></a> CMPS12 
 
 Alternativer Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop), der bereits neigungskompensierte Richtungsinformation liefert.
 
