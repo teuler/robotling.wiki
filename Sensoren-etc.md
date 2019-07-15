@@ -1,7 +1,5 @@
-## Sensoren
+## Sensoren - Distanzsensoren
 
-### Distanzensoren
-  
 #### GP2Y0A41SK0F 
 Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur Detektion von Hindernissen und Abgründen. 
 
@@ -17,7 +15,7 @@ Zum Einbinden `"vl6180x"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https
 
 Treiber: [`vl6180x.py`](https://github.com/teuler/robotling/blob/master/code/sensors/adafruit_tof_ranging.py)
 
-### Kompass-Module
+## Sensoren - Kompass-Module
   
 #### Flora LSM303 
 
