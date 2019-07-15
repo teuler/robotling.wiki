@@ -1,9 +1,15 @@
 ## Sensoren und andere "Geräte"
 
-Modul | Beschreibung, Treiber und Verwendung
-:--- | :--- 
-| **Distanzensoren** |  
-GP2Y0A41SK0F | Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur Detektion von Hindernissen und Abgründen. <br> Treiber: [`sharp_ir_ranging.py`](https://github.com/teuler/robotling/blob/master/code/sensors/sharp_ir_ranging.py); wird automatisch eingebunden, falls kein anderer Entfernungssensor angemeldet wurde. Die Nummer des AI-Pins, an den der Sensor angeschlossen ist, muss in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) unter `AI_CH_IR_RANGING` definiert werden.
+### Distanzensoren
+  
+#### GP2Y0A41SK0F 
+Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur Detektion von Hindernissen und Abgründen. 
+
+Der Sensor wird automatisch eingebunden, falls kein anderer Entfernungssensor angemeldet wurde. Die Nummer des AI-Pins, an den der Sensor angeschlossen ist, muss in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) unter `AI_CH_IR_RANGING` definiert werden.
+
+Treiber: [`sharp_ir_ranging.py`](https://github.com/teuler/robotling/blob/master/code/sensors/sharp_ir_ranging.py)
+
+
 VL6180X | Präziser ["time-of-flight"](https://learn.adafruit.com/adafruit-vl6180x-time-of-flight-micro-lidar-distance-sensor-breakout) Distanzsensor für den Bereich von 0.5 - 20 cm. Der Raumwinkel, in dem gemessen wird, ist kleiner als z.B. der eines Infrarot-Distanzsensors. Daher muss man die Strategie, mit der Hindernisse bzw. Abgründe vor dem Roboter detektiert werden, wahrscheinlich anpassen (z.B. mehr Messpunkte). <br> Treiber: [`vl6180x.py`](https://github.com/teuler/robotling/blob/master/code/sensors/adafruit_tof_ranging.py); zum Einbinden `"vl6180x"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen.
 | |  
 | **Kompass-Module** |  
