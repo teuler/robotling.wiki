@@ -19,66 +19,88 @@ Vorbereitung:
    ```
    **Anmerkung**: im letzten Release des Codes war dieser Parameter noch in `main.py` (ziemlich am Ende der Datei).
   
-   Hier die gesamte (derzeitige) Datei `hexbug_config.py` mit den Parameters und kurzen Erläuterungen:
+   Hier der Ausschnitt der (derzeitigen) `hexbug_config.py`-Datei, der die vom Benutzer modifizierbaren Parameter enthält:
    ```
    # ---------------------------------------------------------------------
-   # hexbug_config.py
-   # Configuration file for HexBug robotling
-   #
-   # *** Blue HexBug ***
-   # ---------------------------------------------------------------------
-   # Allow to use robotling GUI running on a PC to use the same
-   # configuration file as the MicroPython code
-   try:
-     from micropython import const
-     from robotling_board import *
-   except ModuleNotFoundError:
-     const = lambda x : x
-     DIO0  = None
-
+   # USER SECTION
+   # ==>
+   # 
    # Tilt-sensing
    PIRO_MAX_ANGLE   = const(25)   # Maximal tilt (i.e. pitch/roll) allowed
                                   # .. before robot responds
    # Obstacle/cliff detection
    # (Scan positions for obstacles/cliffs checks as head turn durations list [ms])
    IR_SCAN_POS      = [-450, 500, -250]
+   IR_SCAN_POS_DEG  = [-35, 0, 35]
+   IR_SCAN_CONE_DEG = const(30)
    AI_CH_IR_RANGING = const(0)    # Analog-In channel for IR distance sensor
    DIST_OBST_CM     = const(7)    # Lower distances are considered obstacles
    DIST_CLIFF_CM    = const(16)   # Farer distances are considered cliffs
-   
-   # Servo settings
+
+   # Servo settings 
    DO_CH_DIST_SERVO = DIO0        # Digital-Out channel for distance sensor servo
    MIN_DIST_SERVO   = const(45)   # Limits of servo that holds the arm with the
    MAX_DIST_SERVO   = const(-45)  # .. IR distance sensor in [°]
    MIN_US_SERVO     = const(1322) # Minimum timing of servo in [us]
    MAX_US_SERVO     = const(2350) # Maximum timing of servo in [us]
    SCAN_DIST_SERVO  = const(-25)  # Angle of IR distance sensor arm
-   
-   # Period of timer that keeps sensor values updated, the NeoPixel pulsing,
+
+   # Period of timer that keeps sensor values updated, the NeoPixel pulsing,   
    # and checks for tilt (in [ms])
    TM_PERIOD        = const(50)
-   
+
    # Default motor speeds ..
    SPEED_WALK       = const(-75)  # -55,-70 .. for walking forwards
    SPEED_TURN       = const(35)   # +25,+30 .. for turning head when changing direction
    SPEED_TURN_DELAY = const(900)  #
    SPEED_BACK_DELAY = const(500)  #
    SPEED_SCAN       = const(55)   # 40 .. for turning head when scanning
-   
+
+   # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
    # Options, depending on board and sensor complement
-   USE_LOAD_SENSING = const(0)    # Use AI channels #6,7 for load-sensing (> v1.1)
-   USE_POWER_SHD    = const(0)    # Use ENAB_5V (voltage regulator off)   (> v1.1)
-   
-   # Options, "behaviours"
-   DO_LOOK_AROUND   = const(30)   # Use "looking around", as probabilty, [‰]
-   DO_TAKE_NAPS     = const(0)    # Use "nap", as probability, [‰], e.g. 10
-   
+   USE_LOAD_SENSING = const(1)    # Use AI channels #6,7 for load-sensing (> v1.1)
+   USE_POWER_SHD    = const(1)    # Use ENAB_5V (voltage regulator off)   (> v1.1)
+   SEND_TELEMETRY   = const(1)    # only w/ESP32
+
+   # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   # "Behaviours" and their parameters
+   #
+   # Look around
+   DO_LOOK_AROUND   = const(30)   # =probabilty ([‰]) to activate behaviour
+
+   # Take a nap
+   # If activated, the roboter falls asleep from time to time. When this happens,
+   # the processor and all on-board electronics go to deep sleep or are turned
+   # off. The roboter wakes up after a random number of seconds.
+   # (only with ESP32, needs `USE_POWER_SHD` enabled)
+   DO_TAKE_NAPS     = const(0)    # =probability, [‰]to activate behaviour
+
+   # Find light source
+   # Uses a photodiode pair to home in on a light source. Give pins that connect
+   # to the photodiodes in `AI_CH_LIGHT_R` and `AI_CH_LIGHT_L`.
+   # (obviously, does not work together `DO_WALK_STRAIGHT`)
+   DO_FIND_LIGHT    = const(1)    # 1=enabled
+   AI_CH_LIGHT_R    = const(3)
+   AI_CH_LIGHT_L    = const(2)
+
+   # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+   # "Behaviors", not yet fully implemented/tested
+   #
+   # Use the compass to walk straight ahead
+   DO_WALK_STRAIGHT = const(0)
+   HEAD_ADJUST_FACT = const(-1)   #
+   HEAD_ADJUST_THR  = const(5)    # [°]
+
+   # - - - - - - - - - - - - - - - - - - -  - - - - - - - - - - - - - - - -
    # Additional devices plugged into the robotling board
    MORE_DEVICES     = ["compass_cmps12"]
    #MORE_DEVICES    = ["compass_cmps12", "vl6180x"]
    #MORE_DEVICES    = ["lsm303"]
-   #MORE_DEVICES    = ["lsm303", "dotstar_feather"]
    #MORE_DEVICES    = ["lsm9ds0"]
+   #MORE_DEVICES    = ["lsm303", "dotstar_feather"]
+
+   # <==
+   # ----------------------------------------------------------------------------
    ```
 
 3. Die Demo verwendet kein WLAN, weswegen diese Funktion in `boot.py` deaktiviert ist:
