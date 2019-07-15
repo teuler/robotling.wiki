@@ -10,7 +10,7 @@ Vorbereitung:
    # Robotling board version
    BOARD_VER = const(100)
    ```
-2. Die Datei `hexbug_config.py` enthält Parameter, die man ggf. noch an den eigenen HexBug-Roboter anpassen muss. Diese befinden sich im Bereich `USER SECTION`. So z.B. muss man je nachdem, mit welchem Kompass das Board bestückt ist, die "Geräteliste" anpassen, die der Instanz des Roboters (`HexBug`-Klasse) übergeben wird. Hier der entsprechende Ausschnitt von `hexbug_config.py: 
+2. Die Datei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) enthält Parameter, die man ggf. noch an den eigenen HexBug-Roboter anpassen muss. Diese befinden sich im Bereich `USER SECTION`. So z.B. muss man je nachdem, mit welchem Kompass das Board bestückt ist, die "Geräteliste" anpassen, die der Instanz des Roboters (`HexBug`-Klasse) übergeben wird. Hier der entsprechende Ausschnitt von `hexbug_config.py`: 
    ```
    [...]
    # Additional devices plugged into the robotling board
@@ -25,8 +25,7 @@ Vorbereitung:
    ... wenn das Flora LSM303-Kompassmodul auf das Board gelötet und auf den HUZZAH32 ein DotStar-Feathermodul gesteckt 
    wurde.
 
-  
-   Hier der Ausschnitt der (derzeitigen) `hexbug_config.py`-Datei, der die vom Benutzer modifizierbaren Parameter enthält:
+   Hier der Ausschnitt der (derzeitigen) [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py), der die vom Benutzer modifizierbaren Parameter enthält:
    ```
    # ---------------------------------------------------------------------
    # USER SECTION
