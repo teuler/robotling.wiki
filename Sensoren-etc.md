@@ -15,7 +15,7 @@ Präziser ["time-of-flight"](https://learn.adafruit.com/adafruit-vl6180x-time-of
 
 Zum Einbinden `"vl6180x"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen.
 
-Treiber: [`vl6180x.py`](https://github.com/teuler/robotling/blob/master/code/sensors/adafruit_tof_ranging.py);
+Treiber: [`vl6180x.py`](https://github.com/teuler/robotling/blob/master/code/sensors/adafruit_tof_ranging.py)
 
 ### Kompass-Module
   
@@ -29,13 +29,17 @@ Treiber: [`lsm303.py`](https://github.com/teuler/robotling/blob/master/code/driv
 
 #### Flora LSM9DS0 
 
-Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop). Zum Einbinden `"lsm9ds0"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen.
+Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop). 
+
+Zum Einbinden `"lsm9ds0"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen.
 
 Treiber: [`lsm9ds0.py`](https://github.com/teuler/robotling/blob/master/code/driver/lsm9ds0.py)
 
 #### CMPS12 
 
-Alternativer Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop); liefert bereits neigungskompensierte Richtungsinformation. Zum Einbinden, `"compass_cmps12"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen.
+Alternativer Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop), der bereits neigungskompensierte Richtungsinformation liefert.
+
+Zum Einbinden, `"compass_cmps12"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen.
 
 Treiber: [`compass_cmps12.py`](https://github.com/teuler/robotling/blob/master/code/sensors/compass_cmps12.py)
 
@@ -43,7 +47,9 @@ Treiber: [`compass_cmps12.py`](https://github.com/teuler/robotling/blob/master/c
 
 #### dotstar FeatherWing 
 
-Anzeige mit 6x12 RGB-LEDs vom Typ "DotStars" zum Aufstecken auf das HUZZAH32-Modul. Zum Einbinden `"dotstar_feather"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen. 
+Anzeige mit 6x12 RGB-LEDs vom Typ "DotStars" zum Aufstecken auf das HUZZAH32-Modul. 
+
+Zum Einbinden `"dotstar_feather"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen. 
 
 **Achtung:** Das Modul muss modifiziert werden, damit es bei der aktuellen Pin-Belegung angesteuert werden kann. Siehe dazu [Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen).
 
