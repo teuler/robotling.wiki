@@ -2,7 +2,7 @@
 
 Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Software entweder mit `ampy` oder der `pymakr`-Erweiterung von Atom hochladen (siehe [Installation](https://github.com/teuler/robotling/wiki/Installation)). Im folgenden wird die `pymakr`-Option beschrieben. 
 
-### Vorbereitung:
+### Vorbereitung
 
 1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling_board_version.py)):
    ```
@@ -135,7 +135,7 @@ Nun schließt man das HUZZAH32-Modul (mit dem ESP32) über ein USB-Kabel an den 
 
 Da die Demo sofort startet und der Roboter eher nicht mit dem Kabel losrennen sollte, empfiehlt es sich, ihn vor dem Laden der Demo-Software auf die Seite legen. Der Demo-Code liest den Lagesensor ("accelerometer") im Kompass aus und wenn der Roboter nicht aufrecht ist, werden alle Motoren abgeschaltet - er hört auf zu zappeln - und der NeoPixel pulsiert blau.
 
-## ... und die Demo starten
+### ... und Code hochladen
 
 Erst schaltet man das "robotling"-Board an (Schalter neben dem Akku-Anschluß), um die 5V-Versorgung zu aktivieren.  
 
@@ -156,6 +156,8 @@ DC motor A is ready.
 DC motor B is ready.
 Entering loop ...
 ```
+
+## ... und die Demo starten
 
 Der NeoPixel sollte nun anfangen blau zu pulsieren. Jetzt kann man das USB-Kabel abziehen.  
 
