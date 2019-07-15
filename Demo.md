@@ -2,7 +2,7 @@
 
 Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Software entweder mit `ampy` oder der `pymakr`-Erweiterung von Atom hochladen (siehe [Installation](https://github.com/teuler/robotling/wiki/Installation)). Im folgenden wird die `pymakr`-Option beschrieben. 
 
-Vorbereitung:
+### Vorbereitung:
 
 1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling_board_version.py)):
    ```
@@ -128,6 +128,8 @@ Vorbereitung:
    [...]
    ```
    Über die `webrepl`-Option kann man [hier](http://docs.micropython.org/en/v1.9.4/esp8266/esp8266/tutorial/repl.html?highlight=webrepl) nachlesen.
+
+### ... anschließen ...
 
 Nun schließt man das HUZZAH32-Modul (mit dem ESP32) über ein USB-Kabel an den PC an; die gelbe LED auf dem HUZZAH32-Modul sollte je nach Ladezustand des Akkus aufleuchten. Dauerhaftes Leuchten bedeutet, dass der Akku geladen wird; flickert die LED, ist der Akku voll und die Ladung wird erhalten. In der `pymakr`-Erweiterung setzt man die richtige USB-Schnittstelle (den virtuellen COM-Port) und das Verzeichnis mit der Demo-Software (`...\code`). 
 
