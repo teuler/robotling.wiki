@@ -4,7 +4,7 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 Vorbereitung:
 
-1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in `robotling_board_version.py`):
+1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling_board_version.py)):
    ```
    [...]
    # Robotling board version
