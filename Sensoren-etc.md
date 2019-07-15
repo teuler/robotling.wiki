@@ -1,4 +1,8 @@
-## Sensoren - Distanzsensoren
+## Sensoren 
+
+- [GP2Y0A41SK0F](#GP2Y0A41SK0F) - Sharp Infrarot-Distanzsensor
+- [VL6180X](#VL6180X)
+- Distanzsensoren
 
 #### GP2Y0A41SK0F 
 Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur Detektion von Hindernissen und Abgründen. 
@@ -7,7 +11,7 @@ Der Sensor wird automatisch eingebunden, falls kein anderer Entfernungssensor an
 
 Treiber: [`sharp_ir_ranging.py`](https://github.com/teuler/robotling/blob/master/code/sensors/sharp_ir_ranging.py)
 
-#### VL6180X 
+#### <a name="VL6180X"></a> VL6180X
 
 Präziser ["time-of-flight"](https://learn.adafruit.com/adafruit-vl6180x-time-of-flight-micro-lidar-distance-sensor-breakout) Distanzsensor für den Bereich von 0.5 - 20 cm. Der Raumwinkel, in dem gemessen wird, ist kleiner als z.B. der eines Infrarot-Distanzsensors. Daher muss man die Strategie, mit der Hindernisse bzw. Abgründe vor dem Roboter detektiert werden, wahrscheinlich anpassen (z.B. mehr Messpunkte). 
 
