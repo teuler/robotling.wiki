@@ -1,10 +1,9 @@
-## Sensoren 
-
 - [GP2Y0A41SK0F](#GP2Y0A41SK0F) - Sharp Infrarot-Distanzsensor
 - [VL6180X](#VL6180X) - "time-of-flight" Distanzsensor
 - [Flora LSM303](#LSM303) - Kompass mit Lagesensor (Beschleunigungssensor)
 - [Flora LSM9DS0](#LSM9DS0) - Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop)
 - [CMPS12](#CMPS12) - Neigungskompensierter Kompass (Beschleunigungssensor/Gyroskop)
+- [DotStar FeatherWing](#DotStar) - Anzeige mit 6x12 RGB-LEDs
 
 ## Sensoren 
 
@@ -39,9 +38,8 @@
 
 ## Anzeigen
 
-<a name="DotStar"></a> **DotStar FeatherWing** - Anzeige mit 6x12 RGB-LEDs vom Typ "DotStars" zum Aufstecken auf das HUZZAH32-Modul. 
+<a name="DotStar"></a> **DotStar FeatherWing** - Anzeige mit 6x12 RGB-LEDs vom Typ "DotStars" zum Aufstecken auf das HUZZAH32-Modul. **Achtung:** Das Modul muss modifiziert werden, damit es bei der aktuellen Pin-Belegung angesteuert werden kann. Siehe dazu [Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen).
 
-- **Achtung:** Das Modul muss modifiziert werden, damit es bei der aktuellen Pin-Belegung angesteuert werden kann. Siehe dazu [Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen).
 - Zum Einbinden `"dotstar_feather"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen. 
 - Treiber: [`dotstar.py`](https://github.com/teuler/robotling/blob/master/code/driver/dotstar.py)
 
