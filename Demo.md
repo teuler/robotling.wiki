@@ -25,7 +25,7 @@ Vorbereitung:
    ... wenn das Flora LSM303-Kompassmodul auf das Board gelötet und auf den HUZZAH32 ein DotStar-Feathermodul gesteckt 
    wurde.
 
-   Hier der Ausschnitt der (derzeitigen) [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py), der die vom Benutzer modifizierbaren Parameter enthält:
+   Hier der Ausschnitt von [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) mit den vom Benutzer modifizierbaren Parametern:
    ```
    [...]
    # ---------------------------------------------------------------------
@@ -65,9 +65,9 @@ Vorbereitung:
 
    # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
    # Options, depending on board and sensor complement
-   USE_LOAD_SENSING = const(1)    # Use AI channels #6,7 for load-sensing (> v1.1)
-   USE_POWER_SHD    = const(1)    # Use ENAB_5V (voltage regulator off)   (> v1.1)
-   SEND_TELEMETRY   = const(1)    # only w/ESP32
+   USE_LOAD_SENSING = const(0)    # Use AI channels #6,7 for load-sensing (> v1.1)
+   USE_POWER_SHD    = const(0)    # Use ENAB_5V (voltage regulator off)   (> v1.1)
+   SEND_TELEMETRY   = const(0)    # only w/ESP32
 
    # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
    # "Behaviours" and their parameters
@@ -86,7 +86,7 @@ Vorbereitung:
    # Uses a photodiode pair to home in on a light source. Give pins that connect
    # to the photodiodes in `AI_CH_LIGHT_R` and `AI_CH_LIGHT_L`.
    # (obviously, does not work together `DO_WALK_STRAIGHT`)
-   DO_FIND_LIGHT    = const(1)    # 1=enabled
+   DO_FIND_LIGHT    = const(0)    # 1=enabled
    AI_CH_LIGHT_R    = const(3)
    AI_CH_LIGHT_L    = const(2)
 
@@ -100,11 +100,11 @@ Vorbereitung:
 
    # - - - - - - - - - - - - - - - - - - -  - - - - - - - - - - - - - - - -
    # Additional devices plugged into the robotling board
-   MORE_DEVICES     = ["compass_cmps12"]
-   #MORE_DEVICES    = ["compass_cmps12", "vl6180x"]
-   #MORE_DEVICES    = ["lsm303"]
-   #MORE_DEVICES    = ["lsm9ds0"]
-   #MORE_DEVICES    = ["lsm303", "dotstar_feather"]
+   # Possible devices: 
+   # - Compass modules     : "compass_cmps12", "lsm303", "lsm9ds0" 
+   # - ToF distance sensor : "vl6180x" 
+   # - Display             : "dotstar_feather"
+   MORE_DEVICES    = ["lsm303"]
 
    # <==
    # ----------------------------------------------------------------------------
@@ -205,4 +205,4 @@ Hier der Roboter mit der Platinenversion v1.2:
   DIST_CLIFF_CM    = const(13)   # Farer distances are considered cliffs
   ```
 
-Weiter zu [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc)  
+Weiter zu ["Verhalten"](https://github.com/teuler/robotling/wiki/Verhalten)  
