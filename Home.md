@@ -35,9 +35,10 @@ _Cover-Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen._
 3.3 [HexBug-Spinne zerlegen](https://github.com/teuler/robotling/wiki/Zusammenbau-(3))    
 3.4 [Montage des Adapters und des Sensorarms](https://github.com/teuler/robotling/wiki/Zusammenbau-(4))    
 3.5 [Montage von Akku und Platine](https://github.com/teuler/robotling/wiki/Zusammenbau-(5))    
-4. ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)    
-5. [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc)  
-6. [Erweiterungen und Modifikationen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)   
+4. ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)   
+5. ["Verhalten"](https://github.com/teuler/robotling/wiki/Verhalten)  
+6. [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc)  
+7. [Erweiterungen und Modifikationen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)   
 
 ## Repository-Struktur 
 
