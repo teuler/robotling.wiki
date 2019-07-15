@@ -27,6 +27,7 @@ Vorbereitung:
 
    Hier der Ausschnitt der (derzeitigen) [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py), der die vom Benutzer modifizierbaren Parameter enthält:
    ```
+   [...]
    # ---------------------------------------------------------------------
    # USER SECTION
    # ==>
