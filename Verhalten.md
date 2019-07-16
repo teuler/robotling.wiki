@@ -15,9 +15,8 @@ Wenn dieses Verhalten aktiviert ist, schaltet sich der Roboter von Zeit zu Zeit 
 DO_TAKE_NAPS     = const(0)    # =probability ([‰]) to activate behaviour
 NAP_FROM_S       = const(5)    # range of random numbers to sleep ...
 NAP_TO_S         = const(50)   # ... in [s]
-
 ```
-Der Wert von `DO_TAKE_NAPS`wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus. `NAP_FROM_S` und `NAP_TO_S` legt den Bereich der Zufallswerte für die Schlafzeit fest (`random.randint(NAP_FROM_S, NAP_TO_S)`).
+Der Wert von `DO_TAKE_NAPS`wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus. Die Konstanten `NAP_FROM_S` und `NAP_TO_S` legen den Bereich der Zufallswerte für die Schlafzeit fest (`random.randint(NAP_FROM_S, NAP_TO_S)`).
 
 Um das Board abschalten zu können, muss ein 5V-Spannungsregler mit Shutdown-Pin ([U1V11F5](https://www.pololu.com/product/2562), siehe [Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2)) unter "Optional") verwendet und die Konstante `USE_POWER_SHD` auf den Wert `1` gesetzt werden.
 
