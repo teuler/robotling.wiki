@@ -39,7 +39,7 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 **Optional** | (ab v1.2) |
 | | | 
 1x CMPS12 | Neigungskompensierter Kompass (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
-1x U1V11F5 | 5V Step-Up-Spannungsregler-ModulSpannungswandler mit Shutdown-Pin (als Ersatz für den U1V10F5) | [Pololu](https://www.pololu.com/product/2562))
+1x U1V11F5 | 5V Step-Up-Spannungsregler **mit Shutdown-Pin** (als Ersatz für den U1V10F5) | [Pololu](https://www.pololu.com/product/2562)
 | | | 
 **Optional für "current sensing"** |  (ab v1.2) | 
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
