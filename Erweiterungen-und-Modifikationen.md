@@ -1,6 +1,9 @@
+- [DotStar FeatherWing](#DotStar)
+- [M4 Express Feather](#M4)
+
 ## Erweiterungen
 
-### "DotStar FeatherWing"
+### <a name="DotStar"></a> "DotStar FeatherWing"
 
 [<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png" alt="Drawing" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png) 
 
@@ -20,7 +23,7 @@ Die der Python-Treiber (`...\driver\dotstar.py`) basiert auf dem [entsprechenden
 
 ## Modifikationen
 
-### Andere Feather-Module
+### <a name="M4"></a> Andere Feather-Module
 
 Der Demo-Code wurde auch mit CircuitPython und [Adafruits Feather M4 Express](https://www.adafruit.com/product/3857) getestet. Das M4 Express-Modul enthält statt eines ESP32 einen ATSAMD51 Cortex M4-Mikrokontroller. Dieser verfügt zwar weder über Bluetooth noch WLAN, hat dafür aber einen onboard-NeoPixel, ein kleines Experimentierfeld und eine etwas schnellere FPU.
 
