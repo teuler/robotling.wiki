@@ -2,7 +2,7 @@ In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotl
 
 ### "Look around"
 
-Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert. Dieses Verhalten hat keinen weitern Nutzen, außer dass es den Roboter "lebendiger" wirken lässt. Die Häufigkeit, mit der das Verhalten aufgerufen wird, kann man über die Konstante `DO_LOOK_AROUND` in `hexbug_config.py` steuern:
+Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert. Dieses Verhalten hat keinen weiteren Nutzen, außer dass es den Roboter "lebendiger" wirken lässt. Die Häufigkeit, mit der das Verhalten aufgerufen wird, kann man über die Konstante `DO_LOOK_AROUND` in `hexbug_config.py` steuern:
 ```
 DO_LOOK_AROUND   = const(30)   # =probabilty ([‰]) to activate behaviour
 ```
