@@ -7,7 +7,7 @@
 
 [<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png" alt="Drawing" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png) 
 
-Auf das Feather-Modul mit dem Mikroprozessor können sogenannte FeatherWings aufgesteckt werden, wie z.B. das [Adafruit DotStar FeatherWing](https://www.adafruit.com/product/3449), das eine Anzeige, die aus einer 6x12 Matrix von RGB-LEDs besteht. Im Bild rechts sieht man das Modul auf einen Robotling aufgesteckt. 
+Auf das Feather-Modul mit dem Mikroprozessor können sogenannte FeatherWings aufgesteckt werden, wie z.B. das [Adafruit DotStar FeatherWing](https://www.adafruit.com/product/3449), das eine Anzeige enthält, die aus einer 6x12 Matrix von RGB-LEDs besteht. Im Bild rechts sieht man das Modul auf einen Robotling aufgesteckt. 
 
 Dafür müssen die Steuerleitungen der DotStar-Matrix an den I²C Bus-angeschlossen werden (siehe Abbildung rechts):
 
