@@ -1,5 +1,5 @@
-- [DotStar FeatherWing](#DotStar)
-- [M4 Express Feather](#M4)
+- [DotStar FeatherWing](#DotStar) anschliesen
+- [M4 Express Feather](#M4) anstatt HUZZAH32
 
 ## Erweiterungen
 
