@@ -1,5 +1,5 @@
-- [DotStar FeatherWing](#DotStar)-Anzeige anschließen
-- [M4 Express](#M4) anstatt HUZZAH32 Feather-Modul
+- [DotStar FeatherWing-Anzeige anschließen](#DotStar)
+- [M4 Express anstatt HUZZAH32 Feather-Modul](#M4)
 
 ## Erweiterungen
 
