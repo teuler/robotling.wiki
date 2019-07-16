@@ -10,11 +10,14 @@ Der Wert wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus
 
 ### "Take a nap"
 
-Wenn dieses Verhalten aktiviert ist, schaltet sich der Roboter von Zeit zu Zeit ab. Dieses Verhalten demonstriert die Verwendung der Schlafmodi ([`deepsleep`, `lightsleep`](https://micropython-docs-esp32.readthedocs.io/en/esp32_doc/esp32/quickref.html#deep-sleep-mode)) des ESP32. Um zu "schlafen", schaltet der Roboter die 5V-Versorgung des Boards ab und versetzt sich in einen Schlafmodus (derzeit mit `lightsleep`). Nach einer zufälligen Anzahl von Sekunden, wacht er wieder auf. 
+Wenn dieses Verhalten aktiviert ist, schaltet sich der Roboter von Zeit zu Zeit ab. Dieses Verhalten demonstriert die Verwendung der Schlafmodi ([`deepsleep`, `lightsleep`](https://micropython-docs-esp32.readthedocs.io/en/esp32_doc/esp32/quickref.html#deep-sleep-mode)) des ESP32. Um zu "schlafen", schaltet der Roboter die 5V-Versorgung des Boards ab und versetzt sich in einen Schlafmodus (derzeit mit `lightsleep`). Nach einer zufälligen Anzahl von Sekunden, wacht er wieder auf und läuft weiter. 
 ```
 DO_TAKE_NAPS     = const(0)    # =probability ([‰]) to activate behaviour
+NAP_FROM_S       = const(5)    # range of random numbers to sleep ...
+NAP_TO_S         = const(50)   # ... in [s]
+
 ```
-Der Wert wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus. 
+Der Wert von `DO_TAKE_NAPS`wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus. `NAP_FROM_S` und `NAP_TO_S` legt den Bereich der Zufallswerte für die Schlafzeit fest (`random.randint(NAP_FROM_S, NAP_TO_S)`).
 
 Um das Board abschalten zu können, muss ein 5V-Spannungsregler mit Shutdown-Pin ([U1V11F5](https://www.pololu.com/product/2562), siehe [Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2)) unter "Optional") verwendet und die Konstante `USE_POWER_SHD` auf den Wert `1` gesetzt werden.
 
