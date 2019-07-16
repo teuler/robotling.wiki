@@ -2,29 +2,20 @@ In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotl
 
 ### "Look around"
 
-Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert. Die Häufigkeit, mit der das Verhalten aufgerufen wird, kann man über die Konstante `DO_LOOK_AROUND` in `hexbug_config.py` steuern. 
+Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert. Dieses Verhalten hat keinen weitern Nutzen, außer dass es den Roboter "lebendiger" wirken lässt. Die Häufigkeit, mit der das Verhalten aufgerufen wird, kann man über die Konstante `DO_LOOK_AROUND` in `hexbug_config.py` steuern:
 ```
 DO_LOOK_AROUND   = const(30)   # =probabilty ([‰]) to activate behaviour
 ```
-Der Wert wird in Promille angegeben, `0` schaltet das Verhalten aus. 
+Der Wert wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus. 
 
 ### "Take a nap"
-If activated, the roboter falls asleep from time to time. When this happens,
-the processor and all on-board electronics go to deep sleep or are turned
-off. The roboter wakes up after a random number of seconds.
-(only with ESP32, needs `USE_POWER_SHD` enabled)
-   '''
-   DO_TAKE_NAPS     = const(0)    # =probability, [‰]to activate behaviour
-   '''
 
- Find light source
-# Uses a photodiode pair to home in on a light source. Give pins that connect
-# to the photodiodes in `AI_CH_LIGHT_R` and `AI_CH_LIGHT_L`.
-# (obviously, does not work together `DO_WALK_STRAIGHT`)
-DO_FIND_LIGHT    = const(1)    # 1=enabled
-AI_CH_LIGHT_R    = const(3)
-AI_CH_LIGHT_L    = const(2)
+Wenn dieses Verhalten aktiviert ist, schaltet sich der Roboter von Zeit zu Zeit ab. Dieses Verhalten demonstriert die Verwendung der Schlafmodi ([(`deepsleep`, `lightsleep`)](https://micropython-docs-esp32.readthedocs.io/en/esp32_doc/esp32/quickref.html#deep-sleep-mode)) des ESP32. Um zu "schlafen", schaltet der Roboter die 5V-Versorgung des Boards ab und versetzt sich in einen Schlafmodus (derzeit mit `lightsleep`). Nach einer zufälligen Anzahl von Sekunden, wacht er wieder auf. 
 
-
+Um das Board abschalten zu können, muss ein 5V-Spannungsregler mit Shutdown-Pin ([U1V11F5](https://www.pololu.com/product/2562), siehe [Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2) unter "Optional") verwendet und in `hexbug_config.py` die Konstante `USE_POWER_SHD = const(1)` gesetzt werden.
+'''
+DO_TAKE_NAPS     = const(0)    # =probability, [‰]to activate behaviour
+'''
+Der Wert wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus. 
 
 Weiter zu [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc)  
