@@ -3,12 +3,12 @@
 In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) können weitere "Verhaltensweisen" aktiviert werden. Diese benötigen zum Teil weitere [Sensoren](https://github.com/teuler/robotling/wiki/Sensoren-etc) oder [Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen).
 
 **"Look around"** - Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert. Die Häufigkeit, mit der das Verhalten aufgerufen wird, kann man über die Konstante `DO_LOOK_AROUND` in `hexbug_config.py` steuern. 
-'''  
+```
 DO_LOOK_AROUND   = const(30)   # =probabilty ([‰]) to activate behaviour
-'''
+```
+Der Wert wird in Promille angegeben, `0` schaltet das Verhalten aus. 
 
-Take a nap
-If activated, the roboter falls asleep from time to time. When this happens,
+**"Take a nap"** - If activated, the roboter falls asleep from time to time. When this happens,
 the processor and all on-board electronics go to deep sleep or are turned
 off. The roboter wakes up after a random number of seconds.
 (only with ESP32, needs `USE_POWER_SHD` enabled)
