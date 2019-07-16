@@ -10,12 +10,12 @@ Der Wert wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus
 
 ### "Take a nap"
 
-Wenn dieses Verhalten aktiviert ist, schaltet sich der Roboter von Zeit zu Zeit ab. Dieses Verhalten demonstriert die Verwendung der Schlafmodi ([(`deepsleep`, `lightsleep`)](https://micropython-docs-esp32.readthedocs.io/en/esp32_doc/esp32/quickref.html#deep-sleep-mode)) des ESP32. Um zu "schlafen", schaltet der Roboter die 5V-Versorgung des Boards ab und versetzt sich in einen Schlafmodus (derzeit mit `lightsleep`). Nach einer zufälligen Anzahl von Sekunden, wacht er wieder auf. 
+Wenn dieses Verhalten aktiviert ist, schaltet sich der Roboter von Zeit zu Zeit ab. Dieses Verhalten demonstriert die Verwendung der Schlafmodi ([`deepsleep`, `lightsleep`](https://micropython-docs-esp32.readthedocs.io/en/esp32_doc/esp32/quickref.html#deep-sleep-mode)) des ESP32. Um zu "schlafen", schaltet der Roboter die 5V-Versorgung des Boards ab und versetzt sich in einen Schlafmodus (derzeit mit `lightsleep`). Nach einer zufälligen Anzahl von Sekunden, wacht er wieder auf. 
 
-Um das Board abschalten zu können, muss ein 5V-Spannungsregler mit Shutdown-Pin ([U1V11F5](https://www.pololu.com/product/2562), siehe [Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2) unter "Optional") verwendet und in `hexbug_config.py` die Konstante `USE_POWER_SHD = const(1)` gesetzt werden.
-'''
+Um das Board abschalten zu können, muss ein 5V-Spannungsregler mit Shutdown-Pin ([U1V11F5](https://www.pololu.com/product/2562), siehe [Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2) unter "Optional") verwendet und in `hexbug_config.py` die Konstante `USE_POWER_SHD = const(1)` gesetzt werden:
+```
 DO_TAKE_NAPS     = const(0)    # =probability, [‰]to activate behaviour
-'''
+```
 Der Wert wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus. 
 
 Weiter zu [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc)  
