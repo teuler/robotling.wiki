@@ -2,7 +2,7 @@
 
 * Sockel für ein **Mikroprozessor-Board** der Adafruit ["feather"](https://www.adafruit.com/feather)-Familie; derzeit getestet mit dem [HUZZAH32 feather](https://www.adafruit.com/product/3619)-Board, aber andere "feather"-Boards sollten mit leichten Anpassungen an der Software auch funktionieren.
 * 4x 5V-sichere **digitale I/O-Anschlüsse**, jeder mit 5V-Spannungsversorgung (z.B. für Hobby-Servos).
-* 8x 5V-sichere 12-bit **analog A/D-Eingänge**.
+* 8x 5V-sichere 12-bit **analoge Eingänge (A/D-Wandler)**.
 * 1x Anschluss für einen [NeoPixel](https://www.adafruit.com/category/168).
 * 1x **freier I2C-Anschluss** mit 1x digital I/O, 5V- und 3.3V-Spannungsversorgung
 * 1x I2C-Sockel für ein [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html)-Modul mit einem neigungskompensierten Kompass. Dieses kann anstelle des Flora LSM303 Kompassmoduls verwendet werden. Der CMPS12 ist zwar teurer, gibt aber direkt ein kalibriertes, neigungskompensiertes Richtungssignal aus. 
