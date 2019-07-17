@@ -142,10 +142,12 @@ Erst schaltet man das "robotling"-Board an (Schalter neben dem Akku-Anschluß), 
 Nun drückt man den `upload`-Knopf in der `pymakr`-GUI, damit werden vorhandene Dateien im FLASH des ESP32 gelöscht und der Inhalt des gesetzten Verzeichnisses inklusive aller Unterordner in den FLASH geschrieben. Anschließend bootet der ESP32 und MicroPython führt zunächst `boot.py` und dann `main.py` aus. Wenn alles korrekt installiert und angeschlossen ist, sollten Bootmeldungen den erfolgreichen Start der Demo anzeigen, z.B.:
 
 ```
-Robotling (board v1.20, software v0.1.4.0) w/ MicroPython 1.9.4 (esp32)
+Robotling (board v1.20, software v0.1.7.0) w/ MicroPython 1.11.0 (esp32)
 Initializing ...
 [     mcp3208] 8-channel A/D converter             (0.1.1.0): ok
 [     drv8835] 2-channel DC motor driver           (0.1.1.0): ok
+Scanning I2C bus ...
+... 3 device(s) found ([29, 96, 107])
 [   CMPS12_v2] Compass w/ tilt-compensation        (0.1.0.0): ok
 NeoPixel ready.
 ... done.
@@ -180,13 +182,13 @@ Hier der Roboter mit der Platinenversion v1.2:
   Roboter aber per USB-Kabel an den PC angeschlossen und die Ausführung der Demo mit "Ctr-C" unterbrochen werden:
   ```
   Loop stopped.
-  Memory     : 37% of 109kB heap RAM used.
-  Battery    : 4.3V, ~101% charged
-  Performance: spin:  8.106ms @ 20.0Hz ~16%
+  Memory     : 37% of 117kB heap RAM used.
+  Battery    : 4.1V, ~99% charged
+  Performance: spin:  9.615ms @ 20.0Hz ~19%
   ---
-  MicroPython v1.9.4-683-gd94aa577a on 2018-11-11; ESP32 module with ESP32
+  MicroPython v1.11-126-g7c2e83324 on 2019-07-07; ESP32 module with ESP32
   Type "help()" for more information.
-  >>>
+  >>>  
   ```
   Nun hat man eine REPL-Verbindung zu MicroPython und ruft die Hilfsroutine auf. Dabei gibt `angle` den Winkel 
   für den Servomotor mit dem Distanzsensor an; `trials` die Anzahl der Messungen. Die Ergebnisse werden ständig 
