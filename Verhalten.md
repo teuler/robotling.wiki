@@ -7,6 +7,17 @@ weitere [Sensoren](https://github.com/teuler/robotling/wiki/Sensoren-etc) oder
 - ["Take a nap"](#TakeANap)
 - ["Find light"](#FindLight)
 
+
+.center[
+
+![My image](https://upload.wikimedia.org/wikipedia/commons/b/be/Sharingan_triple.svg)
+
+.caption[
+**Fig. 1:** Image caption
+]
+
+]
+
 ### <a name="LookAround"></a> "Look around"
 
 Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert.
