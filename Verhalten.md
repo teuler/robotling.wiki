@@ -7,17 +7,6 @@ weitere [Sensoren](https://github.com/teuler/robotling/wiki/Sensoren-etc) oder
 - ["Take a nap"](#TakeANap)
 - ["Find light"](#FindLight)
 
-
-.center[
-
-![My image](https://upload.wikimedia.org/wikipedia/commons/b/be/Sharingan_triple.svg)
-
-.caption[
-**Fig. 1:** Image caption
-]
-
-]
-
 ### <a name="LookAround"></a> "Look around"
 
 Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert.
@@ -63,7 +52,7 @@ die seitlich am Sensorarm angebracht sind und durch eine
 [Abschirmung](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
 überwiegend das Licht auf der jeweiligen Seite messen.
 
-[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/circuit_photodiodes.png" alt="Drawing" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/circuit_photodiodes.png)
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/circuit_photodiodes.png" alt="Drawing" width="320">](https://github.com/teuler/robotling/blob/master/pictures/circuit_photodiodes.png)
 
 Die Photodioden werden über eine einfache [Schaltung](https://www.mikrocontroller.net/articles/Lichtsensor_/_Helligkeitssensor#Konstantstromquelle_mit_Arbeitswiderstand)
 an zwei der A/D-Wandler-Eingänge angeschlossen. Dabei wird eine lichtabhängige Spannung
