@@ -1,7 +1,7 @@
-In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py)
+> Hinweis: _In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py)
 können weitere "Verhaltensweisen" aktiviert werden. Diese benötigen zum Teil
 weitere [Sensoren](https://github.com/teuler/robotling/wiki/Sensoren-etc) oder
-[Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen).
+[Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)._
 
 - ["Look around"](#LookAround)
 - ["Take a nap"](#TakeANap)
