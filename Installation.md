@@ -97,7 +97,7 @@ Alternativ sei auf die Seite von [Boris Lovosevic](https://github.com/loboris/Mi
 
 Die Seite von Boris Lovosevic hält unterschiedliche vor-kompilierte Versionen der Software vorrätig, die sich u.a. in der Zusammensetzung der eingebundenen Bibliotheken unterscheiden, z.B. auch eine Version, die [TFT-Displays](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki/display) unterstützt. Außerdem erklärt er die Möglichkeit, die Software so zu konfigurieren, dass beide ESP32-Kerne verwendet werden. 
 
-**Zu beachten ist, dass die die Syntax der Hardware-nahen Befehle und Objekte bei Boris Lovosevics MicroPython von der offiziellen Mikropython-Distribution unterscheiden können**.
+> Hinweis: _Die Syntax der Hardware-nahen Befehle und Objekte bei Boris Lovosevics MicroPython kann sich von der offiziellen Mikropython-Distribution erheblich unterscheiden._
 
 ## Quellen und Resourcen
 
