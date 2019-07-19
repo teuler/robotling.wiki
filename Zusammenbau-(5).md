@@ -8,7 +8,7 @@ Den Akku befestigt man mit einem Gummiband:
 
 Da sich die verschiedenen Versionen der ["robotling"-Platine](https://github.com/teuler/robotling/wiki/Board) in wichtigen Punkten unterscheiden, muss hier auf die spezifischen Intruktionen für die jeweilige Platinenversion geachtet werden. 
 
-**Wenn nicht anderes gekennzeichnet, zeigen die Bilder den Prototyp (v1.0) der Platine.**
+> Hinweis: _Wenn nicht anderes gekennzeichnet, zeigen die Bilder den Prototyp (v1.0) der Platine._
 
 ### Bestückung der Platine
 
@@ -30,7 +30,7 @@ Die bestückte "robotling"-Platine - noch ohne HUZZAH32-Modul und Step-Up-Spannu
 
 Auf der Oberseite der Spinne montiert ist die Platine in der folgenden Abbildung gezeigt. Die Kabel vom Akku und vom Servo sind durch das Loch in der Platine gefädelt.
 
-**Achtung: Der Abstand zwischen Platinenunterseite und dem Akku muss groß genug sein, damit etwaige spitze Drähte und Lötstelle die Akkuhülle nicht beschädigen!**  
+> **Warnung: _Der Abstand zwischen Platinenunterseite und dem Akku muss groß genug sein, damit etwaige spitze Drähte und Lötstelle die Akkuhülle nicht beschädigen!_**  
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4546_sm.png) 
 
