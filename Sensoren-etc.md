@@ -9,6 +9,9 @@
 
 ### Distanzsensoren
 
+https://media.digikey.com/Photos/Sharp%20Photos/GP2Y0A41SK0F_sml.JPG
+[<img align="right" src="https://media.digikey.com/Photos/Sharp%20Photos/GP2Y0A41SK0F_sml.JPG" alt="Drawing" width="96"/>](https://media.digikey.com/Photos/Sharp%20Photos/GP2Y0A41SK0F_sml.JPG)
+
 <a name="GP2Y0A41SK0F"></a> **GP2Y0A41SK0F** - Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur Detektion von Hindernissen und Abgründen. 
 
 - Der Sensor wird automatisch eingebunden, falls kein anderer Entfernungssensor angemeldet wurde. Die Nummer des AI-Pins, an den der Sensor angeschlossen ist, muss in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) unter `AI_CH_IR_RANGING` definiert werden.
