@@ -11,6 +11,6 @@
 4. ["robotling"-Code hochladen und Demo starten](https://github.com/teuler/robotling/wiki/Demo)   
 5. ["Verhalten"](https://github.com/teuler/robotling/wiki/Verhalten) 
 6. [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc)  
-7. [Erweiterungen ...](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)  
+7. [Erweiterungen und Modifikationen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)  
 
 
