@@ -71,3 +71,5 @@ AI_CH_LIGHT_L    = const(2)
 Ein Wert von `1` in `DO_FIND_LIGHT` aktiviert das Verhalten. Die Nummern der
 analogen Eingänge (Pins) müssen in `AI_CH_LIGHT_R` und `AI_CH_LIGHT_R`
 gesetzt werden.
+
+Weiter zu [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc) 
