@@ -35,7 +35,7 @@
 - Zum Einbinden `"lsm9ds0"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen.
 - Treiber: [`lsm9ds0.py`](https://github.com/teuler/robotling/blob/master/code/driver/lsm9ds0.py)
 
-[<img align="right" src="https://robot-electronics.co.uk/pub/media/catalog/product/cache/03d4d064b8a0c408ae2f4522fe1ae8e1/c/m/cmps12.jpg" alt="Drawing" width="128"/>](https://robot-electronics.co.uk/pub/media/catalog/product/cache/03d4d064b8a0c408ae2f4522fe1ae8e1/c/m/cmps12.jpg)
+[<img align="right" src="https://dfimg.dfrobot.com//data/SEN0183/SEN0183.JPG?imageView2/1/w/564/h/376" alt="Drawing" width="128"/>](https://dfimg.dfrobot.com//data/SEN0183/SEN0183.JPG?imageView2/1/w/564/h/376)
 <a name="CMPS12"></a> **CMPS12** - Alternativer Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop), der bereits neigungskompensierte Richtungsinformation liefert.
 
 - Zum Einbinden, `"compass_cmps12"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen.
@@ -43,7 +43,7 @@
 
 ## Anzeigen
 
-[<img align="right" src="https://cdn-shop.adafruit.com/product-videos/1024x768/3449-03.mp4" alt="Drawing" width="128"/>](https://cdn-shop.adafruit.com/product-videos/1024x768/3449-03.mp4)
+[<img align="right" src="https://cdn-shop.adafruit.com/970x728/3449-00.jpg" alt="Drawing" width="128"/>](https://cdn-shop.adafruit.com/970x728/3449-00.jpg)
 <a name="DotStar"></a> **DotStar FeatherWing** - Anzeige mit 6x12 RGB-LEDs vom Typ "DotStars" zum Aufstecken auf das HUZZAH32-Modul. **Achtung:** Das Modul muss modifiziert werden, damit es bei der aktuellen Pin-Belegung angesteuert werden kann. Siehe dazu [Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen).
 
 - Zum Einbinden `"dotstar_feather"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) hinzufügen. 
