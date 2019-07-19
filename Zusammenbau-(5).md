@@ -19,6 +19,7 @@ Bei der Bestückung ist generell Folgendes zu beachten:
 * beim Flora-Modul auf Abstandhalter achten; besser wäre noch eine Lösung zum Stecken
 
 [<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
+
    > **WARNUNG: _Beim Akku-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!_**  
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4544_sm.png) 
