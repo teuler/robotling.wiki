@@ -16,7 +16,7 @@
 - Der Sensor wird automatisch eingebunden, falls kein anderer Entfernungssensor angemeldet wurde. Die Nummer des AI-Pins, an den der Sensor angeschlossen ist, muss in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) unter `AI_CH_IR_RANGING` definiert werden.
 - Treiber: [`sharp_ir_ranging.py`](https://github.com/teuler/robotling/blob/master/code/sensors/sharp_ir_ranging.py)
 
-[<img align="right" src=".jpg" alt="Drawing" width="96"/>](.jpg)
+[<img align="right" src="https://media.digikey.com/Photos/Adafruit%20Industries%20LLC/MFG_3316_sml.jpg" alt="Drawing" width="96"/>](https://media.digikey.com/Photos/Adafruit%20Industries%20LLC/MFG_3316_sml.jpg)
 
 <a name="VL6180X"></a> **VL6180X** - Präziser ["time-of-flight"](https://learn.adafruit.com/adafruit-vl6180x-time-of-flight-micro-lidar-distance-sensor-breakout) Distanzsensor für den Bereich von 0.5 - 20 cm. Der Raumwinkel, in dem gemessen wird, ist kleiner als z.B. der eines Infrarot-Distanzsensors. Daher muss man die Strategie, mit der Hindernisse bzw. Abgründe vor dem Roboter detektiert werden, wahrscheinlich anpassen (z.B. mehr Messpunkte). 
 
