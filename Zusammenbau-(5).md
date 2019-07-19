@@ -18,7 +18,7 @@ Bei der Bestückung ist generell Folgendes zu beachten:
 * Man kann für die ICs auch Sockel auflöten; ich habe die ICs der Einfachheit halber direkt aufgelötet
 * beim Flora-Modul auf Abstandhalter achten; besser wäre noch eine Lösung zum Stecken
 
-[<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
 
    > **WARNUNG: _Beim Akku-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!_**  
 
