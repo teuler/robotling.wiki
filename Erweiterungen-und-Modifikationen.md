@@ -25,7 +25,7 @@ Die der Python-Treiber (`...\driver\dotstar.py`) basiert auf dem [entsprechenden
 
 ### <a name="M4"></a> M4 Express anstatt HUZZAH32 Feather-Modul 
 
-Der Demo-Code wurde auch mit CircuitPython und [Adafruits Feather M4 Express](https://www.adafruit.com/product/3857) getestet. Das M4 Express-Modul enthält statt eines ESP32 einen ATSAMD51 Cortex M4-Mikrokontroller. Dieser verfügt zwar weder über Bluetooth noch WLAN, hat dafür aber einen onboard-NeoPixel, ein kleines Experimentierfeld und eine etwas schnellere FPU.
+Der Demo-Code ([Release v1.5](https://github.com/teuler/robotling/releases/tag/v1.5)) wurde auch mit CircuitPython und [Adafruits Feather M4 Express](https://www.adafruit.com/product/3857) getestet. Das M4 Express-Modul enthält statt eines ESP32 einen ATSAMD51 Cortex M4-Mikrokontroller. Dieser verfügt zwar weder über Bluetooth noch WLAN, hat dafür aber einen onboard-NeoPixel, ein kleines Experimentierfeld und eine etwas schnellere FPU.
 
 [<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4901_sm.png" alt="Drawing" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4901_sm.png) 
 
