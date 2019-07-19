@@ -1,11 +1,13 @@
-> Hinweis: _In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py)
-können weitere "Verhaltensweisen" aktiviert werden. Diese benötigen zum Teil
-weitere [Sensoren](https://github.com/teuler/robotling/wiki/Sensoren-etc) oder
-[Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)._
+In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py)
+können weitere "Verhaltensweisen" aktiviert werden. Folgende Verhalten sind derzeit implementiert:
 
 - ["Look around"](#LookAround)
 - ["Take a nap"](#TakeANap)
 - ["Find light"](#FindLight)
+
+> Hinweis: _Diese Verhalten benötigen gegebenenfalls weitere 
+[Sensoren](https://github.com/teuler/robotling/wiki/Sensoren-etc) oder andere
+[Erweiterungen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)._
 
 ### <a name="LookAround"></a> "Look around"
 
