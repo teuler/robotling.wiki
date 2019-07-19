@@ -2,7 +2,7 @@
 
 Im Folgenden wird die Installation von MicroPython auf einem ESP32 beschrieben. Alle Tests wurden mit einem [HUZZAH32 "feather"](https://www.adafruit.com/product/3405)-Modul von Adafruit und [MicroPython](https://micropython.org/) durchgeführt. 
 
-Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/what-is-circuitpython) - Adafruit's "fork" von [MicroPython](https://micropython.org/) - noch nicht für das HUZZAH32-Modul verfügbar, weshalb hier die ESP32-Portierung von MicroPython verwendet wurde. Alternativ gibt es noch von [Boris Lovosevic](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki) einen expliziten MicroPython-"fork" für den ESP32; dieser kann alternativ eingesetzt werden; ggf. sind kleinere Änderungen am Code notwendig.
+> Hinweis: _Derzeit ist [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython/what-is-circuitpython) - Adafruit's "fork" von [MicroPython](https://micropython.org/) - noch nicht für das HUZZAH32-Modul verfügbar, weshalb hier die ESP32-Portierung von MicroPython verwendet wurde. Alternativ gibt es noch von [Boris Lovosevic](https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo/wiki) einen expliziten MicroPython-"fork" für den ESP32; dieser kann alternativ eingesetzt werden; ggf. sind kleinere Änderungen am Code notwendig._
 
 ### Installation unter Windows 10
 
