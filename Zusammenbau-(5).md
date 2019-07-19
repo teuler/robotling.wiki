@@ -18,9 +18,8 @@ Bei der Bestückung ist generell Folgendes zu beachten:
 * Man kann für die ICs auch Sockel auflöten; ich habe die ICs der Einfachheit halber direkt aufgelötet
 * beim Flora-Modul auf Abstandhalter achten; besser wäre noch eine Lösung zum Stecken
 
-[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
-
-   > **WARNUNG: _Beim Akku-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!_**  
+[<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
+**WARNUNG: _Beim Akku-Stecker auf die richtige Polung achten - es gibt keinen Verpolungsschutz!!_**  
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4544_sm.png) 
 
@@ -32,8 +31,8 @@ Die bestückte "robotling"-Platine - noch ohne HUZZAH32-Modul und Step-Up-Spannu
 
 Auf der Oberseite der Spinne montiert ist die Platine in der folgenden Abbildung gezeigt. Die Kabel vom Akku und vom Servo sind durch das Loch in der Platine gefädelt.
 
-[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
-> **WARNUNG: _Der Abstand zwischen Platinenunterseite und dem Akku muss groß genug sein, damit etwaige spitze Drähte und Lötstelle die Akkuhülle nicht beschädigen!_**  
+[<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
+**WARNUNG: _Der Abstand zwischen Platinenunterseite und dem Akku muss groß genug sein, damit etwaige spitze Drähte und Lötstelle die Akkuhülle nicht beschädigen!_**  
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/IMG_4546_sm.png) 
 
