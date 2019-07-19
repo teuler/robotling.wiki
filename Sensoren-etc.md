@@ -9,7 +9,7 @@
 
 ### Distanzsensoren
 
-[<img align="right" src="https://media.digikey.com/Photos/Sharp%20Photos/GP2Y0A41SK0F_sml.JPG" alt="Drawing" width="96"/>](https://media.digikey.com/Photos/Sharp%20Photos/GP2Y0A41SK0F_sml.JPG)
+[<img align="right" src="https://cdn-shop.adafruit.com/145x109/164-00.jpg" alt="Drawing" width="128"/>](https://cdn-shop.adafruit.com/145x109/164-00.jpg)
 
 <a name="GP2Y0A41SK0F"></a> **GP2Y0A41SK0F** - Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur Detektion von Hindernissen und Abgründen. 
 
