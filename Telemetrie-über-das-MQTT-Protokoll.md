@@ -45,8 +45,8 @@ verschickt und anschließend auf dem PC verarbeitet.
    ```
 
 3. [Mosquitto](https://mosquitto.org/) ist ein Open Source MQTT Broker, der von
-   der Eclipse Foundation gepflegt wird. Die [Installation](https://mosquitto.org/download/)
-   ist dort ebenfalls beschrieben.
+   der Eclipse Foundation gepflegt wird. Die Installationsanweisungen finden sich
+   [hier](https://mosquitto.org/download/).
 
 ### Einen lokalen MQTT-Broker auf dem PC starten und testen
 
