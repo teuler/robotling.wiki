@@ -20,7 +20,7 @@ Kommunikation unterstützt, werden in den folgenden Beispielen die Daten der
 Einfachheit halber unverschlüsselt und ungesichert übertragen. Dessen sollte man
 sich bewußt sein, wenn man nicht innerhalb des privaten WLAN-Netzwerks
 bleibt (d.h. mit lokalem MQTT-Broker), sondern öffentliche MQTT-Broker (wie
-z.B. [test.mosquitto.org](https://test.mosquitto.org/) benutzt._**
+z.B. [test.mosquitto.org](https://test.mosquitto.org/)) benutzt._**
 
 Im Folgenden wird geschildert, wie man MQTT-Unterstützung auf dem PC installiert,
 den Broker dort startet und testet, wie man vom Robotling aus Telemetriedaten
