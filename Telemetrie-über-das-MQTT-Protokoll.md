@@ -1,3 +1,5 @@
+### Telemetrie mit dem MQTT-Protokoll
+
 MicroPython unterstützt das [MQTT-Protokoll](https://de.wikipedia.org/wiki/MQTT)
 (Message Queuing Telemetry Transport), welches sich als offenes Nachrichtenprotokoll
 für Machine-to-Machine-Kommunikation (M2M) hervorragend für die robuste
@@ -13,7 +15,7 @@ WLAN-fähigen ESP32, der auf dem HUZZAH32 verbaut ist, ist der WLAN-Zugang sehr
 einfach zu implementieren.
 
 [<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
-**WARNUNG: _Obwohl das MQTT-Protokoll auch verschlüsselte und gesicherte
+**WARNUNG: _Obwohl MQTT auch verschlüsselte und gesicherte
 Kommunikation unterstützt, werden in den folgenden Beispielen die Daten der
 Einfachheit halber unverschlüsselt und ungesichert übertragen. Dessen sollte man
 sich bewußt sein, wenn man nicht nicht innerhalb des privaten WLAN-Netzwerks
