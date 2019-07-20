@@ -18,7 +18,7 @@ einfach zu implementieren.
 **WARNUNG: _Obwohl MQTT auch verschlüsselte und gesicherte
 Kommunikation unterstützt, werden in den folgenden Beispielen die Daten der
 Einfachheit halber unverschlüsselt und ungesichert übertragen. Dessen sollte man
-sich bewußt sein, wenn man nicht nicht innerhalb des privaten WLAN-Netzwerks
+sich bewußt sein, wenn man nicht innerhalb des privaten WLAN-Netzwerks
 bleibt (d.h. mit lokalem MQTT-Broker), sondern öffentliche MQTT-Broker (wie
 z.B. [test.mosquitto.org](https://test.mosquitto.org/) benutzt._**
 
