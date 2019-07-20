@@ -34,7 +34,7 @@ verschickt und anschließend auf dem PC verarbeitet.
 ### MQTT-Installation auf dem PC
 
 1. [`paho-mqtt`](https://pypi.org/project/paho-mqtt/) ist die Python-Adaptation der
-   [Eclipse Paho MQTT Python client]((http://www.eclipse.org/paho/)-Bibliothek und
+   [Eclipse Paho MQTT Python client](http://www.eclipse.org/paho/)-Bibliothek und
    implementiert aktuell das [MQTT-Protokoll](https://de.wikipedia.org/wiki/MQTT)
    in der Version 3.1. Diese Bibliotek ermöglicht einen Client in Python zu
    erstellen, der sich mit einem beliebigen MQTT-Broker verbindet, um
