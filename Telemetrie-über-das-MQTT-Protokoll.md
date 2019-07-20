@@ -24,7 +24,7 @@ z.B. [test.mosquitto.org](https://test.mosquitto.org/)) benutzt._**
 
 Im Folgenden wird geschildert, wie man MQTT-Unterstützung auf dem PC installiert,
 den Broker dort startet und testet, wie man vom Robotling aus Telemetriedaten
-verschickt und anschließend auf dewm PC verarbeitet.
+verschickt und anschließend auf dem PC verarbeitet.
 
 > *Hinweis*: Die folgenden Instruktionen wurden under Windows 10 mit einer aktuellen
 >  [Anaconda-Distribution](https://www.anaconda.com/distribution/) von Python 3
