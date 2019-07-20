@@ -71,8 +71,8 @@ cd "C:\Program Files\mosquitto\"
    ```
    Die Option `-h` gibt die IP-Adresse des Brokers an; in diesem Fall ist das die
    IP-Adresse des PCs, auf dem dieser Test ausgeführt wird (z.B. mit `ipconfig` zu
-   ermitteln). `t` das zu abonnierende Topic (hier `robotling/test`). Der Client
-   wartet nun auf Nachrichten, die den Broker zu diesem Topic erreichen.
+   ermitteln). Die Option `t` gibt das zu abonnierende Topic an (hier `robotling/test`). 
+   Der Client wartet nun auf Nachrichten, die den Broker zu diesem Topic erreichen.
 
 3. Von der dritten Powershell aus erfolgt der **Nachrichtenversand**:
    ```
