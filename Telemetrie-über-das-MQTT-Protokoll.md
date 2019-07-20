@@ -1,5 +1,3 @@
-### Telemetrie mit dem MQTT-Protokoll
-
 MicroPython unterstützt das [MQTT-Protokoll](https://de.wikipedia.org/wiki/MQTT)
 (Message Queuing Telemetry Transport), welches sich als offenes Nachrichtenprotokoll
 für Machine-to-Machine-Kommunikation (M2M) hervorragend für die robuste
