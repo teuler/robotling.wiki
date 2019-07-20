@@ -1,5 +1,3 @@
-### Telemetrie mit dem MQTT-Protokoll
-
 MicroPython unterstützt das [MQTT-Protokoll](https://de.wikipedia.org/wiki/MQTT)
 (Message Queuing Telemetry Transport), welches sich als offenes Nachrichtenprotokoll
 für Machine-to-Machine-Kommunikation (M2M) hervorragend für die robuste
@@ -33,7 +31,7 @@ verschickt und anschließend auf dem PC verarbeitet.
 > Installation unter anderen Betriebssystemen finden sich auf den jeweiligen
 > Webseiten der Pakete (siehe unten).
 
-#### MQTT-Installation auf dem PC
+### MQTT-Installation auf dem PC
 
 1. [`paho-mqtt`](https://pypi.org/project/paho-mqtt/) ist die Python-Adaptation der
    [Eclipse Paho MQTT Python client]((http://www.eclipse.org/paho/)-Bibliothek und
@@ -50,7 +48,7 @@ verschickt und anschließend auf dem PC verarbeitet.
    der Eclipse Foundation gepflegt wird. Die [Installation](https://mosquitto.org/download/)
    ist dort ebenfalls beschrieben.
 
-#### Einen lokalen MQTT-Broker auf dem PC starten und testen
+### Einen lokalen MQTT-Broker auf dem PC starten und testen
 
 Die Installation testet man am einfachesten, indem man drei Powershells öffnet;
 eine für den MQTT-Broker (=Server) und zwei für MQTT-Clients. In allen Powershells
@@ -100,7 +98,7 @@ cd "C:\Program Files\mosquitto\"
    123
    ```
 
-#### Robotling verschickt Statusnachrichten
+### Robotling verschickt Statusnachrichten
 
 > Hinweis: _Für die Versendung von Telemetrie muss der Robotling mit einem WLAN-fähigen
   Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Getestet wurde
@@ -119,6 +117,6 @@ MQTT-Nachrichten zu seinem Zustand.
 
 TODO
 
-#### Robotling-Nachrichten empfangen und anzeigen
+### Robotling-Nachrichten empfangen und anzeigen
 
 TODO
