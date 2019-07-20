@@ -101,8 +101,8 @@ cd "C:\Program Files\mosquitto\"
 ### Robotling verschickt Statusnachrichten
 
 > Hinweis: _Für die Versendung von Telemetrie muss der Robotling mit einem WLAN-fähigen
-  Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Getestet wurde
-  Folgendes nur mit einem HUZZAH32.
+  Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Der folgende Code wurde bisher
+  nur mit einem HUZZAH32 getestet._
 
 Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (veröffentlicht),
 müssen folgenden Einstellungen gemacht werden:
