@@ -1,0 +1,180 @@
+MicroPython unterstützt das [MQTT-Protokoll](https://de.wikipedia.org/wiki/MQTT)
+(Message Queuing Telemetry Transport), welches sich als offenes Nachrichtenprotokoll
+für Machine-to-Machine-Kommunikation (M2M) hervorragend für die robuste
+Übertragung von Telemetriedaten zwischen Geräten eignet. Dabei tauschen Clients
+über einen "Broker" genannten Server Nachrichten aus, die in Themen (Topics)
+organisiert sind. Clients können Nachrichten zu Topics veröffentlichen
+("publish") und/oder ausgewählte Topics abonnieren.
+
+MQTT bietet sich damit als Möglichkeit dafür an, Telemetriedaten über
+WLAN zu versenden, so dass der aktuelle Zustand des Roboters (z.B. Sensordaten)
+auf einem PC quasi in Echtzeit abgefragt und visualisiert werden kann. Mit dem
+WLAN-fähigen ESP32, der auf dem HUZZAH32 verbaut ist, ist der WLAN-Zugang sehr
+einfach zu implementieren.
+
+[<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
+**WARNUNG: _Obwohl MQTT auch verschlüsselte und gesicherte
+Kommunikation unterstützt, werden in den folgenden Beispielen die Daten der
+Einfachheit halber unverschlüsselt und ungesichert übertragen. Dessen sollte man
+sich bewußt sein, wenn man nicht innerhalb des privaten WLAN-Netzwerks
+bleibt (d.h. mit lokalem MQTT-Broker), sondern öffentliche MQTT-Broker (wie
+z.B. [test.mosquitto.org](https://test.mosquitto.org/)) benutzt._**
+
+Im Folgenden wird geschildert, wie man MQTT-Unterstützung auf dem PC installiert,
+den Broker dort startet und testet, wie man vom Robotling aus Telemetriedaten
+verschickt und anschließend auf dem PC verarbeitet.
+
+> *Hinweis*: Die folgenden Instruktionen wurden under Windows 10 mit einer aktuellen
+>  [Anaconda-Distribution](https://www.anaconda.com/distribution/) von Python 3
+> getestet (Anaconda 03.2019, 64bit, Python 3.7). Die Anweisungen sollten mit
+> wenigen Änderungen auch unter Linux funktionieren. Hinweise für die
+> Installation unter anderen Betriebssystemen finden sich auf den jeweiligen
+> Webseiten der Pakete (siehe unten).
+
+### MQTT-Installation auf dem PC
+
+1. [`paho-mqtt`](https://pypi.org/project/paho-mqtt/) ist die Python-Adaptation der
+   [Eclipse Paho MQTT Python client](http://www.eclipse.org/paho/)-Bibliothek und
+   implementiert aktuell das [MQTT-Protokoll](https://de.wikipedia.org/wiki/MQTT)
+   in der Version 3.1. Diese Bibliothek ermöglicht einen Client in Python zu
+   erstellen, der sich mit einem beliebigen MQTT-Broker verbindet, um
+   Nachrichten zu versenden und Nachrichten zu bestimmten abonnierten Topics
+   zu empfangen.
+   ```
+   pip install paho-mqtt
+   ```
+
+3. [Mosquitto](https://mosquitto.org/) ist ein Open Source MQTT Broker, der von
+   der Eclipse Foundation gepflegt wird. Die Installationsanweisungen finden sich
+   [hier](https://mosquitto.org/download/).
+
+### Einen lokalen MQTT-Broker auf dem PC starten und testen
+
+Die Installation testet man am einfachesten, indem man drei Powershells öffnet;
+eine für den MQTT-Broker (=Server) und zwei für MQTT-Clients. In allen Powershells
+muss man zunächst in das Installationsverzeichnis von Mosquitto wechseln, z.B.:
+```
+cd "C:\Program Files\mosquitto\"
+```
+
+1. In der ersten Powershell startet man den **Broker** mit:
+   ```
+   .\mosquitto.exe -v
+   ```
+   Die Option `-v` (verbose) sorgt dafür, dass der Broker über alle Ereignisse
+   berichtet; das hilft ggf. beim Debuggen.
+
+2. In der zweiten Powershell starten man einen **empfangenden Client**, der
+   Nachrichten zu einem bestimmten topic abonniert:
+   ```
+   .\mosquitto_sub.exe -h 192.168.4.150 -t robotling/test
+   ```
+   Die Option `-h` gibt die IP-Adresse des Brokers an; in diesem Fall ist das die
+   IP-Adresse des PCs, auf dem dieser Test ausgeführt wird (z.B. mit `ipconfig` zu
+   ermitteln). Die Option `-t` gibt das zu abonnierende Topic an (hier `robotling/test`).
+   Der Client wartet nun auf Nachrichten, die den Broker zu diesem Topic erreichen.
+
+3. Von der dritten Powershell aus erfolgt der **Nachrichtenversand**:
+   ```
+   .\mosquitto_pub.exe -h 192.168.4.150 -t robotling/test -m "123"
+   ```
+   Dieser Befehl versendet die Nachricht `123` zum Topic `robotling/test` an den
+   MQTT-Broker unter der IP-Adresse `192.168.4.150`. Sobald der Befehl ausgeführt
+   wird, erscheinen entsprechende Protokolleinträge in der Powershell des Brokers ...
+   ```
+   [...]
+   1563573666: New connection from 192.168.4.150 on port 1883.
+   1563573666: New client connected from 192.168.4.150 as mosq/IUMc414fsphFAkDQXy (p2, c1, k60).
+   1563573666: No will message specified.
+   1563573666: Sending CONNACK to mosq/IUMc414fsphFAkDQXy (0, 0)
+   1563573666: Received SUBSCRIBE from mosq/IUMc414fsphFAkDQXy
+   1563573666:     robotling/test (QoS 0)
+   1563573666: mosq/IUMc414fsphFAkDQXy 0 robotling/test
+   1563573666: Sending SUBACK to mosq/IUMc414fsphFAkDQXy
+   ```
+   und die Nachricht `123` in der des empfangenden Clients:
+   ```
+   PS C:\Program Files\mosquitto> .\mosquitto_sub.exe -h 192.168.4.150 -t robotling/test
+   123
+   ```
+
+### Robotling verschickt Statusnachrichten
+
+> Hinweis: _Für die Versendung von Telemetrie muss der Robotling mit einem WLAN-fähigen
+  Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Der folgende Code wurde bisher
+  nur mit einem HUZZAH32 getestet._
+
+Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (veröffentlicht),
+müssen folgenden Einstellungen gemacht werden:
+
+1. In [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py)
+   muss die Konstante `SEND_TELEMETRY` auf `1` gesetzt werden.
+2. Die Datei [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/NETWORK.py),
+   aus der der RObotling Informationen über das WLAN und den zu verwendeten
+   MQTT-Broker erhält, muss angepasst werden:
+   ```
+   my_ssid         = "MY_WLAN_SSID"
+   my_wp2_pwd      = "MY_WLAN_PASSWORD"
+   my_mqtt_usr     = ""
+   my_mqtt_pwd     = ""
+   my_mqtt_srv     = "MY_BROKER"
+   my_mqtt_port    = 1883
+   my_mqtt_alive_s = 60
+   ```
+   Neben `my_ssid` und `my_wp2_pwd` muss der MQTT-Broker in `my_mqtt_srv`
+   definiert werden. Dabei kann `my_mqtt_srv` die IP-Adresse des PCs im lokalen
+   WLAN enthalten, auf dem der Mosquitto-Broker läuft (siehe oben); es kann aber
+   auch ein öffentlicher Broker wie `test.mosquitto.org`
+3.
+
+
+### Robotling-Nachrichten empfangen
+
+Um testweise Robotling-Nachrichten zu empfangen, kann man zunächst das oben bereits
+genannte Kommandozeilenprogramm `mosquitto_sub` verwenden. Nach dem Wechsel in das
+Mosquitto-Programmverzeichnis, abonniert man die Robotling-Nachrichten mit
+```
+.\mosquitto_sub -h 192.168.4.150 -t "robotling_b4e62da1dccd" -v
+```
+wobei `192.168.4.150` durch die IP-Adresse des lokalen Brokers ersetzt werden muss.
+Alternativ geht auch ein öffentlicher MQTT-Broker wie z.B. `test.mosquitto.org`.
+Wichtig ist, dass der Robotling denselben Broker benutzt
+(siehe [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/NETWORK.py)).
+`robotling_b4e62da1dccd` muss durch den GUID des eigenen Robotlings ersetzt werden.
+Der GUID wird ausgegeben, wenn der Robotling bootet:
+```
+Network config: ('10.59.1.54', '255.255.255.0', '10.59.1.1', '10.59.1.1')
+Robotling (board v1.20, software v0.1.7.0) w/ MicroPython 1.11.0 (esp32)
+GUID = 'b'robotling_b4e62da1dccd''
+Initializing ...
+[...]
+```
+Nach dem Starten von `mosquitto_sub` sollten Nachrichten wie die folgende
+ausgegeben werden:
+```
+[...]
+robotling_b4e62da1dccd
+{"sensor": {"compass": {"pitch_deg": 6, "heading_deg": 154.3, "roll_deg": 15},
+            "distance_cm": [7, 14, 6]},
+ "state": 4,
+ "power": {"motor_load": [0, 610], "battery_V": 4.209647}}
+[...]
+```
+> Hinweis: _Die Nachricht wurde so umgebrochen, dass sie leicher lesbar ist._
+
+Jede Nachricht beginnt mit dem GUID ("globally unique idendifier") des Robotlings.
+Für den GUID wird die ID des ESP32-Chips mittels `machine.unique_id()` ausgelesen
+und in hexadezimaler Form verwendet (z.B. `robotling_b4e62da1dccd`).
+
+Die Telemetriedaten werden aus Performancegründen nicht in der oben erwähnten
+Topic-Struktur verschickt, sondern in Form eines einzigen Strings direkt unter dem
+GUID des Robotlings. Jeden Wert als einzelne Nachricht unter einem Topic (z.B.
+`sensor/compass/heading_deg`) zu verschicken würde zu viel Zeit kosten und die
+Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter
+alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen
+JSON-String umgewandet und anschließend verschickt wird.
+[JSON](http://json.org/) (JavaScript Object Notation) ist ein einfaches Format
+für den Datenaustausch, dass von vielen Programmiersprachen inklusive Python
+unterstützt wird.
+
+TODO: Beispielprogramm
