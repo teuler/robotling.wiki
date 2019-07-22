@@ -133,8 +133,8 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 Nun schließt man das HUZZAH32-Modul (mit dem ESP32) über ein USB-Kabel an den PC an; die gelbe LED auf dem HUZZAH32-Modul sollte je nach Ladezustand des Akkus aufleuchten. Dauerhaftes Leuchten bedeutet, dass der Akku geladen wird; flickert die LED, ist der Akku voll und die Ladung wird erhalten. In der `pymakr`-Erweiterung setzt man die richtige USB-Schnittstelle (den virtuellen COM-Port) und das Verzeichnis mit der Demo-Software (`...\code\robotling`).
 
-> Hinweis: _Das Verzeichnis mit der Robotersoftware hat sich geändert; **die Dateien, die in den Roboter hochgeladen
-werden muüssen, sind nun in `...\code\robotling`** anstatt wie früher direkt in `...\code`._  
+> Hinweis: _Das Verzeichnis mit der Robotling-Software hat sich geändert; **die Dateien, die in den Roboter hochgeladen
+werden, sind nun in `...\code\robotling`** anstatt wie früher direkt in `...\code`._  
 
 > Hinweis: _Da die Demo sofort startet und der Roboter eher nicht mit dem Kabel losrennen sollte, empfiehlt es sich, ihn vor dem Laden der Demo-Software auf die Seite legen. Der Demo-Code liest den Lagesensor ("accelerometer") im Kompass aus und wenn der Roboter nicht aufrecht ist, werden alle Motoren abgeschaltet - er hört auf zu zappeln - und der NeoPixel pulsiert blau._
 
@@ -142,7 +142,7 @@ werden muüssen, sind nun in `...\code\robotling`** anstatt wie früher direkt i
 
 Erst schaltet man das "robotling"-Board an (Schalter neben dem Akku-Anschluß), um die 5V-Versorgung zu aktivieren.  
 
-Nun drückt man den `upload`-Knopf in der `pymakr`-GUI, damit werden vorhandene Dateien im FLASH des ESP32 gelöscht und der Inhalt des gesetzten Verzeichnisses inklusive aller Unterordner in den FLASH geschrieben. Anschließend bootet der ESP32 und MicroPython führt zunächst `boot.py` und dann `main.py` aus. Wenn alles korrekt installiert und angeschlossen ist, sollten Bootmeldungen den erfolgreichen Start der Demo anzeigen, z.B.:
+Nun drückt man den `upload`-Knopf in der `pymakr`-GUI, damit werden vorhandene Dateien im FLASH des ESP32 gelöscht und der Inhalt des gesetzten Verzeichnisses (also `code\robotling`) inklusive aller Unterordner in den FLASH geschrieben. Anschließend bootet der ESP32 und MicroPython führt zunächst `boot.py` und dann `main.py` aus. Wenn alles korrekt installiert und angeschlossen ist, sollten Bootmeldungen den erfolgreichen Start der Demo anzeigen, z.B.:
 
 ```
 Robotling (board v1.20, software v0.1.7.0) w/ MicroPython 1.11.0 (esp32)
