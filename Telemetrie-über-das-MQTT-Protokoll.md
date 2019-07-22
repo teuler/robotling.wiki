@@ -107,9 +107,9 @@ cd "C:\Program Files\mosquitto\"
 Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (veröffentlicht),
 müssen folgenden Einstellungen gemacht werden:
 
-1. In [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py)
+1. In [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py)
    muss die Konstante `SEND_TELEMETRY` auf `1` gesetzt werden.
-2. Die Datei [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/NETWORK.py),
+2. Die Datei [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/robotling/NETWORK.py),
    aus der der RObotling Informationen über das WLAN und den zu verwendeten
    MQTT-Broker erhält, muss angepasst werden:
    ```
@@ -139,7 +139,7 @@ Mosquitto-Programmverzeichnis, abonniert man die Robotling-Nachrichten mit
 wobei `192.168.4.150` durch die IP-Adresse des lokalen Brokers ersetzt werden muss.
 Alternativ geht auch ein öffentlicher MQTT-Broker wie z.B. `test.mosquitto.org`.
 Wichtig ist, dass der Robotling denselben Broker benutzt
-(siehe [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/NETWORK.py)).
+(siehe [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/robotling/NETWORK.py)).
 `robotling_b4e62da1dccd` muss durch den GUID des eigenen Robotlings ersetzt werden.
 Der GUID wird ausgegeben, wenn der Robotling bootet:
 ```
