@@ -133,8 +133,8 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 Nun schließt man das HUZZAH32-Modul (mit dem ESP32) über ein USB-Kabel an den PC an; die gelbe LED auf dem HUZZAH32-Modul sollte je nach Ladezustand des Akkus aufleuchten. Dauerhaftes Leuchten bedeutet, dass der Akku geladen wird; flickert die LED, ist der Akku voll und die Ladung wird erhalten. In der `pymakr`-Erweiterung setzt man die richtige USB-Schnittstelle (den virtuellen COM-Port) und das Verzeichnis mit der Demo-Software (`...\code\robotling`).
 
-> Hinweis: _Das Verzeichnis mit der Robotersoftware hat sich geändert; die Dateien, die in den Roboter hochgeladen
-werden muss ist nun in `...\code\robotling` anstatt wie früher direkt in `...\code`._  
+> Hinweis: _Das Verzeichnis mit der Robotersoftware hat sich geändert; **die Dateien, die in den Roboter hochgeladen
+werden muüssen, sind nun in `...\code\robotling`** anstatt wie früher direkt in `...\code`._  
 
 > Hinweis: _Da die Demo sofort startet und der Roboter eher nicht mit dem Kabel losrennen sollte, empfiehlt es sich, ihn vor dem Laden der Demo-Software auf die Seite legen. Der Demo-Code liest den Lagesensor ("accelerometer") im Kompass aus und wenn der Roboter nicht aufrecht ist, werden alle Motoren abgeschaltet - er hört auf zu zappeln - und der NeoPixel pulsiert blau._
 
