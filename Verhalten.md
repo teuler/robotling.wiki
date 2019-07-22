@@ -1,5 +1,4 @@
-In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py)
-können weitere "Verhaltensweisen" aktiviert werden. Folgende Verhalten sind derzeit implementiert:
+In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) können weitere "Verhaltensweisen" aktiviert werden. Folgende Verhalten sind derzeit implementiert:
 
 - ["Look around"](#LookAround)
 - ["Take a nap"](#TakeANap)
