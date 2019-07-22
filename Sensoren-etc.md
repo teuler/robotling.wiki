@@ -36,7 +36,7 @@
 - Treiber: [`lsm9ds0.py`](https://github.com/teuler/robotling/blob/master/code/robotling/driver/lsm9ds0.py)
 
 [<img align="right" src="https://dfimg.dfrobot.com//data/SEN0183/SEN0183.JPG?imageView2/1/w/564/h/376" alt="Drawing" width="128"/>](https://dfimg.dfrobot.com//data/SEN0183/SEN0183.JPG?imageView2/1/w/564/h/376)
-<a name="CMPS12"></a> **CMPS12** - Alternativer Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop), der bereits neigungskompensierte Richtungsinformation liefert.
+<a name="CMPS12"></a> **CMPS12** - Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop), der bereits neigungskompensierte Richtungsinformation liefert.
 
 - Zum Einbinden, `"compass_cmps12"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) hinzufügen.
 - Treiber: [`compass_cmps12.py`](https://github.com/teuler/robotling/blob/master/code/robotling/sensors/compass_cmps12.py)
