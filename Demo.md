@@ -4,13 +4,13 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 ### Vorbereiten, ...
 
-1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling_board_version.py)):
+1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling/robotling_board_version.py)):
    ```
    [...]
    # Robotling board version
    BOARD_VER = const(100)
    ```
-2. Die Datei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) enthält Parameter, die man ggf. noch an den eigenen HexBug-Roboter anpassen muss. Diese befinden sich im Bereich `USER SECTION`. So z.B. muss man je nachdem, mit welchem Kompass das Board bestückt ist, die "Geräteliste" anpassen, die der Instanz des Roboters (`HexBug`-Klasse) übergeben wird. Hier der entsprechende Ausschnitt: 
+2. Die Datei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) enthält Parameter, die man ggf. noch an den eigenen HexBug-Roboter anpassen muss. Diese befinden sich im Bereich `USER SECTION`. So z.B. muss man je nachdem, mit welchem Kompass das Board bestückt ist, die "Geräteliste" anpassen, die der Instanz des Roboters (`HexBug`-Klasse) übergeben wird. Hier der entsprechende Ausschnitt: 
    ```
    [...]
    # Additional devices plugged into the robotling board
@@ -25,7 +25,7 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    ... wenn das Flora LSM303-Kompassmodul auf das Board gelötet und auf den HUZZAH32 ein DotStar-Feathermodul gesteckt 
    wurde.
 
-   Hier der Ausschnitt von [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/hexbug_config.py) mit den vom Benutzer modifizierbaren Parametern:
+   Hier der Ausschnitt von [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) mit den vom Benutzer modifizierbaren Parametern:
    ```
    [...]
    # ---------------------------------------------------------------------
