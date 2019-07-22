@@ -110,7 +110,7 @@ müssen folgenden Einstellungen gemacht werden:
 1. In [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py)
    muss die Konstante `SEND_TELEMETRY` auf `1` gesetzt werden.
 2. Die Datei [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/robotling/NETWORK.py),
-   aus der der RObotling Informationen über das WLAN und den zu verwendeten
+   aus der der Robotling Informationen über das WLAN und den zu verwendeten
    MQTT-Broker erhält, muss angepasst werden:
    ```
    my_ssid         = "MY_WLAN_SSID"
