@@ -123,9 +123,9 @@ müssen folgenden Einstellungen gemacht werden:
    my_mqtt_alive_s = 60
    ```
    Neben `my_ssid` und `my_wp2_pwd` muss der MQTT-Broker in `my_mqtt_srv`
-   definiert werden. Dabei kann `my_mqtt_srv` die IP-Adresse des PCs im lokalen
-   WLAN enthalten, auf dem der Mosquitto-Broker läuft (siehe oben); es kann aber
-   auch ein öffentlicher Broker wie `test.mosquitto.org`
+   definiert werden. Dabei kann `my_mqtt_srv` auf die IP-Adresse des PCs im lokalen
+   WLAN, auf dem der Mosquitto-Broker läuft (siehe oben), gesetzt werden; es kann aber
+   auch ein öffentlicher Broker wie `test.mosquitto.org` sein.
 
 3. In der Datei [`boot.py`](https://github.com/teuler/robotling/blob/master/code/robotling/boot.py)
    muss das WLAN (`do_connect()`) gestartet werden:
@@ -180,7 +180,7 @@ und in hexadezimaler Form verwendet (z.B. `robotling_b4e62da1dccd`).
 Die Telemetriedaten werden aus Performancegründen nicht in der oben erwähnten
 Topic-Struktur verschickt, sondern in Form eines einzigen Strings direkt unter dem
 GUID des Robotlings. Jeden Wert als einzelne Nachricht unter einem Topic (z.B.
-`sensor/compass/heading_deg`) zu verschicken würde zu viel Zeit kosten und die
+`sensor/compass/heading_deg`) zu verschicken, würde zu viel Zeit kosten und die
 Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter
 alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen
 JSON-String umgewandet und anschließend verschickt wird.
