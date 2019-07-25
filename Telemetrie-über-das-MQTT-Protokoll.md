@@ -157,7 +157,7 @@ Performance: spin: 17.436ms @ 20.0Hz ~35%
 
 ### <a name="NachrichtenEmpfangen"></a> Robotling-Nachrichten empfangen
 
-#### Mittels `mosquitto_sub.exe` 
+#### Mittels `mosquitto_sub.exe` ...
 
 Um testweise Robotling-Nachrichten zu empfangen, kann man zunächst das oben bereits
 genannte Kommandozeilenprogramm `mosquitto_sub` verwenden. Nach dem Wechsel in das
@@ -200,7 +200,7 @@ Jede Nachricht beginnt mit dem GUID ("globally unique idendifier") des Robotling
 Die Telemetriedaten werden aus Performancegründen (siehe auch vorheriger Abschnitt) nicht in der oben erwähnten
 Topic-Struktur verschickt, sondern in Form eines einzigen Strings direkt unter dem GUID des Robotlings. Jeden Wert als einzelne, MQTT-konforme Nachricht unter einem Topic (z.B. `sensor/compass/heading_deg`) zu verschicken, würde zu viel Zeit kosten und die Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen JSON-String umgewandet und anschließend verschickt wird. [JSON](http://json.org/) (JavaScript Object Notation) ist ein einfaches Format für den Datenaustausch, dass von vielen Programmiersprachen inklusive Python unterstützt wird.
 
-#### Mittels eines Python-Skripts
+#### Mittels eines Python-Skripts ...
 
 [`test_mqtt.py`](https://github.com/teuler/robotling/blob/master/code/test_mqtt.py) ist ein einfaches Python-Beispiel,
 dass illustriert, wie man MQTT-Nachrichten des Roboters aboniert und verarbeitet. Im Skript müssen die GUID des Robotling sowie der verwendete MQTT-Broker definiert werden. 
