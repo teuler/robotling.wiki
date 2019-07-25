@@ -100,12 +100,7 @@ cd "C:\Program Files\mosquitto\"
 
 ### Robotling verschickt Statusnachrichten
 
-> Hinweis: _Für die Versendung von Telemetrie muss der Robotling mit einem WLAN-fähigen
-  Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Der folgende Code wurde bisher
-  nur mit einem HUZZAH32 getestet._
-
-Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (veröffentlicht),
-müssen folgenden Einstellungen gemacht werden:
+Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Der folgende Code wurde bisher nur mit dem [HUZZAH32](https://www.adafruit.com/product/3405)-Modul getestet. Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentlicht), müssen folgenden Einstellungen geändert werden:
 
 1. In [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py)
    muss die Konstante `SEND_TELEMETRY` auf `1` gesetzt werden.
@@ -138,8 +133,9 @@ müssen folgenden Einstellungen gemacht werden:
    webrepl.start()
    """
    ```
+> Hinweis: _Für das Zusammensetzen und Verschicken einer Telemetrie-Nachricht benötigt der Robotling-Code im Schnitt etwa 7 ms. Da die Daten in `housekeeper` verschickt werden (also oft), wirkt sich das auch etwas auf die Reaktionszeit des Roboters aus. Man sollte also diese Option nur aktivieren, wenn man sie benötigt. 
 
-### Robotling-Nachrichten empfangen
+### <a name="NachrichtenEmpfangen"></a> Robotling-Nachrichten empfangen
 
 Um testweise Robotling-Nachrichten zu empfangen, kann man zunächst das oben bereits
 genannte Kommandozeilenprogramm `mosquitto_sub` verwenden. Nach dem Wechsel in das
@@ -173,19 +169,9 @@ robotling_b4e62da1dccd
 ```
 > Hinweis: _Die Nachricht wurde so umgebrochen, dass sie leichter lesbar ist._
 
-Jede Nachricht beginnt mit dem GUID ("globally unique idendifier") des Robotlings.
-Für den GUID wird die ID des ESP32-Chips mittels `machine.unique_id()` ausgelesen
-und in hexadezimaler Form verwendet (z.B. `robotling_b4e62da1dccd`).
+Jede Nachricht beginnt mit dem GUID ("globally unique idendifier") des Robotlings. Für den GUID wird die ID des ESP32-Chips mittels `machine.unique_id()` ausgelesen und in hexadezimaler Form verwendet (z.B. `robotling_b4e62da1dccd`).
 
-Die Telemetriedaten werden aus Performancegründen nicht in der oben erwähnten
-Topic-Struktur verschickt, sondern in Form eines einzigen Strings direkt unter dem
-GUID des Robotlings. Jeden Wert als einzelne Nachricht unter einem Topic (z.B.
-`sensor/compass/heading_deg`) zu verschicken, würde zu viel Zeit kosten und die
-Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter
-alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen
-JSON-String umgewandet und anschließend verschickt wird.
-[JSON](http://json.org/) (JavaScript Object Notation) ist ein einfaches Format
-für den Datenaustausch, dass von vielen Programmiersprachen inklusive Python
-unterstützt wird.
+Die Telemetriedaten werden aus Performancegründen (siehe auch vorheriger Abschnitt) nicht in der oben erwähnten
+Topic-Struktur verschickt, sondern in Form eines einzigen Strings direkt unter dem GUID des Robotlings. Jeden Wert als einzelne, MQTT-konforme Nachricht unter einem Topic (z.B. `sensor/compass/heading_deg`) zu verschicken, würde zu viel Zeit kosten und die Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen JSON-String umgewandet und anschließend verschickt wird. [JSON](http://json.org/) (JavaScript Object Notation) ist ein einfaches Format für den Datenaustausch, dass von vielen Programmiersprachen inklusive Python unterstützt wird.
 
 TODO: Beispielprogramm
