@@ -102,6 +102,8 @@ cd "C:\Program Files\mosquitto\"
 
 Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Der folgende Code wurde bisher nur mit dem [HUZZAH32](https://www.adafruit.com/product/3405)-Modul getestet. 
 
+#### Einstellungen
+
 Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentlicht), müssen folgenden Einstellungen geändert werden:
 
 1. In [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py)
@@ -135,6 +137,9 @@ Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentl
    webrepl.start()
    """
    ```
+
+#### Performance
+
 Zu Beachten ist, dass der Robotling-Code für das Zusammensetzen und Verschicken einer Telemetrie-Nachricht im Schnitt etwa 7 ms benötigt. Die Daten werden in `housekeeper` verschickt, d.h. in der Routine, die u.a. die Sensordaten und den Neopixel aktualisiert und die daher oft (20 Hz) aufgerufen wird. Daher reduziert die Telemetrie-Option auch etwas die Rechenzeit, die dem Roboter für andere Aufgaben (z.B. Verhalten) zur Verfügung stehen. Man sollte also diese Option nur aktivieren, wenn man sie benötigt. 
 
 Ohne die Telemetrie-Option verbringt der Roboter etwa 10 ms mit "housekeeping", d.h. etwa 20% der Rechenzeit:
@@ -175,14 +180,11 @@ Nach dem Starten von `mosquitto_sub` sollten Nachrichten wie die folgende
 ausgegeben werden:
 ```
 [...]
-robotling_b4e62da1dccd
-{"sensor": {"compass": {"pitch_deg": 6, "heading_deg": 154.3, "roll_deg": 15},
-            "distance_cm": [7, 14, 6]},
- "state": 4,
- "power": {"motor_load": [0, 610], "battery_V": 4.209647}}
+robotling_b4e62da1dccd {"sensor": {"compass": {"pitch_deg": 6, "heading_deg": 154.3, "roll_deg": 15},
+"distance_cm": [7, 14, 6]}, "state": 4, "power": {"motor_load": [0, 610], "battery_V": 4.209647}}
 [...]
 ```
-> Hinweis: _Die Nachricht wurde so umgebrochen, dass sie leichter lesbar ist._
+> Hinweis: _Die Nachricht wurde der Lesbarkeit halber umgebrochen._
 
 Jede Nachricht beginnt mit dem GUID ("globally unique idendifier") des Robotlings. Für den GUID wird die ID des ESP32-Chips mittels `machine.unique_id()` ausgelesen und in hexadezimaler Form verwendet (z.B. `robotling_b4e62da1dccd`).
 
