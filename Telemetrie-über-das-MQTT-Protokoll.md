@@ -157,7 +157,7 @@ Performance: spin: 17.436ms @ 20.0Hz ~35%
 
 ## <a name="NachrichtenEmpfangen"></a> Robotling-Nachrichten empfangen
 
-### Mittels `mosquitto_sub.exe` ...
+### Über die Kommandozeile ...
 
 Um testweise Robotling-Nachrichten zu empfangen, kann man zunächst das oben bereits
 genannte Kommandozeilenprogramm `mosquitto_sub` verwenden. Nach dem Wechsel in das
