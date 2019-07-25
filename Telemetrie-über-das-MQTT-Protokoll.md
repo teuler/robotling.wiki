@@ -31,7 +31,7 @@ verschickt und anschließend auf dem PC verarbeitet.
 > Installation unter anderen Betriebssystemen finden sich auf den jeweiligen
 > Webseiten der Pakete (siehe unten).
 
-### MQTT-Installation auf dem PC
+## MQTT-Installation auf dem PC
 
 1. [`paho-mqtt`](https://pypi.org/project/paho-mqtt/) ist die Python-Adaptation der
    [Eclipse Paho MQTT Python client](http://www.eclipse.org/paho/)-Bibliothek und
@@ -48,7 +48,7 @@ verschickt und anschließend auf dem PC verarbeitet.
    der Eclipse Foundation gepflegt wird. Die Installationsanweisungen finden sich
    [hier](https://mosquitto.org/download/).
 
-### Einen lokalen MQTT-Broker auf dem PC starten und testen
+## Einen lokalen MQTT-Broker auf dem PC starten und testen
 
 Die Installation testet man am einfachesten, indem man drei Powershells öffnet;
 eine für den MQTT-Broker (=Server) und zwei für MQTT-Clients. In allen Powershells
@@ -98,11 +98,11 @@ cd "C:\Program Files\mosquitto\"
    123
    ```
 
-### Robotling verschickt Statusnachrichten
+## Robotling verschickt Statusnachrichten
 
 Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Der folgende Code wurde bisher nur mit dem [HUZZAH32](https://www.adafruit.com/product/3405)-Modul getestet. 
 
-#### Einstellungen
+### Einstellungen
 
 Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentlicht), müssen folgenden Einstellungen geändert werden:
 
@@ -138,7 +138,7 @@ Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentl
    """
    ```
 
-#### Performance
+### Performance
 
 Zu Beachten ist, dass der Robotling-Code für das Zusammensetzen und Verschicken einer Telemetrie-Nachricht im Schnitt etwa 7 ms benötigt. Die Daten werden in `housekeeper` verschickt, d.h. in der Routine, die u.a. die Sensordaten und den Neopixel aktualisiert und die daher oft (20 Hz) aufgerufen wird. Daher reduziert die Telemetrie-Option auch etwas die Rechenzeit, die dem Roboter für andere Aufgaben (z.B. Verhalten) zur Verfügung stehen. Man sollte also diese Option nur aktivieren, wenn man sie benötigt. 
 
@@ -155,9 +155,9 @@ Battery    : 4.2V, ~100% charged
 Performance: spin: 17.436ms @ 20.0Hz ~35%
 ```
 
-### <a name="NachrichtenEmpfangen"></a> Robotling-Nachrichten empfangen
+## <a name="NachrichtenEmpfangen"></a> Robotling-Nachrichten empfangen
 
-#### Mittels `mosquitto_sub.exe` ...
+### Mittels `mosquitto_sub.exe` ...
 
 Um testweise Robotling-Nachrichten zu empfangen, kann man zunächst das oben bereits
 genannte Kommandozeilenprogramm `mosquitto_sub` verwenden. Nach dem Wechsel in das
@@ -200,7 +200,7 @@ Jede Nachricht beginnt mit dem GUID ("globally unique idendifier") des Robotling
 Die Telemetriedaten werden aus Performancegründen (siehe auch vorheriger Abschnitt) nicht in der oben erwähnten
 Topic-Struktur verschickt, sondern in Form eines einzigen Strings direkt unter dem GUID des Robotlings. Jeden Wert als einzelne, MQTT-konforme Nachricht unter einem Topic (z.B. `sensor/compass/heading_deg`) zu verschicken, würde zu viel Zeit kosten und die Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen JSON-String umgewandet und anschließend verschickt wird. [JSON](http://json.org/) (JavaScript Object Notation) ist ein einfaches Format für den Datenaustausch, dass von vielen Programmiersprachen inklusive Python unterstützt wird.
 
-#### Mittels eines Python-Skripts ...
+### Mittels eines Python-Skripts ...
 
 [`test_mqtt.py`](https://github.com/teuler/robotling/blob/master/code/test_mqtt.py) ist ein einfaches Python-Beispiel,
 dass illustriert, wie man MQTT-Nachrichten des Roboters aboniert und verarbeitet. Im Skript müssen die GUID des Robotling sowie der verwendete MQTT-Broker definiert werden. 
