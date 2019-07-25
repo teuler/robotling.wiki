@@ -100,7 +100,9 @@ cd "C:\Program Files\mosquitto\"
 
 ### Robotling verschickt Statusnachrichten
 
-Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Der folgende Code wurde bisher nur mit dem [HUZZAH32](https://www.adafruit.com/product/3405)-Modul getestet. Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentlicht), müssen folgenden Einstellungen geändert werden:
+Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Der folgende Code wurde bisher nur mit dem [HUZZAH32](https://www.adafruit.com/product/3405)-Modul getestet. 
+
+Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentlicht), müssen folgenden Einstellungen geändert werden:
 
 1. In [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py)
    muss die Konstante `SEND_TELEMETRY` auf `1` gesetzt werden.
