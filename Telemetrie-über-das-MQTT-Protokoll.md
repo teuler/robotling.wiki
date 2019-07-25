@@ -135,7 +135,20 @@ Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentl
    webrepl.start()
    """
    ```
-> Hinweis: _Für das Zusammensetzen und Verschicken einer Telemetrie-Nachricht benötigt der Robotling-Code im Schnitt etwa 7 ms. Da die Daten in `housekeeper` verschickt werden (also oft), wirkt sich das auch etwas auf die Reaktionszeit des Roboters aus. Man sollte also diese Option nur aktivieren, wenn man sie benötigt. 
+Zu Beachten ist, dass der Robotling-Code für das Zusammensetzen und Verschicken einer Telemetrie-Nachricht im Schnitt etwa 7 ms benötigt. Die Daten werden in `housekeeper` verschickt, d.h. in der Routine, die u.a. die Sensordaten und den Neopixel aktualisiert und die daher oft (20 Hz) aufgerufen wird. Daher reduziert die Telemetrie-Option auch etwas die Rechenzeit, die dem Roboter für andere Aufgaben (z.B. Verhalten) zur Verfügung stehen. Man sollte also diese Option nur aktivieren, wenn man sie benötigt. 
+
+Ohne die Telemetrie-Option verbringt der Roboter etwa 10 ms mit "housekeeping", d.h. etwa 20% der Rechenzeit:
+```
+Memory     : 38% of 117kB heap RAM used.
+Battery    : 4.2V, ~100% charged
+Performance: spin:  9.830ms @ 20.0Hz ~20%
+```
+Mit Telemetrie-Option sind es bereits 17 ms und 35% der Rechenzeit:
+```
+Memory     : 41% of 117kB heap RAM used.
+Battery    : 4.2V, ~100% charged
+Performance: spin: 17.436ms @ 20.0Hz ~35%
+```
 
 ### <a name="NachrichtenEmpfangen"></a> Robotling-Nachrichten empfangen
 
