@@ -182,10 +182,13 @@ ausgegeben werden:
 [...]
 robotling_b4e62da1dccd 
 {"sensor": {"compass": {"pitch_deg": 6, "heading_deg": 154.3, "roll_deg": 15}, 
-            "distance_cm": [7, 14, 6]}, 
+            "distance_cm": [7, 14, 6]
+           }, 
  "state": 4, 
  "power": {"motor_load": [0, 610], 
-           "battery_V": 4.209647}}
+           "battery_V": 4.209647
+          }
+}
 [...]
 ```
 > Hinweis: _Die Nachricht wurde der Lesbarkeit halber umgebrochen._
