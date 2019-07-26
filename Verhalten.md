@@ -42,8 +42,6 @@ siehe [Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2))
 unter "Optional") verwendet und die Konstante `USE_POWER_SHD` auf den Wert `1`
 gesetzt werden.
 
-Weiter zu [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc)
-
 ### <a name="FindLight"></a> "Find light"
 
 Wenn aktiviert, steuert der Roboter auf die hellste Lichtquelle zu. Dazu vergleicht
