@@ -124,7 +124,9 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    ```
 
 3. Die Demo verwendet in den Standardeinstellungen kein WLAN. Man kann eine WLAN-Verbindung einfach aktivieren,
-   indem man "wlan" zur Liste `MORE_DEVICES` in `hexbug_config.py` hinzufügt (siehe oben). Falls man die experimentelle,
+   indem man "wlan" zur Liste `MORE_DEVICES` in `hexbug_config.py` hinzufügt (siehe oben). 
+
+   Falls man die experimentelle,
    drahtlose [`webrepl`](http://docs.micropython.org/en/latest/esp32/quickref.html#webrepl-web-browser-interactive-prompt)
    -Schnittstelle verwenden möchte, um mit MicroPython zu interagieren, muss man die folgenden drei Zeilen in `boot.py` 
    aktivieren. 
