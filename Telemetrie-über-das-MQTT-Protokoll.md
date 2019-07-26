@@ -150,12 +150,6 @@ Battery    : 4.2V, ~100% charged
 Performance: spin: 17.436ms @ 20.0Hz ~35%
 ```
 
-### Robustheit
-
-It uses `umqtt.robust` to because it
-#             automatically reconnects when the network is unstable
-#             (i.e. after sleep)
-
 ## <a name="NachrichtenEmpfangen"></a> Robotling-Nachrichten empfangen
 
 ### Über die Kommandozeile ...
