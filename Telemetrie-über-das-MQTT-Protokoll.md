@@ -114,7 +114,7 @@ Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentl
 
 2. Das WLAN wird aktiviert, indem man in 
    [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) den
-   String "wlan" zur Liste `MORE_DEVICES` hinzufügt.
+   String `"wlan"` zur Liste `MORE_DEVICES` hinzufügt.
 
 3. Die Datei [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/robotling/NETWORK.py),
    aus der der Robotling Informationen über das WLAN und den zu verwendeten
