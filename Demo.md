@@ -128,8 +128,8 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
    Falls man die experimentelle,
    drahtlose [`webrepl`](http://docs.micropython.org/en/latest/esp32/quickref.html#webrepl-web-browser-interactive-prompt)
-   -Schnittstelle verwenden möchte, um mit MicroPython zu interagieren, muss man die folgenden drei Zeilen in `boot.py` 
-   aktivieren. 
+   -Schnittstelle verwenden möchte, um mit MicroPython zu interagieren, muss man die folgenden drei Zeilen in 
+   [`boot.py`](https://github.com/teuler/robotling/blob/master/code/robotling/boot.py) aktivieren. 
    ```
    # REPL via WLAN
    """
@@ -142,7 +142,6 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    ```
    my_ssid     = "YOUR-NETWORK-SSID"
    my_wp2_pwd  = "YOUR-PASSWORD"
-   [...]
    ```
 
 ### ... anschließen ...
