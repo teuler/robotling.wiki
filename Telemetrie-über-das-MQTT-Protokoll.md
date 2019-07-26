@@ -101,7 +101,7 @@ cd "C:\Program Files\mosquitto\"
 ## Robotling verschickt Statusnachrichten
 
 Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Eine einfache MQTT-API ist bereits in MicroPython eingebaut ([`umqtt`](https://github.com/micropython/micropython-lib/tree/master/umqtt.simple)). `umqtt` bietet zwei verschiedene Clients an, 
-`simple` und `robust`, wobei der [wesentliche Unterschied](https://github.com/micropython/micropython-lib/tree/master/umqtt.robust) darin besteht, dass die "robuste" Version automatisch versucht, unterbrochene Verbindungen wiederherzustellen. Hier wird die `umqtt.robust` verwendet. 
+`simple` und `robust`, wobei der [wesentliche Unterschied](https://github.com/micropython/micropython-lib/tree/master/umqtt.robust) darin besteht, dass die "robuste" Version automatisch versucht, unterbrochene Verbindungen wiederherzustellen. Hier wird `umqtt.robust` verwendet. 
 
 > Hinweis: _Der folgende Code wurde bisher nur mit dem [HUZZAH32](https://www.adafruit.com/product/3405)-Modul getestet._ 
 
@@ -112,7 +112,11 @@ Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentl
 1. In [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py)
    muss die Konstante `SEND_TELEMETRY` auf `1` gesetzt werden.
 
-2. Die Datei [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/robotling/NETWORK.py),
+2. Das WLAN wird aktiviert, indem man in 
+   [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) den
+   String "wlan" zur Liste `MORE_DEVICES` hinzufügt.
+
+3. Die Datei [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/robotling/NETWORK.py),
    aus der der Robotling Informationen über das WLAN und den zu verwendeten
    MQTT-Broker erhält, muss angepasst werden:
    ```
@@ -128,18 +132,6 @@ Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentl
    definiert werden. Dabei kann `my_mqtt_srv` auf die IP-Adresse des PCs im lokalen
    WLAN, auf dem der Mosquitto-Broker läuft (siehe oben), gesetzt werden; es kann aber
    auch ein öffentlicher Broker wie `test.mosquitto.org` sein.
-
-3. In der Datei [`boot.py`](https://github.com/teuler/robotling/blob/master/code/robotling/boot.py)
-   muss das WLAN (`do_connect()`) gestartet werden:
-   ```
-   [...]
-   # REPL via WLAN
-   do_connect()
-   """
-   import webrepl
-   webrepl.start()
-   """
-   ```
 
 ### Performance
 
