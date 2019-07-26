@@ -4,29 +4,31 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 ### Vorbereiten, ...
 
-1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2) getestet; die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling/robotling_board_version.py)):
+1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2); die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling/robotling_board_version.py)):
    ```
    [...]
    # Robotling board version
-   BOARD_VER = const(100)
+   BOARD_VER = const(120)
    ```
-2. Die Datei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) enthält Parameter, die man ggf. noch an den eigenen HexBug-Roboter anpassen muss. Diese befinden sich im Bereich `USER SECTION`. So z.B. muss man je nachdem, mit welchem Kompass das Board bestückt ist, die "Geräteliste" anpassen, die der Instanz des Roboters (`HexBug`-Klasse) übergeben wird. Hier der entsprechende Ausschnitt: 
-   ```
-   [...]
-   # Additional devices plugged into the robotling board
-   MORE_DEVICES     = ["compass_cmps12"]
-   ```
-   ... wenn das CMPS12-Kompassmodul auf das Board gesteckt wurde, oder ...
-   ```
-   [...]
-   # Additional devices plugged into the robotling board
-   MORE_DEVICES    = ["lsm303", "dotstar_feather"]
-   ```
-   ... wenn das Flora LSM303-Kompassmodul auf das Board gelötet und auf den HUZZAH32 ein DotStar-Feathermodul gesteckt 
-   wurde. Auch das WLAN - falls vom Mikrocontrollermodul unterstützt - kann hier durch Hinzufügen von "wlan" aktiviert 
-   werden. 
+2. Die Datei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) enthält Parameter, die man an den eigenen HexBug-Roboter anpassen muss. Diese befinden sich im Bereich `USER SECTION`. Am wichtigsten sind die folgenden Einstellungen, da sie von der verbauten Hardware abhängen:
+   
+   - `IR_SCAN_BIAS_F` - Da der "Kopf" des Roboters beim Laufen hin und her schwenkt, aber sich dabei nicht notwendigerweise in beiden Richtungen gleich schnell dreht, kann es sein, dass der Roboter anstatt geradeaus eine Kurve läuft. Mit `IR_SCAN_BIAS_F` kann man versuchen, dies zu kompensieren. Zum Beispiel bewirkt ein Wert von `-0.1`, dass der Kopf kürzer (90%) in positiver und länger (110%) in negativer Richtung gedreht wird.  
+   - `MIN_US_SERVO`, `MAX_US_SERVO` - Diese Werte hängen vom verwendeten Servo ab. Die Werte müssen so eingestellt werden, dass der Sensorarm bei `MIN_US_SERVO` in einem 45°-Winkel nach schräg oben bzw. bei `MAX_US_SERVO` 45° nach schräg unten zeigt.  
+   - `MORE_DEVICES` - Hier muss man z.B. angeben, mit welchem Kompass das Board bestückt ist. Diese "Geräteliste" wird 
+      dann an die Instanz des Roboters (`HexBug`-Klasse) übergeben, so dass diese die entsprechenden Funktionen 
+      initialisiert. Hier ein Beispiel:   
+      ```
+      MORE_DEVICES     = ["compass_cmps12"]
+      ```
+      ... wenn das CMPS12-Kompassmodul auf das Board gesteckt wurde, oder ...
+      ```
+      MORE_DEVICES    = ["lsm303", "dotstar_feather"]
+      ```
+      ... wenn das Flora LSM303-Kompassmodul auf das Board gelötet und auf den HUZZAH32 ein DotStar-Feathermodul gesteckt 
+      wurde. Auch die WLAN-Netzverbindung - falls vom Mikrocontrollermodul unterstützt - kann hier durch Hinzufügen von 
+      "wlan" aktiviert werden. 
 
-   Hier der Ausschnitt von [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) mit den vom Benutzer modifizierbaren Parametern:
+   Hier der komplette Ausschnitt von [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) mit den vom Benutzer modifizierbaren Parametern:
    ```
    [...]
    # ---------------------------------------------------------------------
