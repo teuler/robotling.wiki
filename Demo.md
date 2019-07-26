@@ -25,8 +25,8 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
       MORE_DEVICES    = ["lsm303", "dotstar_feather"]
       ```
       ... wenn das Flora LSM303-Kompassmodul auf das Board gelötet und auf den HUZZAH32 ein DotStar-Feathermodul gesteckt 
-      wurde. Auch die WLAN-Netzverbindung - falls vom Mikrocontrollermodul unterstützt - kann hier durch Hinzufügen von 
-      "wlan" aktiviert werden. 
+      wurde. Auch die WLAN-Netzverbindung - falls vom Mikrocontrollermodul unterstützt - kann hier durch Hinzufügen des 
+      Strings `"wlan"` aktiviert werden. 
 
    Hier der komplette Ausschnitt von [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) mit den vom Benutzer modifizierbaren Parametern:
    ```
