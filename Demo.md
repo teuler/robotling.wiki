@@ -23,7 +23,8 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    MORE_DEVICES    = ["lsm303", "dotstar_feather"]
    ```
    ... wenn das Flora LSM303-Kompassmodul auf das Board gelötet und auf den HUZZAH32 ein DotStar-Feathermodul gesteckt 
-   wurde.
+   wurde. Auch das WLAN - falls vom Mikrocontrollermodul unterstützt - kann hier durch Hinzufügen von "wlan" aktiviert 
+   werden. 
 
    Hier der Ausschnitt von [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) mit den vom Benutzer modifizierbaren Parametern:
    ```
@@ -31,20 +32,27 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    # ---------------------------------------------------------------------
    # USER SECTION
    # ==>
-   # 
+   #
    # Tilt-sensing
    PIRO_MAX_ANGLE   = const(25)   # Maximal tilt (i.e. pitch/roll) allowed
                                   # .. before robot responds
-   # Obstacle/cliff detection
-   # (Scan positions for obstacles/cliffs checks as head turn durations list [ms])
-   IR_SCAN_POS      = [-450, 500, -250]
-   IR_SCAN_POS_DEG  = [-35, 0, 35]
-   IR_SCAN_CONE_DEG = const(30)
-   AI_CH_IR_RANGING = const(0)    # Analog-In channel for IR distance sensor
-   DIST_OBST_CM     = const(7)    # Lower distances are considered obstacles
-   DIST_CLIFF_CM    = const(16)   # Farer distances are considered cliffs
 
-   # Servo settings 
+   # Obstacle/cliff detection   
+   #
+   # Scan positions as list of head turn durations in [ms] and as a list
+   # of approx. angular positions ([°]).
+   IR_SCAN_POS      = [-300, 300, 300, -300]
+   IR_SCAN_POS_DEG  = [-35, 0, 35, 0]
+   IR_SCAN_BIAS_F   = -0.1        # To account for bias in turning motor:
+                                  # .. pos > 0 --> pos*(1+IR_SCAN_BIAS_F)
+                                  # .. pos < 0 --> pos*(1-IR_SCAN_BIAS_F)
+   IR_SCAN_CONE_DEG = const(30)   # Angular width of scan cone (only for GUI)
+
+   AI_CH_IR_RANGING = const(0)    # Analog-In channel for IR distance sensor   
+   DIST_OBST_CM     = const(7)    # Lower distances are considered obstacles
+   DIST_CLIFF_CM    = const(13)   # Farer distances are considered cliffs
+
+   # Servo settings
    DO_CH_DIST_SERVO = DIO0        # Digital-Out channel for distance sensor servo
    MIN_DIST_SERVO   = const(45)   # Limits of servo that holds the arm with the
    MAX_DIST_SERVO   = const(-45)  # .. IR distance sensor in [°]
@@ -52,7 +60,7 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    MAX_US_SERVO     = const(2350) # Maximum timing of servo in [us]
    SCAN_DIST_SERVO  = const(-25)  # Angle of IR distance sensor arm
 
-   # Period of timer that keeps sensor values updated, the NeoPixel pulsing,   
+   # Period of timer that keeps sensor values updated, the NeoPixel pulsing,
    # and checks for tilt (in [ms])
    TM_PERIOD        = const(50)
 
@@ -80,9 +88,11 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    # the processor and all on-board electronics go to deep sleep or are turned
    # off. The roboter wakes up after a random number of seconds.
    # (only with ESP32, needs `USE_POWER_SHD` enabled)
-   DO_TAKE_NAPS     = const(0)    # =probability, [‰]to activate behaviour
+   DO_TAKE_NAPS     = const(0)    # =probability ([‰]) to activate behaviour
+   NAP_FROM_S       = const(5)    # range of random numbers to sleep ...
+   NAP_TO_S         = const(20)   # ... in [s]
 
-   # Find light source
+   # Find light source  
    # Uses a photodiode pair to home in on a light source. Give pins that connect
    # to the photodiodes in `AI_CH_LIGHT_R` and `AI_CH_LIGHT_L`.
    # (obviously, does not work together `DO_WALK_STRAIGHT`)
@@ -98,16 +108,17 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    HEAD_ADJUST_FACT = const(-1)   #
    HEAD_ADJUST_THR  = const(5)    # [°]
 
-   # - - - - - - - - - - - - - - - - - - -  - - - - - - - - - - - - - - - -
+   # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
    # Additional devices plugged into the robotling board
-   # Possible devices: 
-   # - Compass modules     : "compass_cmps12", "lsm303", "lsm9ds0" 
-   # - ToF distance sensor : "vl6180x" 
+   # Possible devices:
+   # - Compass modules     : "compass_cmps12", "lsm303", "lsm9ds0"
+   # - ToF distance sensor : "vl6180x"
    # - Display             : "dotstar_feather"
-   MORE_DEVICES    = ["lsm303"]
+   # - WLAN                : "wlan"
+   MORE_DEVICES     = ["compass_cmps12"]
 
    # <==
-   # ----------------------------------------------------------------------------
+   # ---------------------------------------------------------------------
    ```
 
 3. Die Demo verwendet kein WLAN, weswegen diese Funktion in `boot.py` deaktiviert ist:
