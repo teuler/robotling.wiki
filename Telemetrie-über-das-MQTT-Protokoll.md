@@ -178,13 +178,13 @@ ausgegeben werden:
 ```
 [...]
 robotling_b4e62da1dccd 
-{"sensor": {"compass": {"pitch_deg": 6, "heading_deg": 154.3, "roll_deg": 15}, 
-            "distance_cm": [7, 14, 6]
-           }, 
- "state": 4, 
- "power": {"motor_load": [0, 610], 
-           "battery_V": 4.209647
-          }
+{"power": {"motor_load": [357, 736], 
+           "battery_V": 3.87473}, 
+ "sensor": {"compass": {"pitch_deg": -2, "heading_deg": 129.9, "roll_deg": 7}, 
+            "photodiode": {"intensity": [47, 49]}, 
+            "distance_cm": [6, 8, 7]}, 
+ "state": 1, 
+ "timestamp_s": 245.114
 }
 [...]
 ```
@@ -194,6 +194,8 @@ Jede Nachricht beginnt mit dem GUID ("globally unique idendifier") des Robotling
 
 Die Telemetriedaten werden aus Performancegründen (siehe auch vorheriger Abschnitt) nicht in der oben erwähnten
 Topic-Struktur verschickt, sondern in Form eines einzigen Strings direkt unter dem GUID des Robotlings. Jeden Wert als einzelne, MQTT-konforme Nachricht unter einem Topic (z.B. `sensor/compass/heading_deg`) zu verschicken, würde zu viel Zeit kosten und die Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen JSON-String umgewandet und anschließend verschickt wird. [JSON](http://json.org/) (JavaScript Object Notation) ist ein einfaches Format für den Datenaustausch, dass von vielen Programmiersprachen inklusive Python unterstützt wird.
+
+Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konfiguriert ist. Zum Beispiel taucht der Schlüssel `{"photodiode": {"intensity": [47, 49]}}` unter `"sensor":` nur auf, wenn das Verhalten ["find light"](https://github.com/teuler/robotling/wiki/Verhalten#FindLight) in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) aktiviert ist.
 
 ### Mittels eines Python-Skripts ...
 
