@@ -133,6 +133,8 @@ Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentl
    WLAN, auf dem der Mosquitto-Broker läuft (siehe oben), gesetzt werden; es kann aber
    auch ein öffentlicher Broker wie `test.mosquitto.org` sein.
 
+Beim Start des Robotlings kann man anhand der roten on-board LED verfolgen, wie sich das HUZZAH-Modul mit dem WLAN (rasches Blinken der LED) und dann mit dem MQTT-Broker (rote LED an) verbindet. Dauert das jeweils länger als ein paar Sekunden, weist dies auf ein Problem hin, zu dessen Eingrenzung man sich die Ausgabe in der REPL ansehen muss.
+
 ### Performance
 
 Zu Beachten ist, dass der Robotling-Code für das Zusammensetzen und Verschicken einer Telemetrie-Nachricht im Schnitt etwa 7 ms benötigt. Die Daten werden in `housekeeper` verschickt, d.h. in der Routine, die u.a. die Sensordaten und den Neopixel aktualisiert und die daher oft (20 Hz) aufgerufen wird. Daher reduziert die Telemetrie-Option auch etwas die Rechenzeit, die dem Roboter für andere Aufgaben (z.B. Verhalten) zur Verfügung stehen. Man sollte also diese Option nur aktivieren, wenn man sie benötigt. 
