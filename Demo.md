@@ -126,7 +126,8 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 3. Die Demo verwendet in den Standardeinstellungen kein WLAN. Man kann eine WLAN-Verbindung einfach aktivieren,
    indem man "wlan" zur Liste `MORE_DEVICES` in 
    [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) 
-   hinzufügt (siehe oben). 
+   hinzufügt (siehe oben). Wenn sich das HUZZAH32-Modul mit dem WLAN zu verbinden versucht, wird dies durch ein 
+   rasches Blinken der roten LED auf dem Modul angezeigt.
 
    Falls man die experimentelle,
    drahtlose [`webrepl`](http://docs.micropython.org/en/latest/esp32/quickref.html#webrepl-web-browser-interactive-prompt)
