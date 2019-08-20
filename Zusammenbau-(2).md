@@ -66,6 +66,6 @@ Bauteil________________________ | Beschreibung__________________________________
 | | | 
 **Elektronikteile** | |
 2x SFH 203 | Photodiode | [Reichelt](https://www.reichelt.de/fotodiode-80-a-400-1100nm-sfh-203-p60568.html?&trstct=pos_0)
-2x 1M | Widerstand | 
+2x 1MΩ | Widerstand | 
 
 Weiter zu [Zusammenbau - HexBug-Spinne zerlegen](https://github.com/teuler/robotling/wiki/Zusammenbau-(3))    
