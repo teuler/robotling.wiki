@@ -51,6 +51,8 @@ Bauteil________________________ | Beschreibung__________________________________
 | | | 
 1x U1V11F5 | 5V Step-Up-Spannungsregler mit Shutdown-Pin (als Ersatz für den U1V10F5) | [Pololu](https://www.pololu.com/product/2562)
 | | | 
+3x Sharp Infrarot-Distanzsensor | GP2Y0AF15X , 1-15 cm Bereich, mit passendem Kabel, für den alternativen Sensorhalter mit 3 IR-Sensoren | [digikey](https://www.digikey.de/product-detail/de/sharp-socle-technology/GP2Y0AF15X/1855-1054-ND/9741635)
+| | | 
 **Optional für "current sensing"** | | 
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
 2x 0.5 Ω | Hochlast-Widerstand | [Conrad](https://www.conrad.de/de/bourns-pwr220t-20-r500f-hochlast-widerstand-05-radial-bedrahtet-to-220-20-w-1-1-st-1055838.html)
