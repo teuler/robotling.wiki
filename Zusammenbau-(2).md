@@ -1,7 +1,7 @@
 ## Bauteile  
 
 - [Grundausstattung](#Minimum), d.h. alle minimal benötigten Teile
-- [Optionale Komponenten](#Optionen1)
+- [Optionale bzw. alternative Komponenten](#Optionen1)
 - [Komponenten für "find light"-Verhalten](#Optionen2)
 
 ### <a name="Minimum"></a> Grundausstattung
@@ -41,7 +41,7 @@ Bauteil________________________ | Beschreibung__________________________________
 5x Muttern | M3 |
 1x Gummiband | |
 
-### <a name="#Optionen1"></a> Optionale Komponenten
+### <a name="#Optionen1"></a> Optionale bzw. alternative Komponenten
 
 > Hinweis: _Ab der Boardversion v1.2._
 
