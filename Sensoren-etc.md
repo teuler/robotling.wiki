@@ -1,4 +1,5 @@
-- [GP2Y0A41SK0F](#GP2Y0A41SK0F) - Sharp Infrarot-Distanzsensor
+- [GP2Y0A41SK0F](#GP2Y0A41SK0F) - Sharp Infrarot-Distanzsensor (4 - 30 cm)
+- [GP2Y0AF15X](#GP2Y0AF15X) - Sharp Infrarot-Distanzsensor (1 - 15 cm)
 - [VL6180X](#VL6180X) - "time-of-flight" Distanzsensor
 - [Flora LSM303](#LSM303) - Kompass mit Lagesensor (Beschleunigungssensor)
 - [Flora LSM9DS0](#LSM9DS0) - Kompass mit Lagesensor (Beschleunigungssensor/Gyroskop)
@@ -12,8 +13,22 @@
 [<img align="right" src="https://cdn-shop.adafruit.com/145x109/164-00.jpg" alt="Drawing" width="128"/>](https://cdn-shop.adafruit.com/145x109/164-00.jpg)
 <a name="GP2Y0A41SK0F"></a> **GP2Y0A41SK0F** - Sharp Infrarot-Distanzsensor für den Bereich von 4 - 30 cm; zur Detektion von Hindernissen und Abgründen. 
 
-- Der Sensor wird automatisch eingebunden, falls kein anderer Entfernungssensor angemeldet wurde. Die Nummer des AI-Pins, an den der Sensor angeschlossen ist, muss in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) unter `AI_CH_IR_RANGING` definiert werden.
+- Ein Sharp-Distanzsensor wird automatisch eingebunden, falls kein anderer Entfernungssensor angemeldet wurde. Den Typ des Sensors - momentan entweder `0` für GP2Y0A41SK0F oder `1` für GP2Y0AF15X - wird in 
+[`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) unter `IR_SCAN_SENSOR` festgelegt. Hier muss auch die Nummer des AI-Pins, an den der Sensor angeschlossen ist, unter `AI_CH_IR_RANGING` definiert werden.
 - Treiber: [`sharp_ir_ranging.py`](https://github.com/teuler/robotling/blob/master/code/robotling/sensors/sharp_ir_ranging.py)
+
+[<img align="right" src="https://raw.githubusercontent.com/sharpsensoruser/sharp-sensor-demos/master/images/sharp_gp2y0af15x_img.png" alt="Drawing" width="128"/>](https://raw.githubusercontent.com/sharpsensoruser/sharp-sensor-demos/master/images/sharp_gp2y0af15x_img.png)
+<a name="GP2Y0AF15X"></a> **GP2Y0AF15X** - kompakterer Sharp Infrarot-Distanzsensor für den Bereich von 1 - 15 cm; zur Detektion von Hindernissen und Abgründen. 
+
+- Ein Sharp-Distanzsensor wird automatisch eingebunden, falls kein anderer Entfernungssensor angemeldet wurde. Den Typ des Sensors - momentan entweder `0` für GP2Y0A41SK0F oder `1` für GP2Y0AF15X - wird in 
+[`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) unter `IR_SCAN_SENSOR` festgelegt. Hier muss auch die Nummer des AI-Pins, an den der Sensor angeschlossen ist, unter `AI_CH_IR_RANGING` definiert werden.
+- Treiber: [`sharp_ir_ranging.py`](https://github.com/teuler/robotling/blob/master/code/robotling/sensors/sharp_ir_ranging.py)
+
+GP2Y0AF15X 
+https://www.digikey.de/product-detail/de/sharp-socle-technology/GP2Y0AF15X/1855-1054-ND/9741635
+
+https://raw.githubusercontent.com/sharpsensoruser/sharp-sensor-demos/master/images/sharp_gp2y0af15x_img.png
+***
 
 [<img align="right" src="https://cdn-shop.adafruit.com/970x728/3316-00.jpg" alt="Drawing" width="128"/>](https://cdn-shop.adafruit.com/970x728/3316-00.jpg)
 <a name="VL6180X"></a> **VL6180X** - Präziser ["time-of-flight"](https://learn.adafruit.com/adafruit-vl6180x-time-of-flight-micro-lidar-distance-sensor-breakout) Distanzsensor für den Bereich von 0.5 - 20 cm. Der Raumwinkel, in dem gemessen wird, ist kleiner als z.B. der eines Infrarot-Distanzsensors. Daher muss man die Strategie, mit der Hindernisse bzw. Abgründe vor dem Roboter detektiert werden, wahrscheinlich anpassen (z.B. mehr Messpunkte). 
