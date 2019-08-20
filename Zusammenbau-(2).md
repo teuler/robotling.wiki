@@ -1,5 +1,9 @@
 ## Bauteile  
 
+- ["Minimum"](#Minimum) - alle minimal benötigten Teile
+
+### <a name="Minimum"></a> "Minimum"
+
 Bauteil | Beschreibung  | Quelle (Beispiele)
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
@@ -35,7 +39,11 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 3x Schrauben | ~10 mm, M3, Nylon, zur Verbindung von "Hals" und Platte |
 5x Muttern | M3 |
 1x Gummiband | |
-| | | 
+
+### <a name="Optionen"></a> "Optionen"
+
+Bauteil | Beschreibung  | Quelle (Beispiele)
+:--- | :--- | :---
 **Optional** | (ab v1.2) |
 | | | 
 1x CMPS12 | Neigungskompensierter Kompass <br> (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
