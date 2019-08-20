@@ -49,9 +49,10 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 Bauteil | Beschreibung  | Quelle (Beispiele)
 :--- | :--- | :---
 1x CMPS12 | Neigungskompensierter Kompass <br> (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
+| | | 
 1x U1V11F5 | 5V Step-Up-Spannungsregler mit Shutdown-Pin (als Ersatz für den U1V10F5) | [Pololu](https://www.pololu.com/product/2562)
 | | | 
-**Optional für "current sensing"** |  (ab v1.2) | 
+**Optional für "current sensing"** | | 
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
 2x 0.5 Ω | Hochlast-Widerstand | [Conrad](https://www.conrad.de/de/bourns-pwr220t-20-r500f-hochlast-widerstand-05-radial-bedrahtet-to-220-20-w-1-1-st-1055838.html)
 
@@ -60,7 +61,8 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 Bauteil | Beschreibung  | Quelle (Beispiele)
 :--- | :--- | :---
 **Teile aus dem 3D-Drucker** | |
-1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
+1x Halter  | für die Photodioden, inkl. Abschirmung, um überwiegend das Licht auf der jeweiligen Seite zu messen | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
+| | | 
 **Elektronikteile** | |
 2x SFH 203 | Photodioden | [Reichelt](https://www.reichelt.de/fotodiode-80-a-400-1100nm-sfh-203-p60568.html?&trstct=pos_0)
 
