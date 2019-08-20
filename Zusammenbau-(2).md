@@ -6,7 +6,7 @@
 
 ### <a name="Minimum"></a> Grundausstattung
 
-Bauteil _______ | Beschreibung  | Quelle (Beispiele)
+Bauteil ____________ | Beschreibung ____________________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
