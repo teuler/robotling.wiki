@@ -1,8 +1,8 @@
 ## Bauteile  
 
-- ["Minimum"](#Minimum) - alle minimal benötigten Teile
+- [Grundausstattung](#Minimum), d.h. alle minimal benötigten Teile
 
-### <a name="Minimum"></a> "Minimum"
+### <a name="Minimum"></a> Grundausstattung (Minimum)
 
 Bauteil | Beschreibung  | Quelle (Beispiele)
 :--- | :--- | :---
