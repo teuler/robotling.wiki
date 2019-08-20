@@ -31,8 +31,7 @@ Bauteil________________________ | Beschreibung__________________________________
 1x LED | 3 mm | 
 1x Schiebeschalter | | [Amazon](https://www.amazon.de/gp/product/B00NAY3O9M/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1)
 1x Platinenstecker/Buchse | 4-adrig, für Anschluss der Motoren an die Platine | |  
-| - | verschiedene Buchsen- und Steckerleisten, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | 
-| - | verschiedene Kondensatoren und Widerstände, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | 
+| - | verschiedene Buchsen- und Steckerleisten, Kondensatoren und Widerstände, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | 
 | | | 
 | **Befertigungsmaterial** | |
 2x Schrauben | selbstschneidend, zur Befestigung des Servos |
