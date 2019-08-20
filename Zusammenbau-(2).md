@@ -63,7 +63,7 @@ Bauteil________________________ | Beschreibung__________________________________
 1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
 | | | 
 **Elektronikteile** | |
-2x SFH 203 | Photodioden | [Reichelt](https://www.reichelt.de/fotodiode-80-a-400-1100nm-sfh-203-p60568.html?&trstct=pos_0)
-2x 1M | Widerstände | 
+2x SFH 203 | Photodiode | [Reichelt](https://www.reichelt.de/fotodiode-80-a-400-1100nm-sfh-203-p60568.html?&trstct=pos_0)
+2x 1M | Widerstand | 
 
 Weiter zu [Zusammenbau - HexBug-Spinne zerlegen](https://github.com/teuler/robotling/wiki/Zusammenbau-(3))    
