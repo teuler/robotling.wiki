@@ -1,8 +1,9 @@
 ## Bauteile  
 
 - [Grundausstattung](#Minimum), d.h. alle minimal benötigten Teile
+- [Optionale Komponenten](#Optionen1)
 
-### <a name="Minimum"></a> Grundausstattung (Minimum)
+### <a name="Minimum"></a> Grundausstattung
 
 Bauteil | Beschreibung  | Quelle (Beispiele)
 :--- | :--- | :---
@@ -40,7 +41,9 @@ Bauteil | Beschreibung  | Quelle (Beispiele)
 5x Muttern | M3 |
 1x Gummiband | |
 
-### <a name="Optionen"></a> "Optionen"
+### <a name="#Optionen1"></a> Optionale Komponenten
+
+> _Hinweis: Ab Boardversion v1.2._
 
 Bauteil | Beschreibung  | Quelle (Beispiele)
 :--- | :--- | :---
