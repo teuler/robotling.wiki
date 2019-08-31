@@ -17,10 +17,6 @@ Das Ergebnis ist das hier beschriebene "robotling"-Board mit folgenden Eigenscha
 
 Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) steuert, und dabei Hindernissen und Abgründen aus dem Weg geht ([Video 1](https://youtu.be/wil41YtIeN8), [Video 2](https://youtu.be/cLstXW3RsBA)).
 
-## Hinweis(e)
-
-_Derzeit (Stand 23.7.2019) verträgt sich `pymakr` nicht mit der aktuellen Version von Atom (1.39 und höher); bis das Problem gelöst ist, kann man auf [v1.38](https://github.com/atom/atom/releases/tag/v1.38.2) ausweichen._ 
-
 ## Publikationen
 
 In der [Make:](https://www.heise.de/make/) Ausgabe 02/2019 und 3/2019 wurden MicroPython (["Einstieg in MicroPython"](https://www.heise.de/select/make/2019/2/1555934066448052)) und der Robotling (["Krabbeltier mit Python-Antrieb"](https://www.heise.de/select/make/2019/3/1561283431622408)) vorgestellt.
