@@ -101,7 +101,7 @@ cd "C:\Program Files\mosquitto\"
 
 ## Robotling verschickt Statusnachrichten
 
-Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Eine einfache MQTT-API ist bereits in MicroPython eingebaut ([`umqtt`](https://github.com/micropython/micropython-lib/tree/master/umqtt.robust)). `umqtt` bietet zwei verschiedene Clients an, 
+Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Eine einfache MQTT-API ist bereits in MicroPython eingebaut ([`umqtt`](https://github.com/micropython/micropython-lib/tree/master/umqtt.simple)). `umqtt` bietet zwei verschiedene Clients an, 
 `simple` und `robust`, wobei der [wesentliche Unterschied](https://github.com/micropython/micropython-lib/tree/master/umqtt.robust) darin besteht, dass die "robuste" Version automatisch versucht, unterbrochene Verbindungen wiederherzustellen. Hier wird `umqtt.robust` verwendet. 
 
 > Hinweis: _Der folgende Code wurde bisher nur mit dem [HUZZAH32](https://www.adafruit.com/product/3405)-Modul getestet._ 
@@ -131,10 +131,11 @@ Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentl
    ```
    Neben `my_ssid` und `my_wp2_pwd` muss der MQTT-Broker in `my_mqtt_srv`
    definiert werden. Dabei kann `my_mqtt_srv` auf die IP-Adresse des PCs im lokalen
-   WLAN, auf dem der Mosquitto-Broker läuft (siehe oben), gesetzt werden; es kann aber
-   auch ein öffentlicher Broker wie `test.mosquitto.org` sein.
+   WLAN gesetzt werden, auf dem der Mosquitto-Broker läuft (siehe oben); es kann aber
+   auch ein öffentlicher Broker wie [`test.mosquitto.org`](https://test.mosquitto.org) 
+   oder [`mqtt.eclipse.org`](https://mqtt.eclipse.org/`) sein.
 
-Beim Start des Robotlings kann man anhand der roten on-board LED verfolgen, wie sich das HUZZAH-Modul mit dem WLAN (rasches Blinken der LED) und dann mit dem MQTT-Broker (rote LED an) verbindet. Dauert das jeweils länger als ein paar Sekunden, weist dies auf ein Problem hin, zu dessen Eingrenzung man sich die Ausgabe in der REPL ansehen muss.
+Beim Start des Robotlings kann man anhand der roten on-board LED verfolgen, wie sich das HUZZAH-Modul mit dem WLAN (rasches Blinken der LED) und dann mit dem MQTT-Broker (rote LED an) verbindet. Dauert das Blinken länger als ein paar Sekunden oder bleibt die LED an, weist dies auf ein Problem hin, zu dessen Eingrenzung man sich die Ausgabe in der REPL ansehen muss.
 
 ### Performance
 
