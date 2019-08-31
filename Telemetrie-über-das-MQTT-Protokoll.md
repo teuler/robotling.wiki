@@ -25,12 +25,12 @@ Im Folgenden wird geschildert, wie man einen MQTT-Broker inklusive Tools auf dem
 den Broker dort startet und testet, wie man vom Robotling aus Telemetriedaten
 verschickt und anschließend auf dem PC verarbeitet.
 
-> *Hinweis*: Die folgenden Instruktionen wurden unter Windows 10 mit einer aktuellen
->  [Anaconda-Distribution](https://www.anaconda.com/distribution/) von Python 3
-> getestet (Anaconda 03.2019, 64bit, Python 3.7). Die Anweisungen sollten mit
-> wenigen Änderungen auch unter Linux funktionieren. Hinweise für die
-> Installation unter anderen Betriebssystemen finden sich auf den jeweiligen
-> Webseiten der Pakete (siehe unten).
+> *Hinweis*: _Die folgenden Instruktionen wurden unter Windows 10 mit einer aktuellen
+[Anaconda-Distribution](https://www.anaconda.com/distribution/) von Python 3
+getestet (Anaconda 03.2019, 64bit, Python 3.7). Die Anweisungen sollten mit
+wenigen Änderungen auch unter Linux funktionieren. Hinweise für die
+Installation unter anderen Betriebssystemen finden sich auf den jeweiligen
+Webseiten der Pakete (siehe unten)._
 
 ## MQTT-Installation auf dem PC
 
