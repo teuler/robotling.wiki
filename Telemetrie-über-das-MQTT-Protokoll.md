@@ -147,7 +147,7 @@ Memory     : 38% of 117kB heap RAM used.
 Battery    : 4.2V, ~100% charged
 Performance: spin:  9.830ms @ 20.0Hz ~20%
 ```
-Mit Telemetrie-Option sind es bereits 17 ms und 35% der Rechenzeit:
+Mit Telemetrie-Option sind es 17 ms und 35% der Rechenzeit:
 ```
 Memory     : 41% of 117kB heap RAM used.
 Battery    : 4.2V, ~100% charged
@@ -162,16 +162,15 @@ Um testweise Robotling-Nachrichten zu empfangen, kann man zunächst das oben ber
 genannte Kommandozeilenprogramm `mosquitto_sub` verwenden. Nach dem Wechsel in das
 Mosquitto-Programmverzeichnis, abonniert man die Robotling-Nachrichten mit
 ```
-.\mosquitto_sub -h 192.168.4.150 -t "robotling_b4e62da1dccd" -v
+.\mosquitto_sub.exe -h 192.168.4.150 -t "robotling_b4e62da1dccd" -v
 ```
 wobei `192.168.4.150` durch die IP-Adresse des lokalen Brokers ersetzt werden muss.
-Alternativ geht auch ein öffentlicher MQTT-Broker wie z.B. `test.mosquitto.org`.
+Alternativ geht auch ein öffentlicher MQTT-Broker.
 Wichtig ist, dass der Robotling denselben Broker benutzt
 (siehe [`NETWORK.py`](https://github.com/teuler/robotling/blob/master/code/robotling/NETWORK.py)).
 `robotling_b4e62da1dccd` muss durch den GUID des eigenen Robotlings ersetzt werden.
 Der GUID wird ausgegeben, wenn der Robotling bootet:
 ```
-Network config: ('10.59.1.54', '255.255.255.0', '10.59.1.1', '10.59.1.1')
 Robotling (board v1.20, software v0.1.7.0) w/ MicroPython 1.11.0 (esp32)
 GUID = 'b'robotling_b4e62da1dccd''
 Initializing ...
@@ -181,20 +180,22 @@ Nach dem Starten von `mosquitto_sub` sollten Nachrichten wie die folgende
 ausgegeben werden:
 ```
 [...]
-[1] robotling_b4e62da1dccd/raw {"state": 3, "timestamp_s": 53.663, "power": {"motor_load": [0, 63], "battery_V": 3.936561}, "debug": [1, 0.0], "sensor": {"compass": {"pitch_deg": 96, "heading_deg": 342.8, "roll_deg": -7}, "distance_cm": [5, 4, 11]}}
+robotling_b4e62da1dccd/raw {"state": 3, "timestamp_s": 53.663, "power": {"motor_load": [0, 63], "battery_V": 3.936561}, "debug": [1, 0.0], "sensor": {"compass": {"pitch_deg": 96, "heading_deg": 342.8, "roll_deg": -7}, "distance_cm": [5, 4, 11]}}
 [...]
 ```
 
 Jede Nachricht beginnt mit dem GUID ("globally unique idendifier") des Robotlings. Für den GUID wird die ID des ESP32-Chips mittels `machine.unique_id()` ausgelesen und in hexadezimaler Form verwendet (z.B. `robotling_b4e62da1dccd`).
 
 Die Telemetriedaten werden aus Performancegründen (siehe auch vorheriger Abschnitt) nicht in der oben erwähnten
-Topic-Struktur verschickt, sondern in Form eines einzigen Strings direkt unter dem GUID des Robotlings. Jeden Wert als einzelne, MQTT-konforme Nachricht unter einem Topic (z.B. `sensor/compass/heading_deg`) zu verschicken, würde zu viel Zeit kosten und die Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen JSON-String umgewandet und anschließend verschickt wird. [JSON](http://json.org/) (JavaScript Object Notation) ist ein einfaches Format für den Datenaustausch, dass von vielen Programmiersprachen inklusive Python unterstützt wird.
+Topic-Struktur verschickt, sondern in Form eines einzigen Strings unter dem Topic `raw`. Jeden Wert als einzelne, MQTT-konforme Nachricht unter einem eigenen (Sub)Topic (z.B. `sensor/compass/heading_deg`) zu verschicken, würde zu viel Zeit kosten und die Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen JSON-String umgewandelt und verschickt wird. [JSON](http://json.org/) (JavaScript Object Notation) ist ein einfaches Format für den Datenaustausch, dass von vielen Programmiersprachen inklusive Python unterstützt wird.
 
 Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konfiguriert ist. Zum Beispiel taucht der Schlüssel `{"photodiode": {"intensity": [47, 49]}}` unter `"sensor":` nur auf, wenn das Verhalten ["find light"](https://github.com/teuler/robotling/wiki/Verhalten#FindLight) in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) aktiviert ist.
 
-            a=1/0.
-{"debug": "Traceback (most recent call last):\n  File \"main.py\", line 124, in <module>\n  File \"main.py\", line 52, in main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: divide by zero\n"}
+Wenn ein Fehler (exception) im Programmcode passiert, versucht der Roboter die entsprechende Traceback-Information als letzte Nachricht über MQTT zu verschicken. Dies hilf bei der Fehlersuche, auch man die Ausgabe des Roboter nicht per USB in der REPL sieht.
 
+```
+robotling_b4e62da1dccd/raw {"debug": "Traceback (most recent call last):\n  File \"main.py\", line 124, in <module>\n  File \"main.py\", line 52, in main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: divide by zero\n"}
+```
 
 ### Mittels eines Python-Skripts ...
 
