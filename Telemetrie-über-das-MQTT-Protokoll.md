@@ -191,11 +191,13 @@ Topic-Struktur verschickt, sondern in Form eines einzigen Strings unter dem Topi
 
 Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konfiguriert ist. Zum Beispiel taucht der Schlüssel `{"photodiode": {"intensity": [47, 49]}}` unter `"sensor":` nur auf, wenn das Verhalten ["find light"](https://github.com/teuler/robotling/wiki/Verhalten#FindLight) in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) aktiviert ist.
 
-Wenn ein Fehler (exception) im Programmcode passiert, versucht der Roboter die entsprechende Traceback-Information als letzte Nachricht über MQTT zu verschicken. Dies hilf bei der Fehlersuche, auch man die Ausgabe des Roboter nicht per USB in der REPL sieht.
+  > Hinweis: _Wenn ein Fehler (exception) im Programmcode passiert, versucht der Roboter die entsprechende 
+    Traceback-Information als letzte Nachricht über MQTT zu verschicken. Dies hilf bei der Fehlersuche, auch man 
+    die Ausgabe des Roboter nicht per USB in der REPL sieht._
 
-```
-robotling_b4e62da1dccd/raw {"debug": "Traceback (most recent call last):\n  File \"main.py\", line 124, in <module>\n  File \"main.py\", line 52, in main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: divide by zero\n"}
-```
+    ```
+    robotling_b4e62da1dccd/raw {"debug": "Traceback (most recent call last):\n  File \"main.py\", line 124, in  <module>\n  File \"main.py\", line 52, in main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: divide by zero\n"}
+    ```
 
 ### Mittels eines Python-Skripts ...
 
