@@ -133,7 +133,7 @@ Damit der Robotling Telemetrie als MQTT-Nachrichten verschickt (d.h. veröffentl
    definiert werden. Dabei kann `my_mqtt_srv` auf die IP-Adresse des PCs im lokalen
    WLAN gesetzt werden, auf dem der Mosquitto-Broker läuft (siehe oben); es kann aber
    auch ein öffentlicher Broker wie [`test.mosquitto.org`](https://test.mosquitto.org) 
-   oder [`mqtt.eclipse.org`](https://mqtt.eclipse.org/`) sein.
+   oder [`mqtt.eclipse.org`](https://mqtt.eclipse.org/) sein.
 
 Beim Start des Robotlings kann man anhand der roten on-board LED verfolgen, wie sich das HUZZAH-Modul mit dem WLAN (rasches Blinken der LED) und dann mit dem MQTT-Broker (rote LED an) verbindet. Dauert das Blinken länger als ein paar Sekunden oder bleibt die LED an, weist dies auf ein Problem hin, zu dessen Eingrenzung man sich die Ausgabe in der REPL ansehen muss.
 
