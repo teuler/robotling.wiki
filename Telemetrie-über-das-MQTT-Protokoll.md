@@ -180,7 +180,10 @@ Nach dem Starten von `mosquitto_sub` sollten Nachrichten wie die folgende
 ausgegeben werden:
 ```
 [...]
-robotling_b4e62da1dccd/raw {"state": 3, "timestamp_s": 53.663, "power": {"motor_load": [0, 63], "battery_V": 3.936561}, "debug": [1, 0.0], "sensor": {"compass": {"pitch_deg": 96, "heading_deg": 342.8, "roll_deg": -7}, "distance_cm": [5, 4, 11]}}
+robotling_b4e62da1dccd/raw {"state": 3, "timestamp_s": 53.663, "power": 
+{"motor_load": [0, 63], "battery_V": 3.936561}, "debug": [1, 0.0], 
+"sensor": {"compass": {"pitch_deg": 96, "heading_deg": 342.8, "roll_deg": -7}, 
+"distance_cm": [5, 4, 11]}}
 [...]
 ```
 
@@ -196,7 +199,9 @@ Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konf
     die Ausgabe des Roboter nicht per USB in der REPL sieht._
 
     ```
-    robotling_b4e62da1dccd/raw {"debug": "Traceback (most recent call last):\n  File \"main.py\", line 124, in  <module>\n  File \"main.py\", line 52, in main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: divide by zero\n"}
+    robotling_b4e62da1dccd/raw {"debug": "Traceback (most recent call last):\n  
+    File \"main.py\", line 124, in  <module>\n  File \"main.py\", line 52, in 
+    main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: divide by zero\n"}
     ```
 
 ### Mittels eines Python-Skripts ...
