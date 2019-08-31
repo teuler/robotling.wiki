@@ -197,7 +197,6 @@ Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konf
   > Hinweis: _Wenn ein Fehler (exception) im Programmcode passiert, versucht der Roboter die entsprechende 
     Traceback-Information als letzte Nachricht über MQTT zu verschicken. Dies hilf bei der Fehlersuche, auch man 
     die Ausgabe des Roboter nicht per USB in der REPL sieht._
-
     ```
     robotling_b4e62da1dccd/raw {"debug": "Traceback (most recent call last):\n  
     File \"main.py\", line 124, in  <module>\n  File \"main.py\", line 52, in 
