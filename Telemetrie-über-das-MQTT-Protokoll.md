@@ -201,7 +201,8 @@ Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konf
     ```
     robotling_b4e62da1dccd/raw {"debug": "Traceback (most recent call last):\n  
     File \"main.py\", line 124, in  <module>\n  File \"main.py\", line 52, in 
-    main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: divide by zero\n"}
+    main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: 
+    divide by zero\n"}
     ```
 
 ### Mittels eines Python-Skripts ...
