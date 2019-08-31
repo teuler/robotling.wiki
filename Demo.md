@@ -39,69 +39,73 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    PIRO_MAX_ANGLE   = const(25)   # Maximal tilt (i.e. pitch/roll) allowed
                                   # .. before robot responds
 
-   # Obstacle/cliff detection   
+   # Obstacle/cliff detection
    #
    # Scan positions as list of head turn durations in [ms] and as a list
    # of approx. angular positions ([°]).
    IR_SCAN_POS      = [-300, 300, 300, -300]
    IR_SCAN_POS_DEG  = [-35, 0, 35, 0]
-   IR_SCAN_BIAS_F   = -0.1        # To account for bias in turning motor:
+   IR_SCAN_BIAS_F   = -0.0        # To account for bias in turning motor:
                                   # .. pos > 0 --> pos*(1+IR_SCAN_BIAS_F)
                                   # .. pos < 0 --> pos*(1-IR_SCAN_BIAS_F)
    IR_SCAN_CONE_DEG = const(30)   # Angular width of scan cone (only for GUI)
-
-   AI_CH_IR_RANGING = const(0)    # Analog-In channel for IR distance sensor   
-   DIST_OBST_CM     = const(7)    # Lower distances are considered obstacles
-   DIST_CLIFF_CM    = const(13)   # Farer distances are considered cliffs
-
+   IR_SCAN_SENSOR   = const(0)    # 0=GP2Y0A41SK0F (4-30 cm)
+                                  # 1=GP2Y0AF15X (1.5-15 cm)
+   AI_CH_IR_RANGING = const(0)    # Analog-In channel for IR distance sensor
+   DIST_OBST_CM     = const(9)    # Lower distances are considered obstacles
+   DIST_CLIFF_CM    = const(25)   # Farer distances are considered cliffs
+   DIST_SMOOTH      = const(0)
+   
+   # Light intensity measurements
+   AI_CH_LIGHT_R    = const(3)
+   AI_CH_LIGHT_L    = const(2)
+   
    # Servo settings
    DO_CH_DIST_SERVO = DIO0        # Digital-Out channel for distance sensor servo
    MIN_DIST_SERVO   = const(45)   # Limits of servo that holds the arm with the
    MAX_DIST_SERVO   = const(-45)  # .. IR distance sensor in [°]
-   MIN_US_SERVO     = const(1322) # Minimum timing of servo in [us]
-   MAX_US_SERVO     = const(2350) # Maximum timing of servo in [us]
+   MIN_US_SERVO     = const(1172) # Minimum timing of servo in [us]
+   MAX_US_SERVO     = const(2033) # Maximum timing of servo in [us]
    SCAN_DIST_SERVO  = const(-25)  # Angle of IR distance sensor arm
 
    # Period of timer that keeps sensor values updated, the NeoPixel pulsing,
    # and checks for tilt (in [ms])
    TM_PERIOD        = const(50)
-
+   
    # Default motor speeds ..
-   SPEED_WALK       = const(-75)  # -55,-70 .. for walking forwards
-   SPEED_TURN       = const(35)   # +25,+30 .. for turning head when changing direction
-   SPEED_TURN_DELAY = const(900)  #
-   SPEED_BACK_DELAY = const(500)  #
-   SPEED_SCAN       = const(55)   # 40 .. for turning head when scanning
-
+   SPEED_WALK       = const(-55)  # -70 .. for walking forwards
+   SPEED_TURN       = const(35)   # +30 .. for turning head when changing direction
+   SPEED_SCAN       = const(40)   # .. for turning head when scanning
+   SPEED_TURN_DELAY = const(500)  # Duration for turning in new direction
+   SPEED_BACK_DELAY = const(600)  # Duration for backing up (cliff)
+   
    # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
    # Options, depending on board and sensor complement
    USE_LOAD_SENSING = const(0)    # Use AI channels #6,7 for load-sensing (> v1.1)
    USE_POWER_SHD    = const(0)    # Use ENAB_5V (voltage regulator off)   (> v1.1)
-   SEND_TELEMETRY   = const(0)    # only w/ESP32
-
+   SEND_TELEMETRY   = const(1)    # only w/ESP32
+   
    # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
    # "Behaviours" and their parameters
    #
    # Look around
    DO_LOOK_AROUND   = const(30)   # =probabilty ([‰]) to activate behaviour
-
+   
    # Take a nap
    # If activated, the roboter falls asleep from time to time. When this happens,
    # the processor and all on-board electronics go to deep sleep or are turned
    # off. The roboter wakes up after a random number of seconds.
    # (only with ESP32, needs `USE_POWER_SHD` enabled)
-   DO_TAKE_NAPS     = const(0)    # =probability ([‰]) to activate behaviour
+   DO_TAKE_NAPS     = const(0)    # =probability, [‰]to activate behaviour
    NAP_FROM_S       = const(5)    # range of random numbers to sleep ...
    NAP_TO_S         = const(20)   # ... in [s]
-
-   # Find light source  
+   
+   # Find light source
    # Uses a photodiode pair to home in on a light source. Give pins that connect
-   # to the photodiodes in `AI_CH_LIGHT_R` and `AI_CH_LIGHT_L`.
+   # to the photodiodes in `AI_CH_LIGHT_R` and `AI_CH_LIGHT_L` (above)
    # (obviously, does not work together `DO_WALK_STRAIGHT`)
    DO_FIND_LIGHT    = const(0)    # 1=enabled
-   AI_CH_LIGHT_R    = const(3)
-   AI_CH_LIGHT_L    = const(2)
-
+   
    # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
    # "Behaviors", not yet fully implemented/tested
    #
@@ -109,7 +113,7 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    DO_WALK_STRAIGHT = const(0)
    HEAD_ADJUST_FACT = const(-1)   #
    HEAD_ADJUST_THR  = const(5)    # [°]
-
+   
    # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
    # Additional devices plugged into the robotling board
    # Possible devices:
@@ -117,10 +121,11 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    # - ToF distance sensor : "vl6180x"
    # - Display             : "dotstar_feather"
    # - WLAN                : "wlan"
-   MORE_DEVICES     = ["compass_cmps12"]
-
+   # - Cameras             : "amg88xx"
+   MORE_DEVICES     = ["lsm303", "wlan"]
+   
    # <==
-   # ---------------------------------------------------------------------
+   # ----------------------------------------------------------------------------
    ```
 
 3. Die Demo verwendet in den Standardeinstellungen kein WLAN. Man kann eine WLAN-Verbindung einfach aktivieren,
@@ -164,20 +169,29 @@ Erst schaltet man das "robotling"-Board an (Schalter neben dem Akku-Anschluß), 
 Nun drückt man den `upload`-Knopf in der `pymakr`-GUI, damit werden vorhandene Dateien im FLASH des ESP32 gelöscht und der Inhalt des gesetzten Verzeichnisses (also `code\robotling`) inklusive aller Unterordner in den FLASH geschrieben. Anschließend bootet der ESP32 und MicroPython führt zunächst `boot.py` und dann `main.py` aus. Wenn alles korrekt installiert und angeschlossen ist, sollten Bootmeldungen den erfolgreichen Start der Demo anzeigen, z.B.:
 
 ```
-Robotling (board v1.20, software v0.1.7.0) w/ MicroPython 1.11.0 (esp32)
+Robotling (board v1.20, software v0.1.8.0) w/ MicroPython 1.11.0 (esp32)
 Initializing ...
+[        GUID] robotling_30aea413e508
 [     mcp3208] 8-channel A/D converter             (0.1.1.0): ok
 [     drv8835] 2-channel DC motor driver           (0.1.1.0): ok
+[    Neopixel] ready
+I2C bus frequency is 400.0 kHz
 Scanning I2C bus ...
-... 3 device(s) found ([29, 96, 107])
-[   CMPS12_v2] Compass w/ tilt-compensation        (0.1.0.0): ok
-NeoPixel ready.
+... 2 device(s) found ([25, 30])
+[      lsm303] Magnetometer/accelerometer          (0.1.0.0): ok
+[      lsm303] Compass, calibrated                 (0.1.1.1): ok
+Connecting to network...
+I (4314) phy: phy_version: 4100, 2a5dd04, Jan 23 2019, 21:00:07, 0, 0
+[     network] ('192.168.178.54', '255.255.255.0', '192.168.178.1', '192.168.178.1')
 ... done.
-[GP2Y0A41SK0F] IR ranging (Sharp), A/D channel #0  (0.1.0.0): ok
-Using IR ranging (Sharp) as ranging sensor
+[GP2Y0A41SK0F] IR ranging (Sharp), A/D channel #0  (0.1.1.0): ok
+Using 1x IR ranging (Sharp) as ranging sensor(s)
 Servo is ready.
 DC motor A is ready.
 DC motor B is ready.
+Initializing telemetry via MQTT ...
+[       topic] b'robotling_30aea413e508/'
+... done.
 Entering loop ...
 ```
 
