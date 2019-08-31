@@ -101,7 +101,7 @@ cd "C:\Program Files\mosquitto\"
 
 ## Robotling verschickt Statusnachrichten
 
-Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Eine einfache MQTT-API ist bereits in MicroPython eingebaut ([`umqtt`](https://github.com/micropython/micropython-lib/tree/master/umqtt.simple)). `umqtt` bietet zwei verschiedene Clients an, 
+Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Eine einfache MQTT-API ist bereits in MicroPython eingebaut ([`umqtt`](https://github.com/micropython/micropython-lib/tree/master/umqtt.robust)). `umqtt` bietet zwei verschiedene Clients an, 
 `simple` und `robust`, wobei der [wesentliche Unterschied](https://github.com/micropython/micropython-lib/tree/master/umqtt.robust) darin besteht, dass die "robuste" Version automatisch versucht, unterbrochene Verbindungen wiederherzustellen. Hier wird `umqtt.robust` verwendet. 
 
 > Hinweis: _Der folgende Code wurde bisher nur mit dem [HUZZAH32](https://www.adafruit.com/product/3405)-Modul getestet._ 
