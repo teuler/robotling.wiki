@@ -207,4 +207,4 @@ Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konf
 ### Mittels eines Python-Skripts ...
 
 [`test_mqtt.py`](https://github.com/teuler/robotling/blob/master/code/test_mqtt.py) ist ein einfaches Python-Beispiel,
-dass illustriert, wie man MQTT-Nachrichten des Roboters aboniert und verarbeitet. Im Skript müssen die GUID des Robotling sowie der verwendete MQTT-Broker definiert werden. 
+dass illustriert, wie man MQTT-Nachrichten des Roboters abonniert und verarbeitet. Im Skript müssen die GUID des Robotling sowie der verwendete MQTT-Broker definiert werden. 
