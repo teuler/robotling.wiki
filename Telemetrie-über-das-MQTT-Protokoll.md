@@ -1,3 +1,10 @@
+- [MQTT-Installation auf dem PC](#Installation )
+- [Einen lokalen MQTT-Broker auf dem PC starten und testen](#LokalerBroker)
+- [Robotling verschickt Statusnachrichten](#Statusnachrichten)
+- [Robotling-Nachrichten empfangen](#NachrichtenEmpfangen)
+  - [Über die Kommandozeile ...](#MitCmd)
+  - [Mittels eines Python-Skripts ...](#MitPython)
+  - [Mit MQTT-Tools ...](#MitTools)
 
 MicroPython unterstützt das [MQTT-Protokoll](https://de.wikipedia.org/wiki/MQTT)
 (Message Queuing Telemetry Transport), welches sich als offenes Nachrichtenprotokoll
@@ -32,14 +39,6 @@ getestet (Anaconda 03.2019, 64bit, Python 3.7). Die Anweisungen sollten mit
 wenigen Änderungen auch unter Linux funktionieren. Hinweise für die
 Installation unter anderen Betriebssystemen finden sich auf den jeweiligen
 Webseiten der Pakete (siehe unten)._
-
-- [MQTT-Installation auf dem PC"](#Installation )
-- [Einen lokalen MQTT-Broker auf dem PC starten und testen](#LokalerBroker)
-- [Robotling verschickt Statusnachrichten](#Statusnachrichten)
-- [Robotling-Nachrichten empfangen](#NachrichtenEmpfangen)
-  - [Über die Kommandozeile ...](#MitCmd)
-  - [Mittels eines Python-Skripts ...](#MitPython)
-  - [Mit MQTT-Tools ...](#MitTools)
 
 ## <a name="Installation "></a> MQTT-Installation auf dem PC
 
