@@ -1,3 +1,4 @@
+
 MicroPython unterstützt das [MQTT-Protokoll](https://de.wikipedia.org/wiki/MQTT)
 (Message Queuing Telemetry Transport), welches sich als offenes Nachrichtenprotokoll
 für Machine-to-Machine-Kommunikation (M2M) hervorragend für die robuste
@@ -25,6 +26,14 @@ Im Folgenden wird geschildert, wie man einen MQTT-Broker inklusive Tools auf dem
 den Broker dort startet und testet, wie man vom Robotling aus Telemetriedaten
 verschickt und anschließend auf dem PC verarbeitet.
 
+- ["MQTT-Installation auf dem PC"](#Installation )
+- ["Einen lokalen MQTT-Broker auf dem PC starten und testen"](#LokalerBroker)
+- ["Robotling verschickt Statusnachrichten"](#Statusnachrichten)
+- ["Robotling-Nachrichten empfangen"](#NachrichtenEmpfangen)
+  - ["Über die Kommandozeile ..."](#MitCmd)
+  - ["Mittels eines Python-Skripts ..."](#MitPython)
+  - ["Mit MQTT-Tools ..."](#MitTools)
+
 > Hinweis: _Die folgenden Instruktionen wurden unter Windows 10 mit einer aktuellen
 [Anaconda-Distribution](https://www.anaconda.com/distribution/) von Python 3
 getestet (Anaconda 03.2019, 64bit, Python 3.7). Die Anweisungen sollten mit
@@ -32,7 +41,7 @@ wenigen Änderungen auch unter Linux funktionieren. Hinweise für die
 Installation unter anderen Betriebssystemen finden sich auf den jeweiligen
 Webseiten der Pakete (siehe unten)._
 
-## MQTT-Installation auf dem PC
+## <a name="Installation "></a> MQTT-Installation auf dem PC
 
 1. [`paho-mqtt`](https://pypi.org/project/paho-mqtt/) ist die Python-Adaptation der
    [Eclipse Paho MQTT Python client](http://www.eclipse.org/paho/)-Bibliothek und
@@ -45,11 +54,11 @@ Webseiten der Pakete (siehe unten)._
    pip install paho-mqtt
    ```
 
-3. [Mosquitto](https://mosquitto.org/) ist ein Open Source MQTT Broker, der von
+2. [Mosquitto](https://mosquitto.org/) ist ein Open Source MQTT Broker, der von
    der Eclipse Foundation gepflegt wird. Die Installationsanweisungen finden sich
    [hier](https://mosquitto.org/download/).
 
-## Einen lokalen MQTT-Broker auf dem PC starten und testen
+## <a name="LokalerBroker"></a> Einen lokalen MQTT-Broker auf dem PC starten und testen
 
 Die Installation testet man am einfachesten, indem man drei Kommandozeilenfenster öffnet;
 eines für den MQTT-Broker (=Server) und zwei für die MQTT-Clients. In allen Fenstern
@@ -99,7 +108,7 @@ cd "C:\Program Files\mosquitto\"
    123
    ```
 
-## Robotling verschickt Statusnachrichten
+## <a name="Statusnachrichten"></a> Robotling verschickt Statusnachrichten
 
 Für die Versendung von Telemetrie muss der Robotling natürlich mit einem WLAN-fähigen Mikrocontrollermodul (z.B. ESP32) ausgestattet sein. Eine einfache MQTT-API ist bereits in MicroPython eingebaut ([`umqtt`](https://github.com/micropython/micropython-lib/tree/master/umqtt.simple)). `umqtt` bietet zwei verschiedene Clients an, 
 `simple` und `robust`, wobei der [wesentliche Unterschied](https://github.com/micropython/micropython-lib/tree/master/umqtt.robust) darin besteht, dass die "robuste" Version automatisch versucht, unterbrochene Verbindungen wiederherzustellen. Hier wird `umqtt.robust` verwendet. 
@@ -156,7 +165,7 @@ Performance: spin: 17.436ms @ 20.0Hz ~35%
 
 ## <a name="NachrichtenEmpfangen"></a> Robotling-Nachrichten empfangen
 
-### Über die Kommandozeile ...
+### <a name="MitCmd"></a> Über die Kommandozeile ...
 
 Um testweise Robotling-Nachrichten zu empfangen, kann man zunächst das oben bereits
 genannte Kommandozeilenprogramm `mosquitto_sub` verwenden. Nach dem Wechsel in das
@@ -204,13 +213,13 @@ Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konf
   divide by zero\n"}
   ```
 
-### Mittels eines Python-Skripts ...
+### <a name="MitPython"></a> Mittels eines Python-Skripts ...
 
 [`test_mqtt.py`](https://github.com/teuler/robotling/blob/master/code/test_mqtt.py) ist ein einfaches Python-Beispiel,
 dass illustriert, wie man MQTT-Nachrichten des Roboters abonniert und verarbeitet. Im Skript müssen die GUID des Robotling sowie der verwendete MQTT-Broker definiert werden. 
 
 [`hexbug_relay.py`](https://github.com/teuler/robotling/tree/master/code) baut auf `test_mqtt.py` auf. Es abonniert Robotling-MQTT-Nachrichten und veröffentlicht sie seinerseits in einer "besseren" Topic-struktur.
 
-### Mit anderen MQTT-Tools ...
+### <a name="MitTools"></a> Mit MQTT-Tools ...
 
 Es gibt eine Vielzahl von MQTT-Tools für jeden möglichen Zweck; [hier](https://github.com/hobbyquaker/awesome-mqtt) findet man eine gute Übersicht. Zum Beispiel macht es der freie [MQTT Explorer](https://mqtt-explorer.com/) von [Thomas Nordquist](https://github.com/thomasnordquist) sehr einfach, die Nachrichten des Roboters zu visualisieren.
