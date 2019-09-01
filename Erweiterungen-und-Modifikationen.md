@@ -31,3 +31,4 @@ Der Demo-Code ([Release v1.5](https://github.com/teuler/robotling/releases/tag/v
 
 Um das M4 Express-Modul zu verwenden, muss eine Kabelbrücke angelötet werden, die `A0` und `A3` verbindet (siehe Abbildung rechts). Der Hintergrund ist der, dass das M4 Express-Modul an Pin `A0`  keine PWM-Funktionalität unterstützt, dieser Pin vom "robotling"-Board aber für die Ansteuerung von einem Kanal des Motortreibers benötigt wird.
 
+Weiter zu [Telemetrie über MQTT](https://github.com/teuler/robotling/wiki/Telemetrie-%C3%BCber-das-MQTT-Protokoll)  
