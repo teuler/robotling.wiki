@@ -210,3 +210,7 @@ Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konf
 dass illustriert, wie man MQTT-Nachrichten des Roboters abonniert und verarbeitet. Im Skript müssen die GUID des Robotling sowie der verwendete MQTT-Broker definiert werden. 
 
 [`hexbug_relay.py`](https://github.com/teuler/robotling/tree/master/code) baut auf `test_mqtt.py` auf. Es abonniert Robotling-MQTT-Nachrichten und veröffentlicht sie seinerseits in einer "besseren" Topic-struktur.
+
+### Mit anderen MQTT-Tools ...
+
+Es gibt eine Vielzahl von MQTT-Tools für jeden möglichen Zweck; [hier](https://github.com/hobbyquaker/awesome-mqtt) findet man eine gute Übersicht. Zum Beispiel macht es [MQTT Explorer](https://mqtt-explorer.com/) von [Thomas Nordquist](https://github.com/thomasnordquist) sehr einfach, die Nachrichten des Roboters zu visualisieren.
