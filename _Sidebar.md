@@ -12,5 +12,6 @@
 5. ["Verhalten"](https://github.com/teuler/robotling/wiki/Verhalten) 
 6. [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc)  
 7. [Erweiterungen und Modifikationen](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen)  
+8. [Telemetrie über MQTT](https://github.com/teuler/robotling/wiki/Telemetrie-%C3%BCber-das-MQTT-Protokoll)  
 
 
