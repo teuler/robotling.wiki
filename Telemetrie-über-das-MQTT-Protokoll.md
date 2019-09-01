@@ -213,4 +213,4 @@ dass illustriert, wie man MQTT-Nachrichten des Roboters abonniert und verarbeite
 
 ### Mit anderen MQTT-Tools ...
 
-Es gibt eine Vielzahl von MQTT-Tools für jeden möglichen Zweck; [hier](https://github.com/hobbyquaker/awesome-mqtt) findet man eine gute Übersicht. Zum Beispiel macht es [MQTT Explorer](https://mqtt-explorer.com/) von [Thomas Nordquist](https://github.com/thomasnordquist) sehr einfach, die Nachrichten des Roboters zu visualisieren.
+Es gibt eine Vielzahl von MQTT-Tools für jeden möglichen Zweck; [hier](https://github.com/hobbyquaker/awesome-mqtt) findet man eine gute Übersicht. Zum Beispiel macht es der freie [MQTT Explorer](https://mqtt-explorer.com/) von [Thomas Nordquist](https://github.com/thomasnordquist) sehr einfach, die Nachrichten des Roboters zu visualisieren.
