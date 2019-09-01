@@ -1,11 +1,3 @@
-- [MQTT-Installation auf dem PC](#Installation )
-- [Einen lokalen MQTT-Broker auf dem PC starten und testen](#LokalerBroker)
-- [Robotling verschickt Statusnachrichten](#Statusnachrichten)
-- [Robotling-Nachrichten empfangen](#NachrichtenEmpfangen)
-  - [Über die Kommandozeile ...](#MitCmd)
-  - [Mittels eines Python-Skripts ...](#MitPython)
-  - [Mit MQTT-Tools ...](#MitTools)
-
 MicroPython unterstützt das [MQTT-Protokoll](https://de.wikipedia.org/wiki/MQTT)
 (Message Queuing Telemetry Transport), welches sich als offenes Nachrichtenprotokoll
 für Machine-to-Machine-Kommunikation (M2M) hervorragend für die robuste
@@ -14,11 +6,9 @@ für Machine-to-Machine-Kommunikation (M2M) hervorragend für die robuste
 organisiert sind. Clients können Nachrichten zu Topics veröffentlichen
 ("publish") und/oder ausgewählte Topics abonnieren.
 
-MQTT bietet sich damit als Möglichkeit an, Telemetriedaten über
-WLAN zu versenden, so dass der aktuelle Zustand des Roboters (z.B. Sensordaten)
-auf einem PC quasi in "Echtzeit" abgefragt und visualisiert werden kann. Mit dem
-WLAN-fähigen ESP32, der auf dem HUZZAH32 verbaut ist, ist der WLAN-Zugang sehr
-einfach zu implementieren.
+MQTT ermöglicht, Telemetriedaten über WLAN zu versenden, um den aktuellen Zustand 
+des Roboters auf einem PC quasi in "Echtzeit" zu visualisieren. Voraussetzung ist nur 
+eine WLAN-fähiger ESP32 (wie der HUZZAH32).
 
 [<img align="left" src="https://github.com/teuler/robotling/blob/master/pictures/warnung.png" alt="Drawing" width="32"/>](https://github.com/teuler/robotling/blob/master/pictures/warnung.png)
 **WARNUNG: _Obwohl MQTT auch verschlüsselte und gesicherte
@@ -33,14 +23,22 @@ Im Folgenden wird geschildert, wie man einen MQTT-Broker inklusive Tools auf dem
 den Broker dort startet und testet, wie man vom Robotling aus Telemetriedaten
 verschickt und anschließend auf dem PC verarbeitet.
 
+- [MQTT-Installation auf dem PC](#Installation )
+- [Einen lokalen MQTT-Broker auf dem PC starten und testen](#LokalerBroker)
+- [Robotling verschickt Statusnachrichten](#Statusnachrichten)
+- [Robotling-Nachrichten empfangen](#NachrichtenEmpfangen)
+  - [Über die Kommandozeile ...](#MitCmd)
+  - [Mittels eines Python-Skripts ...](#MitPython)
+  - [Mit MQTT-Tools ...](#MitTools)
+
+## <a name="Installation "></a> MQTT-Installation auf dem PC
+
 > Hinweis: _Die folgenden Instruktionen wurden unter Windows 10 mit einer aktuellen
 [Anaconda-Distribution](https://www.anaconda.com/distribution/) von Python 3
 getestet (Anaconda 03.2019, 64bit, Python 3.7). Die Anweisungen sollten mit
 wenigen Änderungen auch unter Linux funktionieren. Hinweise für die
 Installation unter anderen Betriebssystemen finden sich auf den jeweiligen
-Webseiten der Pakete (siehe unten)._
-
-## <a name="Installation "></a> MQTT-Installation auf dem PC
+Webseiten der Pakete._
 
 1. [`paho-mqtt`](https://pypi.org/project/paho-mqtt/) ist die Python-Adaptation der
    [Eclipse Paho MQTT Python client](http://www.eclipse.org/paho/)-Bibliothek und
