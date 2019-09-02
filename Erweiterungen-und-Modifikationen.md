@@ -1,11 +1,18 @@
 - [DotStar FeatherWing anschließen](#DotStar)
 - [M4 Express anstatt HUZZAH32 Feather-Modul](#M4)
+- [Drei Distanzsensoren am Sensorarm](#TripleIR)
 
 ## Erweiterungen
 
+### <a name="TripleIR"></a> Drei Distanzsensoren am Sensorarm
+
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_5354.jpg" alt="Image" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_5354.jpg) 
+
+Mit dem [GP2Y0AF15X](https://github.com/teuler/robotling/wiki/Sensoren-etc#GP2Y0AF15X) ist ein deutlichh kompakterer Sharp Infrarot-Distanzsensor erhältlich. Mit drei dieser Sensoren lässt sich ein Aufbau basteln, mit dem der Bereich vor dem Roboter so überwacht wird, dass kein hin- und herschwenken des Kopfs mehr notwendig ist ([Video](https://www.youtube.com/watch?v=XF0T9Dlb07M)). Allerdings misst der Sensor nur einen Bereich von 1 bis 15 cm verlässlich, und daher ist die Erkennung von Hindernissen/Kanten etwas schwieriger -- eine Kante sieht (wegen Reflexionen?) auf eine bestimmte Entfernung für den Roboter aus wie ein Hindernis. 
+
 ### <a name="DotStar"></a> DotStar FeatherWing anschließen
 
-[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png" alt="Drawing" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png) 
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png" alt="Image" width="320"/>](https://github.com/teuler/robotling/blob/master/pictures/IMG_4896_sm.png) 
 
 Auf das Feather-Modul mit dem Mikroprozessor können sogenannte FeatherWings aufgesteckt werden, wie z.B. das [Adafruit DotStar FeatherWing](https://www.adafruit.com/product/3449), das eine Anzeige enthält, die aus einer 6x12 Matrix von RGB-LEDs besteht. Im Bild rechts sieht man das Modul auf einen Robotling aufgesteckt. 
 
