@@ -1,6 +1,6 @@
+- [Drei Distanzsensoren am Sensorarm](#TripleIR)
 - [DotStar FeatherWing anschließen](#DotStar)
 - [M4 Express anstatt HUZZAH32 Feather-Modul](#M4)
-- [Drei Distanzsensoren am Sensorarm](#TripleIR)
 
 ## Erweiterungen
 
@@ -10,7 +10,7 @@
 
 Mit dem [GP2Y0AF15X](https://github.com/teuler/robotling/wiki/Sensoren-etc#GP2Y0AF15X) ist ein deutlich kompakterer Sharp Infrarot-Distanzsensor erhältlich. Mit drei dieser Sensoren lässt sich ein Aufbau basteln, mit dem der Bereich vor dem Roboter so überwacht wird, dass kein hin- und herschwenken des Kopfs mehr notwendig ist ([Video](https://www.youtube.com/watch?v=XF0T9Dlb07M)). 
 
-Der Sensor ist allerdings nur für einen Bereich von 1 bis 15 cm spezifiziert und daher ist die Erkennung von Hindernissen/Kanten etwas schwieriger -- eine Kante sieht (wegen Reflexionen?) auf eine bestimmte Entfernung für den Roboter aus wie ein Hindernis. Daher verwechselt der Roboter manchmal Kanten und Hindernisse, aber zumindest vermeidet er beides verlässlich.
+Der Sensor ist allerdings nur für einen Bereich von 1 bis 15 cm spezifiziert und daher ist die Erkennung von Hindernissen/Kanten etwas schwieriger - eine Kante sieht (wegen Reflexionen?) auf eine bestimmte Entfernung für den Roboter aus wie ein Hindernis. Daher verwechselt der Roboter manchmal Kanten und Hindernisse, aber zumindest vermeidet er beides verlässlich.
 
 ### <a name="DotStar"></a> DotStar FeatherWing anschließen
 
