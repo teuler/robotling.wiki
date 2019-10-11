@@ -160,6 +160,20 @@ Battery    : 4.2V, ~100% charged
 Performance: spin: 17.436ms @ 20.0Hz ~35%
 ```
 
+### Fehlersuche
+
+Wenn ein Fehler (exception) im Programmcode passiert, versucht der Roboter die entsprechende 
+Traceback-Information als letzte Nachricht über MQTT zu verschicken. Dies hilf bei der Fehlersuche, auch man 
+die Ausgabe des Roboter nicht per USB in der REPL sieht.
+
+```
+robotling_b4e62da1dccd/raw {"debug": "Traceback (most recent call last):\n  
+File \"main.py\", line 124, in  <module>\n  File \"main.py\", line 52, in 
+main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: 
+divide by zero\n"}
+```
+
+
 ## <a name="NachrichtenEmpfangen"></a> Robotling-Nachrichten empfangen
 
 ### <a name="MitCmd"></a> Über die Kommandozeile ...
@@ -199,16 +213,6 @@ Die Telemetriedaten werden aus Performancegründen (siehe auch vorheriger Abschn
 Topic-Struktur verschickt, sondern in Form eines einzigen Strings unter dem Topic `raw`. Jeden Wert als einzelne, MQTT-konforme Nachricht unter einem eigenen (Sub)Topic (z.B. `sensor/compass/heading_deg`) zu verschicken, würde zu viel Zeit kosten und die Hauptschleife des Robotling stark verlangsamen. Stattdessen sammelt der Roboter alle Daten in einem Dictionary, welches dann mittels `ujson.dumps()` in einen JSON-String umgewandelt und verschickt wird. [JSON](http://json.org/) (JavaScript Object Notation) ist ein einfaches Format für den Datenaustausch, dass von vielen Programmiersprachen inklusive Python unterstützt wird.
 
 Welche Daten versandt werden, hängt natürlich davon ab, wie der Robotling konfiguriert ist. Zum Beispiel taucht der Schlüssel `{"photodiode": {"intensity": [47, 49]}}` unter `"sensor":` nur auf, wenn das Verhalten ["find light"](https://github.com/teuler/robotling/wiki/Verhalten#FindLight) in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) aktiviert ist.
-
-  > Hinweis: _Wenn ein Fehler (exception) im Programmcode passiert, versucht der Roboter die entsprechende 
-    Traceback-Information als letzte Nachricht über MQTT zu verschicken. Dies hilf bei der Fehlersuche, auch man 
-    die Ausgabe des Roboter nicht per USB in der REPL sieht._
-  ```
-  robotling_b4e62da1dccd/raw {"debug": "Traceback (most recent call last):\n  
-  File \"main.py\", line 124, in  <module>\n  File \"main.py\", line 52, in 
-  main\n  File \"hexbug.py\", line 343, in lookAround\nZeroDivisionError: 
-  divide by zero\n"}
-  ```
 
 ### <a name="MitPython"></a> Mittels eines Python-Skripts ...
 
