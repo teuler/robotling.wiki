@@ -19,9 +19,9 @@ Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne vo
 
 ## Publikationen
 
-In der [Make:](https://www.heise.de/make/) Ausgabe 02/2019 und 3/2019 wurden MicroPython (["Einstieg in MicroPython"](https://www.heise.de/select/make/2019/2/1555934066448052)) und der Robotling (["Krabbeltier mit Python-Antrieb"](https://www.heise.de/select/make/2019/3/1561283431622408)) vorgestellt.
+In der [Make:](https://www.heise.de/make/) Ausgabe 02/2019 und 3/2019 wurden MicroPython (["Einstieg in MicroPython"](https://www.heise.de/select/make/2019/2/1555934066448052)) und der Robotling (["Krabbeltier mit Python-Antrieb"](https://www.heise.de/select/make/2019/3/1561283431622408)) vorgestellt. Im Make: Sonderheft Robotik wird die MQTT-Kommunikation mit dem Roboter erläutert (["Krabbelroboter sendet Telemetrie"](https://www.heise.de/select/make/2019/7/1573927054956141)). 
 
-![](https://github.com/teuler/robotling/blob/master/pictures/Make_2_2019.png) ![](https://github.com/teuler/robotling/blob/master/pictures/Make_3_2019.png)
+![](https://github.com/teuler/robotling/blob/master/pictures/Make_2_2019.png) ![](https://github.com/teuler/robotling/blob/master/pictures/Make_3_2019.png) ![](https://github.com/teuler/robotling/blob/master/pictures/Make_Sonderheft_Robotik-2019.png)
 
 _Cover-Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen._
 
