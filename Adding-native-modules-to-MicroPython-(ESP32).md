@@ -89,19 +89,18 @@ python -m pip install --user -r requirements.txt
       sudo adduser <username> dialout
       ```
 
-### Build MicroPython to test if the setup was successful.
-    ```
-    cd ~/micropython/ports/esp32
-    make submodules
-    make   
-    ```
-    The resulting firmware (`firmware.bin`) then resides in `micropython/ports/esp32/build-GENERIC/`.
-
-### Deploy firmware:
-    ```
-    make erase
-    make deploy
-    ```
+### Build and deploy MicroPython
+```
+cd ~/micropython/ports/esp32
+make submodules
+make   
+```
+The resulting firmware (`firmware.bin`) then resides in `micropython/ports/esp32/build-GENERIC/`. 
+To deploy it, run the following commands from the `esp32` folder:
+```
+make erase
+make deploy
+```
 
 ## Generate a .mpy MicroPython library from C code ...
 
