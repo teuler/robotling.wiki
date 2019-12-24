@@ -29,7 +29,7 @@ Since the respective websites are not straight forward to follow, the following 
       ```
       nano ~/.profile
       ```
-      >_**IMPORTANT**: Log out and back in - restarting the shell does not activate the change!_
+      > Important: _Log out and back in - restarting the shell does not activate the change._
 
 ### Get ESP32 specific API / libraries. 
 
