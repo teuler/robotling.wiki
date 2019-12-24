@@ -16,19 +16,20 @@ Since the respective websites are not straight forward to follow, the following 
       ```
 
    2. Download the toolchain
-   ```
-   cd ~/Downloads
-   wget https://dl.espressif.com/dl/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
-   mkdir -p ~/esp
-   cd ~/esp
-   tar -xzf ~/Downloads/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
-   ```
-   3. Add path to toolchain
-   Add the path `export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"` to the end of the `~/.profile` file:
-   ```
-   nano ~/.profile
-   ```
-   >_**IMPORTANT**: Log out and back in - restarting the shell does not activate the change!_
+      ```
+      cd ~/Downloads
+      wget https://dl.espressif.com/dl/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
+      mkdir -p ~/esp
+      cd ~/esp
+      tar -xzf ~/Downloads/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
+      ```
+   
+   3. Add path to toolchain `export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"` to the end of 
+      the `~/.profile` file:
+      ```
+      nano ~/.profile
+      ```
+      >_**IMPORTANT**: Log out and back in - restarting the shell does not activate the change!_
 
 ### Get ESP32 specific API / libraries. 
 
