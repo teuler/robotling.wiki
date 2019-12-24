@@ -31,6 +31,7 @@ Since the respective websites are not straight forward to follow, the following 
 ### Get ESP32 specific API / libraries 
 
 Get this version first; later the version required for the used MicroPython version will be checked out. Also, install some Python requirements.
+ 
     ```
     cd ~/esp
     git clone -b v3.3.1 --recursive https://github.com/espressif/esp-idf.git
