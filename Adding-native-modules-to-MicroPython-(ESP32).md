@@ -1,0 +1,167 @@
+## Adding native modules to MicroPython (ESP32)
+
+The following instructions were tested under Ubuntu 18.04 (64 bit). The following sources of information are used:
+
+- [MicroPython port to the ESP32](https://docs.micropython.org/en/latest/develop/natmod.html)
+- [Native machine code in .mpy files](https://github.com/micropython/micropython/tree/master/ports/esp32)
+
+Since the respective websites are not straight forward, the following step-by-step instruction summarizes the recipe that worked for me.
+
+1. Start by setting up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
+
+   1.1. Install the dependencies:
+   ```
+   sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
+   sudo apt-get install gawk gperf grep gettext python python-dev automake bison flex texinfo help2man libtool libtool-bin make   
+   ```
+   1.2. Download the toolchain:
+   ```
+   cd ~/Downloads
+   wget https://dl.espressif.com/dl/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
+   mkdir -p ~/esp
+   cd ~/esp
+   tar -xzf ~/Downloads/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
+   ```
+   1.3. Add the path `export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"` to the end of the `~/.profile` file:
+   ```
+   nano ~/.profile
+   ```
+   >_**IMPORTANT**: Log out and back in - restarting the shell does not activate the change!_
+
+2. Get ESP32 specific API / libraries. Get this version first; later the version required for the used MicroPython version will be checked out. Also, install some Python requirements.
+   ```
+   cd ~/esp
+   git clone -b v3.3.1 --recursive https://github.com/espressif/esp-idf.git
+   cd esp-idf
+   git submodule update --init --recursive
+   python -m pip install --user -r requirements.txt
+   ```
+
+3. Preparing to build MicroPython (now according to the [ESP32 port instructions](https://docs.micropython.org/en/latest/develop/natmod.html)):
+
+    3.1. Clone MicroPython:
+    ```
+    cd ~
+    git clone https://github.com/micropython/micropython
+    git clone https://github.com/micropython/micropython-lib
+    ```
+    3.2. Determine ESP-IDF version required for MicroPython:
+    ```
+    cd ~/micropython/ports/esp32
+    make
+    ```
+    Note down the hash (e.g. `6ccb4cf5b7d1fdddb8c2492f9cbc926abaf230df`) of the version required. Here, we stick with ESP-IDF 3.x for now. Now check out the respective version:
+    ```
+    cd ~/esp/esp-idf/
+    git checkout 6ccb4cf5b7d1fdddb8c2492f9cbc926abaf230df
+    git submodule update --init --recursive
+    ```
+    3.3. Build the MicroPython cross-compiler:
+    ```
+    cd ~/micropython
+    make -C mpy-cross
+    git submodule init lib/berkeley-db-1.xx
+    git submodule update
+    ```
+    3.4. Generate the following file as `makefile` in `micropython/ports/esp32` (this configuration is for the HUZZAH32):
+    ```
+    ESPIDF = $(HOME)/esp/esp-idf
+    BOARD = GENERIC
+    PORT = /dev/ttyUSB0
+    FLASH_MODE = dio
+    FLASH_SIZE = 4MB
+    #CROSS_COMPILE = xtensa-esp32-elf-
+
+    include Makefile
+    ```
+    3.5. Allow user to access the HUZZAH32 via USB (replace `<username>`):
+    ```
+    sudo adduser <username> dialout
+    ```
+
+4. Build MicroPython to test if the setup was successful.
+   ```
+   cd ~/micropython/ports/esp32
+   make submodules
+   make   
+   ```
+   The resulting firmware (`firmware.bin`) then resides in `micropython/ports/esp32/build-GENERIC/`.
+
+5. Deploy firmware:
+   ```
+   make erase
+   make deploy
+   ```
+
+6. Generate a .mpy MicroPython library from C code, using the example shown [here](https://docs.micropython.org/en/latest/develop/natmod.html).
+
+    6.1. Make a new folder `factorial` in `micropython/examples/natmod` and add the following files:
+
+    (a) `factorial.c`
+    ```
+    // Include the header file to get access to the MicroPython API
+    #include "py/dynruntime.h"
+
+    // Helper function to compute factorial
+    STATIC mp_int_t factorial_helper(mp_int_t x) {
+      if (x == 0) {
+        return 1;
+      }
+      return x * factorial_helper(x - 1);
+    }
+
+    // This is the function which will be called from Python, as factorial(x)
+    STATIC mp_obj_t factorial(mp_obj_t x_obj) {
+      // Extract the integer from the MicroPython input object
+      mp_int_t x = mp_obj_get_int(x_obj);
+      // Calculate the factorial
+      mp_int_t result = factorial_helper(x);
+      // Convert the result to a MicroPython integer object and return it
+      return mp_obj_new_int(result);
+    }
+    // Define a Python reference to the function above
+    STATIC MP_DEFINE_CONST_FUN_OBJ_1(factorial_obj, factorial);
+
+    // This is the entry point and is called when the module is imported
+    mp_obj_t mpy_init(mp_obj_fun_bc_t *self, size_t n_args, size_t n_kw, mp_obj_t *args) {
+      // This must be first, it sets up the globals dict and other things
+      MP_DYNRUNTIME_INIT_ENTRY
+
+      // Make the function available in the module's namespace
+      mp_store_global(MP_QSTR_factorial, MP_OBJ_FROM_PTR(&factorial_obj));
+
+      // This must be last, it restores the globals dict
+      MP_DYNRUNTIME_INIT_EXIT
+    }
+    ```
+    (b) `Makefile`
+    ```
+    MPY_DIR = ../../..
+
+    # Name of module
+    MOD = factorial
+
+    # Source files (.c or .py)
+    SRC = factorial.c
+
+    # Architecture to build for (x86, x64, armv7m, xtensa, xtensawin)
+    ARCH = xtensawin
+
+    # Include to get the rules for compiling and linking the module
+    include $(MPY_DIR)/py/dynruntime.mk
+    ```
+
+    6.2. Build the module:
+    ```
+    cd ~/micropython/examples/natmod/factorial
+    make
+    ```
+
+    6.3. Copy `factorial.mpy` onto the HUZZAH32 as usual. The test it using the REPL. Run on the HUZZAH32:
+    ```
+    import factorial
+    factorial.factorial(6)
+    ```
+
+
+
