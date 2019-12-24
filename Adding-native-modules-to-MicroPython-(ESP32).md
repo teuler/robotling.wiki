@@ -5,14 +5,15 @@ The following instructions were tested under Ubuntu 18.04 (64 bit). The followin
 
 Since the respective websites are not straight forward to follow, the following step-by-step instruction summarizes the recipe that worked for me.
 
-1. Start by setting up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
+## 1. Start by setting up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
 
-   1.1. Install the dependencies:
+   ### 1.1. Install the dependencies
    ```
    sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
    sudo apt-get install gawk gperf grep gettext python python-dev automake bison flex texinfo help2man libtool libtool-bin make   
    ```
-   1.2. Download the toolchain:
+
+   ### 1.2. Download the toolchain
    ```
    cd ~/Downloads
    wget https://dl.espressif.com/dl/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
@@ -20,7 +21,8 @@ Since the respective websites are not straight forward to follow, the following 
    cd ~/esp
    tar -xzf ~/Downloads/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
    ```
-   1.3. Add the path `export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"` to the end of the `~/.profile` file:
+   ### 1.3. Add path to toolchain
+   Add the path `export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"` to the end of the `~/.profile` file:
    ```
    nano ~/.profile
    ```
