@@ -1,11 +1,9 @@
-## Adding native modules to MicroPython (ESP32)
-
 The following instructions were tested under Ubuntu 18.04 (64 bit). The following sources of information are used:
 
 - [MicroPython port to the ESP32](https://docs.micropython.org/en/latest/develop/natmod.html)
 - [Native machine code in .mpy files](https://github.com/micropython/micropython/tree/master/ports/esp32)
 
-Since the respective websites are not straight forward, the following step-by-step instruction summarizes the recipe that worked for me.
+Since the respective websites are not straight forward to follow, the following step-by-step instruction summarizes the recipe that worked for me.
 
 1. Start by setting up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
 
