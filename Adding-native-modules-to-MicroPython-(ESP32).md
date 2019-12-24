@@ -25,80 +25,87 @@ Since the respective websites are not straight forward to follow, the following 
       ```
    
    3. Add path to toolchain `export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"` to the end of 
-      the `~/.profile` file:
-      ```
-      nano ~/.profile
-      ```
+      the `~/.profile` file.
       > Important: _Log out and back in - restarting the shell does not activate the change._
 
-### Get ESP32 specific API / libraries. 
+### Get ESP32 specific API / libraries 
 
 Get this version first; later the version required for the used MicroPython version will be checked out. Also, install some Python requirements.
-   ```
-   cd ~/esp
-   git clone -b v3.3.1 --recursive https://github.com/espressif/esp-idf.git
-   cd esp-idf
-   git submodule update --init --recursive
-   python -m pip install --user -r requirements.txt
-   ```
-
-3. Preparing to build MicroPython (now according to the [ESP32 port instructions](https://docs.micropython.org/en/latest/develop/natmod.html)):
-
-    3.1. Clone MicroPython:
     ```
-    cd ~
-    git clone https://github.com/micropython/micropython
-    git clone https://github.com/micropython/micropython-lib
+    cd ~/esp
+    git clone -b v3.3.1 --recursive https://github.com/espressif/esp-idf.git
+    cd esp-idf
+    git submodule update --init --recursive
+    python -m pip install --user -r requirements.txt
     ```
-    3.2. Determine ESP-IDF version required for MicroPython:
+
+### Prepare to build MicroPython ...
+
+... largely following the [ESP32 port instructions](https://docs.micropython.org/en/latest/develop/natmod.html).
+
+   1. Clone MicroPython:
+      ```
+      cd ~
+      git clone https://github.com/micropython/micropython
+      git clone https://github.com/micropython/micropython-lib
+      ```
+
+   2. Determine ESP-IDF version required for MicroPython:
+      ```
+      cd ~/micropython/ports/esp32
+      make
+      ```
+      Note down the hash (e.g. `6ccb4cf5b7d1fdddb8c2492f9cbc926abaf230df`) of the version 
+      required. Here, we stick with ESP-IDF 3.x for now. Now check out the respective version:
+      ```
+      cd ~/esp/esp-idf/
+      git checkout 6ccb4cf5b7d1fdddb8c2492f9cbc926abaf230df
+      git submodule update --init --recursive
+      ```
+
+   3. Build the MicroPython cross-compiler:
+      ```
+      cd ~/micropython
+      make -C mpy-cross
+      git submodule init lib/berkeley-db-1.xx
+      git submodule update
+      ```
+  
+   4. Generate the following file as `makefile` in `micropython/ports/esp32` 
+      (this configuration is for the HUZZAH32):
+      ```
+      ESPIDF = $(HOME)/esp/esp-idf
+      BOARD = GENERIC
+      PORT = /dev/ttyUSB0
+      FLASH_MODE = dio
+      FLASH_SIZE = 4MB
+      #CROSS_COMPILE = xtensa-esp32-elf-
+
+      include Makefile
+      ```
+
+   5. Allow user to access the HUZZAH32 via USB (replace `<username>`):
+      ```
+      sudo adduser <username> dialout
+      ```
+
+### Build MicroPython to test if the setup was successful.
     ```
     cd ~/micropython/ports/esp32
-    make
+    make submodules
+    make   
     ```
-    Note down the hash (e.g. `6ccb4cf5b7d1fdddb8c2492f9cbc926abaf230df`) of the version required. Here, we stick with ESP-IDF 3.x for now. Now check out the respective version:
-    ```
-    cd ~/esp/esp-idf/
-    git checkout 6ccb4cf5b7d1fdddb8c2492f9cbc926abaf230df
-    git submodule update --init --recursive
-    ```
-    3.3. Build the MicroPython cross-compiler:
-    ```
-    cd ~/micropython
-    make -C mpy-cross
-    git submodule init lib/berkeley-db-1.xx
-    git submodule update
-    ```
-    3.4. Generate the following file as `makefile` in `micropython/ports/esp32` (this configuration is for the HUZZAH32):
-    ```
-    ESPIDF = $(HOME)/esp/esp-idf
-    BOARD = GENERIC
-    PORT = /dev/ttyUSB0
-    FLASH_MODE = dio
-    FLASH_SIZE = 4MB
-    #CROSS_COMPILE = xtensa-esp32-elf-
+    The resulting firmware (`firmware.bin`) then resides in `micropython/ports/esp32/build-GENERIC/`.
 
-    include Makefile
+### Deploy firmware:
     ```
-    3.5. Allow user to access the HUZZAH32 via USB (replace `<username>`):
-    ```
-    sudo adduser <username> dialout
+    make erase
+    make deploy
     ```
 
-4. Build MicroPython to test if the setup was successful.
-   ```
-   cd ~/micropython/ports/esp32
-   make submodules
-   make   
-   ```
-   The resulting firmware (`firmware.bin`) then resides in `micropython/ports/esp32/build-GENERIC/`.
+## Generate a .mpy MicroPython library from C code ...
 
-5. Deploy firmware:
-   ```
-   make erase
-   make deploy
-   ```
-
-6. Generate a .mpy MicroPython library from C code, using the example shown [here](https://docs.micropython.org/en/latest/develop/natmod.html).
+... using the example shown [here](https://docs.micropython.org/en/latest/develop/natmod.html).
 
     6.1. Make a new folder `factorial` in `micropython/examples/natmod` and add the following files:
 
