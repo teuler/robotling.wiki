@@ -117,7 +117,7 @@ make USER_C_MODULES=../../../modules CFLAGS_EXTRA=-DMODULE_EXAMPLE_ENABLED=1 all
 
 ## <a name="NativeMpy"></a> Generating a .mpy MicroPython library from C code
 
-While this is a very elegant method for adding fast (e.g. C code), custom modules to MicroPython without having to compile an own firmware version, there are currently a number of [limitations](http://docs.micropython.org/en/latest/develop/natmod.html), in particular with respect to memory access. These need to be considered before deciding whether to add a module to the firmware (see above) or generating a native .mpy file. For the latter, MicroPython contains a number of [examples](https://github.com/micropython/micropython/tree/master/examples/natmod) with increasing complexity that may serve as templates. 
+While this is a very elegant method for adding fast (e.g. C code), custom modules to MicroPython without having to compile an own firmware version, there are currently a number of [limitations](http://docs.micropython.org/en/latest/develop/natmod.html), in particular with respect to memory access. These need to be considered before deciding whether to add a module to the firmware (see above) or to generate a native .mpy file. For the latter, MicroPython contains a number of [examples](https://github.com/micropython/micropython/tree/master/examples/natmod) with increasing complexity that may serve as templates. 
 
 In the following, the example from the [documentation](https://docs.micropython.org/en/latest/develop/natmod.html) is used.
 
