@@ -13,13 +13,13 @@ Since the respective websites are not straight forward to follow, the following 
 
 ## <a name="CompilingFirmware"></a> Compiling the MicroPython firmware
 
-### 1. Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
+### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
 
-   1. Install the dependencies
-      ```
-      sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
-      sudo apt-get install gawk gperf grep gettext python python-dev automake bison flex texinfo help2man libtool libtool-bin make   
-      ```
+    1. Install the dependencies
+       ```
+       sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
+       sudo apt-get install gawk gperf grep gettext python python-dev automake bison flex texinfo help2man libtool libtool-bin make   
+       ```
 
    2. Download the toolchain
       ```
@@ -34,7 +34,7 @@ Since the respective websites are not straight forward to follow, the following 
       the `~/.profile` file.
       > Important: _Log out and back in - restarting the shell does not activate the change._
 
-### 2. Get ESP32 specific API / libraries 
+### Get ESP32 specific API / libraries 
 
 Get this version first; later the version required for the used MicroPython version will be checked out. Also, install some Python requirements.
 ```
@@ -45,7 +45,7 @@ git submodule update --init --recursive
 python -m pip install --user -r requirements.txt
 ```
 
-### 3. Prepare to build MicroPython ...
+### Prepare to build MicroPython ...
 
 ... largely following the [ESP32 port instructions](https://docs.micropython.org/en/latest/develop/natmod.html).
 
@@ -95,7 +95,7 @@ python -m pip install --user -r requirements.txt
       sudo adduser <username> dialout
       ```
 
-### 4. Build and deploy MicroPython
+### Build and deploy MicroPython
 ```
 cd ~/micropython/ports/esp32
 make submodules
