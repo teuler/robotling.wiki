@@ -114,12 +114,15 @@ Follow the instructions in the official [documentation](https://docs.micropython
 without any additional modules first (see above). A couple of hints:
 
 - If the build process does not throw any errors but the new module cannot be imported, delete the module's
-  folder from `micropython/ports/esp32/build-GENERIC/` and start a clean built (`make clean`).
+  folder from `micropython/ports/esp32/build-GENERIC/` and start a clean built (`make clean`, and then the 
+  make line below).
 - An example for a module with a more complex function is [`blob`](...). 
 
 When everything is in place, build the firmware by running from the `micropython/ports/esp32` folder:
 ```
 make USER_C_MODULES=../../../modules CFLAGS_EXTRA=-DMODULE_EXAMPLE_ENABLED=1 all
+make erase
+make deploy
 ```
 
 ## <a name="NativeMpy"></a> Generating a .mpy MicroPython library from C code
