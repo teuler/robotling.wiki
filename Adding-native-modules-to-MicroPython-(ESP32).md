@@ -1,3 +1,7 @@
+- [Compiling the MicroPython firmware](#CompilingFirmware)
+- [Adding own C code modules to the MicroPython firmware](#AddCCodeModules)
+- [Generating a .mpy MicroPython library from C code ...](#NativeMpy)
+
 The following instructions were tested under Ubuntu 18.04 (64 bit). The following sources of information are used:
 
 - [MicroPython port to the ESP32](https://docs.micropython.org/en/latest/develop/natmod.html)
@@ -5,7 +9,7 @@ The following instructions were tested under Ubuntu 18.04 (64 bit). The followin
 
 Since the respective websites are not straight forward to follow, the following step-by-step instruction summarizes the recipe that worked for me.
 
-## Compiling the MicroPython firmware
+## <a name="CompilingFirmware"></a> Compiling the MicroPython firmware
 
 ### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
 
@@ -102,16 +106,18 @@ make erase
 make deploy
 ```
 
-## Add own C code modules to the MicroPython firmware
+## <a name="AddCCodeModules"></a> Adding own C code modules to the MicroPython firmware
 
 ... oduels a .mpy MicroPython library from C code ...
 
 make USER_C_MODULES=../../../modules CFLAGS_EXTRA=-DMODULE_EXAMPLE_ENABLED=1 all
 
 
-## Generate a .mpy MicroPython library from C code ...
+## <a name="NativeMpy"></a> Generating a .mpy MicroPython library from C code
 
-... using the example shown [here](https://docs.micropython.org/en/latest/develop/natmod.html).
+While this is a very elegant method for adding fast (e.g. C code), custom modules to MicroPython without having to compile an own firmware version, there are currently a number of [limitations](http://docs.micropython.org/en/latest/develop/natmod.html), in particular with respect to memory access. These need to be considered before deciding whether to add a module to the firmware (see above) or generating a native .mpy file. For the latter, MicroPython contains a number of [examples](https://github.com/micropython/micropython/tree/master/examples/natmod) with increasing complexity that may serve as templates. 
+
+In the following, the example from the [documentation](https://docs.micropython.org/en/latest/develop/natmod.html) is used.
 
    1. Make a new folder `factorial` in `micropython/examples/natmod` and add the following files:
 
