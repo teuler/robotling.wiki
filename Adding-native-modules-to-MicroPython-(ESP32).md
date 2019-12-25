@@ -13,9 +13,9 @@ Since the respective websites are not straight forward to follow, the following 
 
 ## <a name="CompilingFirmware"></a> Compiling the MicroPython firmware
 
-### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
+### 1. Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
 
-   1. Install the dependencies
+   1.1 Install the dependencies
       ```
       sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
       sudo apt-get install gawk gperf grep gettext python python-dev automake bison flex texinfo help2man libtool libtool-bin make   
