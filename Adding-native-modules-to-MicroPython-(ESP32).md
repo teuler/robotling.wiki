@@ -1,13 +1,14 @@
-- [Compiling the MicroPython firmware](#CompilingFirmware)
-- [Adding own C code modules to the MicroPython firmware](#AddCCodeModules)
-- [Generating a .mpy MicroPython library from C code ...](#NativeMpy)
-
-The following instructions were tested under Ubuntu 18.04 (64 bit). The following sources of information are used:
+The following instructions were tested under Ubuntu 18.04 (64 bit), using these sources of information:
 
 - [MicroPython port to the ESP32](https://docs.micropython.org/en/latest/develop/natmod.html)
 - [Native machine code in .mpy files](https://github.com/micropython/micropython/tree/master/ports/esp32)
 
-Since the respective websites are not straight forward to follow, the following step-by-step instruction summarizes the recipe that worked for me.
+Since the respective websites are not straight forward to follow, the following step-by-step instruction summarizes the recipe that worked for me. This covers:
+
+- [Compiling the MicroPython firmware](#CompilingFirmware)
+- [Adding own C code modules to the MicroPython firmware](#AddCCodeModules)
+- [Generating a .mpy MicroPython library from C code ...](#NativeMpy)
+
 
 ## <a name="CompilingFirmware"></a> Compiling the MicroPython firmware
 
