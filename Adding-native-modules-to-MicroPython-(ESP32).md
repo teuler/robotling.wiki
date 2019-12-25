@@ -102,6 +102,13 @@ make erase
 make deploy
 ```
 
+## Add own C code modules to the MicroPython firmware
+
+... oduels a .mpy MicroPython library from C code ...
+
+make USER_C_MODULES=../../../modules CFLAGS_EXTRA=-DMODULE_EXAMPLE_ENABLED=1 all
+
+
 ## Generate a .mpy MicroPython library from C code ...
 
 ... using the example shown [here](https://docs.micropython.org/en/latest/develop/natmod.html).
