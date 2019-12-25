@@ -110,10 +110,17 @@ make deploy
 
 ## <a name="AddCCodeModules"></a> Adding own C code modules to the MicroPython firmware
 
-... oduels a .mpy MicroPython library from C code ...
+Follow the instructions in the official [documentation](https://docs.micropython.org/en/latest/develop/cmodules.html#). The prerequisite is, of course, that you were able to successfully build the firmware 
+without any additional modules first (see above). A couple of hints:
 
+- If the build process does not throw any errors but the new module cannot be imported, delete the module's
+  folder from `micropython/ports/esp32/build-GENERIC/` and start a clean built (`make clean`).
+- An example for a module with a more complex function is [`blob`](...). 
+
+When everything is in place, build the firmware by running from the `micropython/ports/esp32` folder:
+```
 make USER_C_MODULES=../../../modules CFLAGS_EXTRA=-DMODULE_EXAMPLE_ENABLED=1 all
-
+```
 
 ## <a name="NativeMpy"></a> Generating a .mpy MicroPython library from C code
 
