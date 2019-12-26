@@ -6,7 +6,7 @@
 
 ### <a name="Minimum"></a> Grundausstattung
 
-Bauteil________________________ | Beschreibung____________________________________ | Quelle (Beispiele)
+Bauteil__________________ | Beschreibung______________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
@@ -45,7 +45,7 @@ Bauteil________________________ | Beschreibung__________________________________
 
 > Hinweis: _Ab der Boardversion v1.2._
 
-Bauteil________________________ | Beschreibung____________________________________ | Quelle (Beispiele)
+Bauteil__________________ | Beschreibung______________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 1x CMPS12 | Neigungskompensierter Kompass <br> (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
 | | | 
@@ -59,7 +59,7 @@ Bauteil________________________ | Beschreibung__________________________________
 
 ### <a name="#Optionen2"></a> Komponenten für ["find light"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#FindLight)
 
-Bauteil________________________ | Beschreibung____________________________________ | Quelle (Beispiele)
+Bauteil__________________ | Beschreibung______________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 **Teile aus dem 3D-Drucker** | |
 1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
