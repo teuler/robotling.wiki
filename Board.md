@@ -7,7 +7,7 @@
 * 1x **freier I2C-Anschluss** mit 1x digital I/O, 5V- und 3.3V-Spannungsversorgung
 * 1x I2C-Sockel für ein [CMPS12](https://robot-electronics.co.uk/cmps12-tilt-compensated-magnetic-compass.html)-Modul mit einem neigungskompensierten Kompass. Dieses kann anstelle des Flora LSM303 Kompassmoduls verwendet werden. Der CMPS12 ist zwar teurer, gibt aber direkt ein kalibriertes, neigungskompensiertes Richtungssignal aus. 
 * 1x I2C-Sockel für ein Sensormodul der Adafruit [FLORA](https://www.adafruit.com/category/839)-Reihe.
-* 2x Anschlüsse für **Gleichstrommotoren**, über ein Pololu [DRV8835](https://www.pololu.com/product/2135)-Modul mit  1.2A pro Kanal. Das Board kann optional für "current-sensing" ausgerüstet werden, so dass festgestellt werden kann, ob die Motoren z.B. blockieren (ab Platinenversion v1.2, in Vorbereitung).
+* 2x Anschlüsse für **Gleichstrommotoren**, über ein Pololu [DRV8835](https://www.pololu.com/product/2135)-Modul mit  1.2A pro Kanal. Das Board kann optional für "current-sensing" ausgerüstet werden, so dass festgestellt werden kann, ob die Motoren z.B. blockieren (ab Platinenversion v1.2).
 * WiFi und/oder Bluetooth je nach verwendeter "feather" und MicroPython-Distribution
 * Unterstützt [**MicroPython**](https://micropython.org/)
 
