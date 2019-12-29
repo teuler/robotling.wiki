@@ -11,7 +11,13 @@ In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotl
 
 ### <a name="SeekBlob"></a> "Look at blob"
 
-...
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_5731.jpg" alt="Drawing" width="320">](https://github.com/teuler/robotling/blob/master/pictures/IMG_5731.jpg)
+
+Dieses Verhalten benötigt eine kleine Wärmebildkamera vom Typ AMG88xx (["GRID-Eye IR 8x8 thermal camera"](https://learn.adafruit.com/adafruit-amg8833-8x8-thermal-camera-sensor?view=all)), die z.B. bei Adafruit als Breakout verfügbar ist. Diese Kamera liefert ein 8x8 Pixel Wärmebilder mit bis zu 10 Hz, wobei jeder Pixel einen Temperaturwert repräsentiert. Basierend auf einem Treiber von Adafruit, kann der Roboter diese Bilder auslesen und zur Navigation verwenden. 
+
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_5731.jpg" alt="Drawing" width="320">](https://github.com/teuler/robotling/blob/master/pictures/IMG_5731.jpg)
+
+[<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/arm_w_camera_holder.png" alt="Drawing" width="320">](https://github.com/teuler/robotling/blob/master/pictures/arm_w_camera_holder.png)
 
 ### <a name="LookAround"></a> "Look around"
 
