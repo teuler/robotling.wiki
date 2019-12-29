@@ -50,15 +50,17 @@ _Cover-Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen._
 │   ├───1_2_extended_Gerber        - Gerber-Dateien für die Platinenversion v1.2
 │   ├───1_3_extended_Gerber        - Gerber-Dateien für die Platinenversion v1.3 
 ├───code  
+│   ├───modules/blob               - C code für `blob` Modul
 │   └───robotling                  Demo (.py)
 │       ├───driver                 - Treiber für ICs und Module auf der Platine 
 │       ├───misc                   - Hilfsfunktionen
-│       ├───motors                 - Motor-Klassen
+│       ├───remote                 - MQTT-Telemetry 
 │       ├───platform               - Klassen für Plattformunabhängigkeit
 │       │   ├───huzzah32           - für Adafruit Feather HUZZAH32 mit ESP32
 │       │   └───m4ex               - für Adafruit Feather M4 Express
 │       │       └───circuitpython     
+│       ├───motors                 - Motor-Klassen
 │       └───sensors                - Sensor-Klassen 
 ├───pictures                       Bilder für Wiki
-└───printed_parts                  zu druckende Teile, .stl und .scad (OpenSCAD-Skript)
+└───printed_parts                  zu druckende Teile, .stl, .scad (OpenSCAD-Skript)
 ```
