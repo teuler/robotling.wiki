@@ -69,7 +69,7 @@ Bauteil_______________ | Beschreibung____________________________ | Quelle (Beis
 2x SFH 203 | Photodiode | [Reichelt](https://www.reichelt.de/fotodiode-80-a-400-1100nm-sfh-203-p60568.html?&trstct=pos_0)
 2x 1MΩ | Widerstand | 
 
-### <a name="#Optionen3"></a> Komponenten für ["look at blob"-Verhalten]https://github.com/teuler/robotling/wiki/Verhalten#SeekBlob)
+### <a name="#Optionen3"></a> Komponenten für ["look at blob"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#SeekBlob)
 
 Bauteil_______________ | Beschreibung____________________________ | Quelle (Beispiele)
 :--- | :--- | :---
