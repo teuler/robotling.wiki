@@ -6,7 +6,7 @@
 - [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
 
-**Grundausstattung <a name="Minimum"></a>**<br>Bauteil | <br>Beschreibung | <br>Quelle (Beispiele)
+**<a name="Minimum">Grundausstattung</a>**<br>Bauteil | <br>Beschreibung | <br>Quelle (Beispiele)
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
