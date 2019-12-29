@@ -74,11 +74,9 @@ Bauteil_______________ | Beschreibung____________________________ | Quelle (Beis
 Bauteil_______________ | Beschreibung____________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 **Teile aus dem 3D-Drucker** | |
-1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
+1x Halter  | für die AMG88XX Wärmebildkamera | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl)
 | | | 
 **Elektronikteile** | |
-
-
-<a name="AMG88XX"></a> **AMG88XX** - ["GRID-Eye IR 8x8 thermal camera"](https://learn.adafruit.com/adafruit-amg8833-8x8-thermal-camera-sensor?view=all), eine kleine Wärmebildkamera mit 8x8 Pixeln, die als Breakout-Board von Adafruit erhältlich ist.
+1x AMG88XX | Wärmebildkamera| [Adafruit](https://www.adafruit.com/product/3538)
 
 Weiter zu [Zusammenbau - HexBug-Spinne zerlegen](https://github.com/teuler/robotling/wiki/Zusammenbau-(3))    
