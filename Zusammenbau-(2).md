@@ -72,7 +72,7 @@ Bauteil_______________ | Beschreibung_________________________________ | Quelle 
 
 Bauteil_______________ | Beschreibung_________________________________ | Quelle (Beispiele)
 :--- | :--- | :---
-**Teile aus dem 3D-Drucker** | |
+**Teile aus dem 3D-Drucker**  |
 1x Halter  | für die AMG88XX Wärmebildkamera | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl)
 | | | 
 **Elektronikteile** | |
