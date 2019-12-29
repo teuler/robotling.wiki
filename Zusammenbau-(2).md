@@ -15,8 +15,9 @@
         </tr>
     </thead>
     <tbody>
-        <td colspan="3">Grundausstattung</td>
-
+        <tr>
+          <td colspan="3">Grundausstattung</td>
+        </tr>
         <tr>
           <th>Wohnfläche</th>
           <td>100</td>
