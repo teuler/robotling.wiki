@@ -7,7 +7,7 @@
 
 
 ### **<a name="Minimum">Grundausstattung</a>**
-Bauteil<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="50"/> | Beschreibung<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="200"/> | Quelle<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="50"/>
+Bauteil<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="40"/> | Beschreibung<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="180"/> | Quelle<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="30"/>
 |:---|:---|:---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
