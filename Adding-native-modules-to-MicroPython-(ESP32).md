@@ -77,7 +77,11 @@ python -m pip install --user -r requirements.txt
       git submodule update
       ```
   
-   4. Generate the following file as `makefile` in `micropython/ports/esp32` 
+   4. Add the following folders and .py files to `micropython/ports/eps32/modules`:
+      - `micropython-lib/umqtt.robust/umqtt/robust.py` -> `umqtt/robust.py` 
+      - `micropython-lib/umqtt.simple/umqtt/robust.py` -> `umqtt/simple.py` 
+
+   5. Generate the following file as `makefile` in `micropython/ports/esp32` 
       (this configuration is for the HUZZAH32):
       ```
       ESPIDF = $(HOME)/esp/esp-idf
@@ -90,7 +94,7 @@ python -m pip install --user -r requirements.txt
       include Makefile
       ```
 
-   5. Allow user to access the HUZZAH32 via USB (replace `<username>`):
+   6. Allow user to access the HUZZAH32 via USB (replace `<username>`):
       ```
       sudo adduser <username> dialout
       ```
