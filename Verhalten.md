@@ -17,10 +17,9 @@ Dieses Verhalten benötigt eine kleine Wärmebildkamera vom Typ AMG88xx (["GRID-
 
 Da die Bildverarbeitung auf dem ESP32 unter Python zu langsam läuft, wurde der MicroPython-Firmware ein einfaches, in C geschriebenes Modul namens [`blob`](https://github.com/teuler/robotling/tree/master/code/modules/blob) hinzugefügt, das in einem Wärmebild "Objekte" erkennt und deren Position und Größe zurück liefert. Damit ist es dem Roboter möglich, die Kamera auf den größen "blob" im Blickfeld auszurichten. Dies ist im [Video](https://youtu.be/qpSQO51BuJs) zu sehen; die Kamera folgt der Bewegung des heißen Teebechers. Im Hintergrund wird das Wärmebild, dass der Roboter "siehe" angezeigt. Es wird gleichzeitig über [MQTT-Telemetrie](https://github.com/teuler/robotling/wiki/Telemetrie-%C3%BCber-das-MQTT-Protokoll) an den PC übermittelt; die Detektion der "blobs" läuft aber auf dem ESP32.
 
-, [5](https://youtu.be/tlYXab0FZrY)
+Das Verhalten besteht darin, dass der Roboter in regelmäßigen Abständen anhält, sich in Richtung der größten Wärmequelle ausrichtet und dann dann weiterläuft ([Video](https://youtu.be/tlYXab0FZrY)).
 
 Das Breakout-Board wird am Sensorarm des Roboters montiert; dazu gibt es eine [Adapterplatte](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl) (siehe unten). Diese ist um 25° abgewinkelt, damit die Kamera horizontal nach vorne ausgerichtet ist, wenn der Sensorarm die IR-Distanzsensoren zur Hinderniserkennung schräg auf den Boden richtet. Diese Adapterplatte wird einfach zwischen dem Sensorhalter und der Aufnahme für den (oder die) Distanzsensor(en) montiert. In diesem Beispiel trägt der Sensorarm drei kleinere Distanzsensoren; diese Erweiterung ist [hier](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen#TripleIR) erläutert.
-
 
 [<img align="center" src="https://github.com/teuler/robotling/blob/master/pictures/arm_w_camera_holder.png" alt="Drawing" width="720">](https://github.com/teuler/robotling/blob/master/pictures/arm_w_camera_holder.png)
 
