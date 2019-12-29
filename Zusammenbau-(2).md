@@ -11,13 +11,13 @@ Bauteil_______________ | Beschreibung_________________________________ | Quelle 
 **<a name="Minimum"></a> Grundausstattung** | | 
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
-**Teile aus dem 3D-Drucker** | |
+*Teile aus dem 3D-Drucker* | |
 1x Adapter |  der "Hals" zwischen Basis und Spinne| [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_a_neck.stl)
 1x Basis  | für die Montage von Akku, Platine und Servo | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_a_head.stl)
 1x Sensorarm  | für den Infrarot-Distanzsensor | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_1_sensor_arm.stl)
 3x Scheiben | für die Befestigung des Akkus | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_1_disc.stl)
 | | | 
-**Platine und Elektronikteile** | |
+*Platine und Elektronikteile* | |
 1x "robotling"-Platine  | | [Platine](https://github.com/teuler/robotling/tree/master/board)
 1x HUZZAH32 | ESP32-basiertes "feather"-Modul von Adafruit | [Eckstein](https://eckstein-shop.de/Adafruit-Wireless-HUZZAH32-ESP32-WROOM32-Feather-Board-Arduino-IDE)
 1x U1V10F5 | 5V Step-Up-Spannungsregler-Modul | [Pololu](https://www.pololu.com/product/2564)
