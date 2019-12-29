@@ -46,7 +46,7 @@ Bauteil | Beschreibung | Quelle
 > Hinweis: _Ab der Boardversion v1.2._ 
 
 Bauteil | Beschreibung | Quelle
-:--- | :--- | :---
+:--------- | :--------------------------- | :---------
 1x CMPS12 | Neigungskompensierter Kompass <br> (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
 | | | 
 1x U1V11F5 | 5V Step-Up-Spannungsregler mit Shutdown-Pin (als Ersatz für den U1V10F5) | [Pololu](https://www.pololu.com/product/2562)
