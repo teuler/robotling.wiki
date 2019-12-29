@@ -5,8 +5,8 @@
 - [Komponenten für "find light"-Verhalten](#Optionen2)
 - [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
-<a name="Minimum"></a> Grundausstattung | | 
-Bauteil_______________ | Beschreibung____________________________ | Quelle (Beispiele)
+### <a name="Minimum"></a> Grundausstattung | | 
+Bauteil_______________ | Beschreibung_________________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
@@ -45,7 +45,7 @@ Bauteil_______________ | Beschreibung____________________________ | Quelle (Beis
 
 > Hinweis: _Ab der Boardversion v1.2._
 
-Bauteil_______________ | Beschreibung____________________________ | Quelle (Beispiele)
+Bauteil_______________ | Beschreibung_________________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 1x CMPS12 | Neigungskompensierter Kompass <br> (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
 | | | 
@@ -59,7 +59,7 @@ Bauteil_______________ | Beschreibung____________________________ | Quelle (Beis
 
 ### <a name="#Optionen2"></a> Komponenten für ["find light"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#FindLight)
 
-Bauteil_______________ | Beschreibung____________________________ | Quelle (Beispiele)
+Bauteil_______________ | Beschreibung_________________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 **Teile aus dem 3D-Drucker** | |
 1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
@@ -70,7 +70,7 @@ Bauteil_______________ | Beschreibung____________________________ | Quelle (Beis
 
 ### <a name="#Optionen3"></a> Komponenten für ["look at blob"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#SeekBlob)
 
-Bauteil_______________ | Beschreibung____________________________ | Quelle (Beispiele)
+Bauteil_______________ | Beschreibung_________________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 **Teile aus dem 3D-Drucker** | |
 1x Halter  | für die AMG88XX Wärmebildkamera | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl)
