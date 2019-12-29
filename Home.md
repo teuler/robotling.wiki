@@ -15,7 +15,7 @@ Das Ergebnis ist das hier beschriebene "robotling"-Board mit folgenden Eigenscha
 * Unterstützung für WiFi, bluetooth (z.B. für Anbindung ans Netz)
 * Offene Software und Hardware
 
-Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) steuert, und dabei Hindernissen und Abgründen aus dem Weg geht (Videos [1](https://youtu.be/wil41YtIeN8), [2](https://youtu.be/cLstXW3RsBA), and [3](https://www.youtube.com/watch?v=XF0T9Dlb07M)).
+Als konkretes Bespiel wird hier gezeigt, wie "robotling" eine Spielzeugspinne von [HexBug](https://www.hexbug.com/) steuert, und dabei Hindernissen und Abgründen aus dem Weg geht (Videos [1](https://youtu.be/wil41YtIeN8), [2](https://youtu.be/cLstXW3RsBA), und [3](https://www.youtube.com/watch?v=XF0T9Dlb07M)). Die aktuelle Version benutzt eine Infrarot-Kamera und einer Wärmequelle zu folgen ([4](https://youtu.be/qpSQO51BuJs), [5](https://youtu.be/tlYXab0FZrY)).
 
 ## Publikationen
 
