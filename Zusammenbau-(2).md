@@ -5,7 +5,7 @@
 - [Komponenten für "find light"-Verhalten](#Optionen2)
 - [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
-### <a name="Minimum"></a> Grundausstattung | | 
+<a name="Minimum"></a> Grundausstattung | | 
 Bauteil_______________ | Beschreibung____________________________ | Quelle (Beispiele)
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
