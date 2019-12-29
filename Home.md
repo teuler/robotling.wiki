@@ -50,7 +50,8 @@ _Cover-Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen._
 │   ├───1_2_extended_Gerber        - Gerber-Dateien für die Platinenversion v1.2
 │   ├───1_3_extended_Gerber        - Gerber-Dateien für die Platinenversion v1.3 
 ├───code  
-│   ├───modules/blob               - C code für `blob` Modul
+│   ├───modules/blob               - C code für `blob`-Modul
+│   ├───firmware_esp32             - Firmware inklusive `blob`-Modul
 │   └───robotling                  Demo (.py)
 │       ├───driver                 - Treiber für ICs und Module auf der Platine 
 │       ├───misc                   - Hilfsfunktionen
