@@ -41,8 +41,11 @@ Bauteil | Beschreibung | Quelle
 3x Schrauben | ~10 mm, M3, Nylon, zur Verbindung von "Hals" und Platte |
 5x Muttern | M3 |
 1x Gummiband | |
-| | | 
-**<a name="Optionen1">Optionale bzw. alternative Komponente</a>**<br>Bauteil | <br>Beschreibung | <br>Quelle
+
+### **<a name="Optionen1">Optionale bzw. alternative Komponente</a>**
+> Hinweis: _Ab der Boardversion v1.2._ 
+
+Bauteil | Beschreibung | Quelle
 :--- | :--- | :---
 > Hinweis: _Ab der Boardversion v1.2._ | | 
 1x CMPS12 | Neigungskompensierter Kompass <br> (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
