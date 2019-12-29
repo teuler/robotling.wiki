@@ -7,7 +7,7 @@
 
 
 ### **<a name="Minimum">Grundausstattung</a>**
-Bauteil|Beschreibung|Quelle
+Bauteil | Beschreibung | Quelle
 |:---|:---|:---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
@@ -58,18 +58,12 @@ Bauteil | Beschreibung | Quelle
 2x 0.5 Ω | Hochlast-Widerstand | [Conrad](https://www.conrad.de/de/bourns-pwr220t-20-r500f-hochlast-widerstand-05-radial-bedrahtet-to-220-20-w-1-1-st-1055838.html)
 *Teile aus dem 3D-Drucker* | |
 1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
-| | | 
-| **Komponenten für ["find light"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#FindLight)** | 
-*Elektronikteile* <a name="#Optionen2"></a> | 
-2x SFH 203 | Photodiode | [Reichelt](https://www.reichelt.de/fotodiode-80-a-400-1100nm-sfh-203-p60568.html?&trstct=pos_0)
-2x 1MΩ | Widerstand | 
-
 
 
 ### <a name="#Optionen2"></a> Komponenten für ["find light"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#FindLight)
 
-Bauteil | Beschreibung | Quelle
-:--------- | :--------------------------- | :---------
+___Bauteil__________ |___Beschreibung____________________________ |___Quelle__________
+|:---|:---|:---
 *Teile aus dem 3D-Drucker* | |
 1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
 | | | 
@@ -80,7 +74,7 @@ Bauteil | Beschreibung | Quelle
 ### <a name="#Optionen3"></a> Komponenten für ["look at blob"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#SeekBlob)
 
 Bauteil | Beschreibung | Quelle
-:--------- | :--------------------------- | :---------
+|:---|:---|:---
 *Teile aus dem 3D-Drucker*  |
 1x Halter  | für die AMG88XX Wärmebildkamera | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl)
 | | | 
