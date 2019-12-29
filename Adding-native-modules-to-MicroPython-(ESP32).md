@@ -120,7 +120,7 @@ without any additional modules first (see above). A couple of hints:
 
 When everything is in place, build the firmware by running from the `micropython/ports/esp32` folder:
 ```
-make USER_C_MODULES=../../../modules CFLAGS_EXTRA=-DMODULE_EXAMPLE_ENABLED=1 all
+make -j 16 USER_C_MODULES=../../../modules CFLAGS_EXTRA=-DMODULE_BLOB_ENABLED=1 all
 make erase
 make deploy
 ```
