@@ -15,7 +15,7 @@ Dieses Verhalten benötigt eine kleine Wärmebildkamera vom Typ AMG88xx (["GRID-
 
 [<img align="right" src="https://github.com/teuler/robotling/blob/master/pictures/IMG_5731.jpg" alt="Drawing" width="320">](https://github.com/teuler/robotling/blob/master/pictures/IMG_5731.jpg)
 
-Das Breakout-Board wird am Sensorarm des Roboters montiert; dazu gibt es eine [Adapterplatte](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl) (siehe unten). Diese ist um 25° abgewinkelt, damit die Kamera horizontal nach vorne ausgerichtet ist, wenn der Sensorarm die IR-Distanzsensoren zur Hinderniserkennung schräg auf den Boden richtet.
+Das Breakout-Board wird am Sensorarm des Roboters montiert; dazu gibt es eine [Adapterplatte](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl) (siehe unten). Diese ist um 25° abgewinkelt, damit die Kamera horizontal nach vorne ausgerichtet ist, wenn der Sensorarm die IR-Distanzsensoren zur Hinderniserkennung schräg auf den Boden richtet. Diese Adapterplatte wird einfach zwischen dem Sensorhalter und der Aufnahme für den (oder die) Distanzsensor(en) montiert. In diesem Beispiel trägt der Sensorarm drei kleinere Distanzsensoren; diese Erweiterung ist [hier](https://github.com/teuler/robotling/wiki/Erweiterungen-und-Modifikationen#TripleIR) erläutert.
 
 
 [<img align="center" src="https://github.com/teuler/robotling/blob/master/pictures/arm_w_camera_holder.png" alt="Drawing" width="720">](https://github.com/teuler/robotling/blob/master/pictures/arm_w_camera_holder.png)
