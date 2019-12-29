@@ -6,7 +6,7 @@
 - [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
 
-**Grundausstattung <a name="Minimum"></a>** | | 
+**Grundausstattung <a name="Minimum"></a>** | test | test
 :--- | :--- | :---
 Bauteil | Beschreibung | Quelle (Beispiele)
 :--- | :--- | :---
