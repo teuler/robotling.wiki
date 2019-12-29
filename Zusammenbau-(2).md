@@ -7,8 +7,9 @@
 
 
 ### **<a name="Minimum">Grundausstattung</a>**
-Bauteil | Beschreibung | Quelle
-:--------- | :--------------------------- | :---------
+|Bauteil--------|Beschreibung-------------------------------|Quelle-------|
+|---------------|-------------------------------------------|-------------|
+
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
 *Teile aus dem 3D-Drucker* | |
