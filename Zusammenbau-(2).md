@@ -3,6 +3,7 @@
 - [Grundausstattung](#Minimum), d.h. alle minimal benötigten Teile
 - [Optionale bzw. alternative Komponenten](#Optionen1)
 - [Komponenten für "find light"-Verhalten](#Optionen2)
+- [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
 ### <a name="Minimum"></a> Grundausstattung
 
@@ -67,5 +68,17 @@ Bauteil_______________ | Beschreibung____________________________ | Quelle (Beis
 **Elektronikteile** | |
 2x SFH 203 | Photodiode | [Reichelt](https://www.reichelt.de/fotodiode-80-a-400-1100nm-sfh-203-p60568.html?&trstct=pos_0)
 2x 1MΩ | Widerstand | 
+
+### <a name="#Optionen3"></a> Komponenten für ["look at blob"-Verhalten]https://github.com/teuler/robotling/wiki/Verhalten#SeekBlob)
+
+Bauteil_______________ | Beschreibung____________________________ | Quelle (Beispiele)
+:--- | :--- | :---
+**Teile aus dem 3D-Drucker** | |
+1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
+| | | 
+**Elektronikteile** | |
+
+
+<a name="AMG88XX"></a> **AMG88XX** - ["GRID-Eye IR 8x8 thermal camera"](https://learn.adafruit.com/adafruit-amg8833-8x8-thermal-camera-sensor?view=all), eine kleine Wärmebildkamera mit 8x8 Pixeln, die als Breakout-Board von Adafruit erhältlich ist.
 
 Weiter zu [Zusammenbau - HexBug-Spinne zerlegen](https://github.com/teuler/robotling/wiki/Zusammenbau-(3))    
