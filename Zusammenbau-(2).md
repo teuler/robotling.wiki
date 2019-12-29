@@ -7,6 +7,7 @@
 
 
 **Grundausstattung <a name="Minimum"></a>** | | 
+:--- | :--- | :---
 Bauteil | Beschreibung | Quelle (Beispiele)
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
