@@ -5,6 +5,11 @@
 - [Komponenten für "find light"-Verhalten](#Optionen2)
 - [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
+<table>
+    <tr>
+        <td>Foo</td>
+    </tr>
+</table>
 
 ### **<a name="Minimum">Grundausstattung</a>**
 |Bauteil--------|Beschreibung-------------------------------|Quelle-------|
