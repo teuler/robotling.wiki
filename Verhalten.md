@@ -25,8 +25,6 @@ Das Breakout-Board wird am Sensorarm des Roboters montiert; dazu gibt es eine [A
 
 Das Verhalten lässt sich über Konstanten in `hexbug_config.py` steuern:
 ```
-# Follow the heat "blob"
-# ...
 DO_FOLLOW_BLOB   = const(1)    # 1=enabled
 BLOB_ROUNDS      = const(30)   # In behavour, how many rounds to look for blobs
 BLOB_MIN_AREA    = const(5)    # # of pixels
