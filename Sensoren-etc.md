@@ -8,6 +8,11 @@
 
 ## Sensoren 
 
+### Kameras
+
+[<img align="right" src="https://www.mouser.de/images/adafruit/lrg/3538_SPL.jpg" alt="Drawing" width="128"/>](https://www.mouser.de/images/adafruit/lrg/3538_SPL.jpg)
+<a name="AMG88XX "></a> **AMG88XX** - ["GRID-Eye IR 8x8 thermal camera"](https://learn.adafruit.com/adafruit-amg8833-8x8-thermal-camera-sensor?view=all), eine kleine Wärmebildkamera from Adafruit.
+
 ### Distanzsensoren
 
 [<img align="right" src="https://cdn-shop.adafruit.com/145x109/164-00.jpg" alt="Drawing" width="128"/>](https://cdn-shop.adafruit.com/145x109/164-00.jpg)
