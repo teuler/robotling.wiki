@@ -5,6 +5,15 @@
 - [Komponenten für "find light"-Verhalten](#Optionen2)
 - [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
+Bauteil<br><img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="50" height="4"/> |Beschreibung<br><img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="150" height="4"/> |Quelle<br><img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="40" height="4"/>
+|:---|:---|:---
+*Teile aus dem 3D-Drucker*  |
+1x Halter  | für die AMG88XX Wärmebildkamera | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl)
+| | | 
+*Elektronikteile* | |
+1x AMG88XX | Wärmebildkamera| [Adafruit](https://www.adafruit.com/product/3538)
+
+
 
 ### **<a name="Minimum">Grundausstattung</a>**
 Bauteil<br><img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="50" height="4"/> |Beschreibung<br><img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="150" height="4"/> |Quelle<br><img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="40" height="4"/>
