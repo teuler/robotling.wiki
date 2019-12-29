@@ -60,7 +60,7 @@ Bauteil | Beschreibung | Quelle
 ### <a name="#Optionen2"></a> Komponenten für ["find light"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#FindLight)
 
 Bauteil | Beschreibung | Quelle
-:--- | :--- | :---
+:--------- | :--------------------------- | :---------
 *Teile aus dem 3D-Drucker* | |
 1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
 | | | 
@@ -71,7 +71,7 @@ Bauteil | Beschreibung | Quelle
 ### <a name="#Optionen3"></a> Komponenten für ["look at blob"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#SeekBlob)
 
 Bauteil | Beschreibung | Quelle
-:--- | :--- | :---
+:--------- | :--------------------------- | :---------
 *Teile aus dem 3D-Drucker*  |
 1x Halter  | für die AMG88XX Wärmebildkamera | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl)
 | | | 
