@@ -62,7 +62,7 @@ Bauteil | Beschreibung | Quelle
 
 ### <a name="#Optionen2"></a> Komponenten für ["find light"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#FindLight)
 
-___Bauteil__________ |___Beschreibung____________________________ |___Quelle__________
+___ Bauteil __________ |___ Beschreibung _____________________________________ |___ Quelle __________
 |:---|:---|:---
 *Teile aus dem 3D-Drucker* | |
 1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
