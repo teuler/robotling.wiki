@@ -6,37 +6,9 @@
 - [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
 
-<table>
-    <thead>
-        <tr>
-          <th></th>
-          <th>Bauteil</th>
-          <th>Beschreibung</th>
-          <th>Quelle</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-          <td colspan="3"><b>Grundausstattung</b></td>
-        </tr>
-        <tr>
-1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
-          <th>1x HexBug spider</th>
-          <td></td>
-          <td>[HexBug](https://www.hexbug.com/hexbug-spider.html)</td>
-        </tr>
-        <tr>
-          <th>Gartenfläche</th>
-          <td>50</td>
-          <td>100</td>
-        </tr>
-    </tbody>
-</table>
-
 ### **<a name="Minimum">Grundausstattung</a>**
-|Bauteil--------|Beschreibung-------------------------------|Quelle-------|
-|---------------|-------------------------------------------|-------------|
-
+Bauteil|Beschreibung|Quelle
+|:---|:---|:---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
 *Teile aus dem 3D-Drucker* | |
