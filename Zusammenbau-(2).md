@@ -6,7 +6,7 @@
 - [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
 
-**<a name="Minimum">Grundausstattung</a>**<br>Bauteil | <br>Beschreibung | <br>Quelle (Beispiele)
+**<a name="Minimum">Grundausstattung</a>**<br>Bauteil | <br>Beschreibung | <br>Quelle
 :--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
@@ -33,20 +33,17 @@
 1x Platinenstecker/Buchse | 4-adrig, für Anschluss der Motoren an die Platine | |  
 | - | verschiedene Buchsen- und Steckerleisten, Kondensatoren und Widerstände, siehe [BOM](https://github.com/teuler/robotling/tree/master/board) | 
 | | | 
-| **Befertigungsmaterial** | |
+| *Befertigungsmaterial* | |
 2x Schrauben | selbstschneidend, zur Befestigung des Servos |
 4x Abstandshalter | ~10 mm, M3, Nylon, mit Innengewinde, zur Montage der Platine |
 10x Schrauben | ~7 mm, M3, Nylon, zur Montage der Platine und des IR-Sensors |
 3x Schrauben | ~10 mm, M3, Nylon, zur Verbindung von "Hals" und Platte |
 5x Muttern | M3 |
 1x Gummiband | |
-
-### <a name="#Optionen1"></a> Optionale bzw. alternative Komponenten
-
-> Hinweis: _Ab der Boardversion v1.2._
-
-Bauteil_______________ | Beschreibung_________________________________ | Quelle (Beispiele)
+| | | 
+**<a name="Optionen1">Optionale bzw. alternative Komponente</a>**<br>Bauteil | <br>Beschreibung | <br>Quelle
 :--- | :--- | :---
+> Hinweis: _Ab der Boardversion v1.2._ | | 
 1x CMPS12 | Neigungskompensierter Kompass <br> (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
 | | | 
 1x U1V11F5 | 5V Step-Up-Spannungsregler mit Shutdown-Pin (als Ersatz für den U1V10F5) | [Pololu](https://www.pololu.com/product/2562)
