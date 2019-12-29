@@ -10,18 +10,20 @@
     <thead>
         <tr>
           <th></th>
-          <th>Haus A</th>
-          <th>Haus B</th>
+          <th>Bauteil</th>
+          <th>Beschreibung</th>
+          <th>Quelle</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-          <td colspan="3">Grundausstattung</td>
+          <td colspan="3"><b>Grundausstattung</b></td>
         </tr>
         <tr>
-          <th>Wohnfläche</th>
-          <td>100</td>
-          <td>150</td>
+1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
+          <th>1x HexBug spider</th>
+          <td></td>
+          <td>[HexBug](https://www.hexbug.com/hexbug-spider.html)</td>
         </tr>
         <tr>
           <th>Gartenfläche</th>
@@ -29,16 +31,6 @@
           <td>100</td>
         </tr>
     </tbody>
-    <tfoot>
-        <tr>
-          <th>Gesamtfläche</th>
-          <td>150</td>
-          <td>250</td>
-        </tr>
-        <tr>
-          <td colspan="3">Alle Angaben in Quadratmetern.</td>
-        </tr>
-    </tfoot>
 </table>
 
 ### **<a name="Minimum">Grundausstattung</a>**
