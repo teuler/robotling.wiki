@@ -23,6 +23,22 @@ Das Breakout-Board wird am Sensorarm des Roboters montiert; dazu gibt es eine [A
 
 [<img align="center" src="https://github.com/teuler/robotling/blob/master/pictures/arm_w_camera_holder.png" alt="Drawing" width="720">](https://github.com/teuler/robotling/blob/master/pictures/arm_w_camera_holder.png)
 
+Das Verhalten lässt sich über Konstanten in `hexbug_config.py` steuern:
+```
+# Follow the heat "blob"
+# ...
+DO_FOLLOW_BLOB   = const(1)    # 1=enabled
+BLOB_ROUNDS      = const(30)   # In behavour, how many rounds to look for blobs
+BLOB_MIN_AREA    = const(5)    # # of pixels
+BLOB_MIN_PROB    = const(50)   # [%]
+BLOB_MIN_XY_OFFS = 0.1
+BLOB_FILTER      = const(0)    # 0=no filer (currenly only 0 valid)
+BLOB_MIN_N_SD    = 0.5
+BLOB_TSF         = const(2)    # Turn speed factor, increase to follow faster
+BLOB_YSTEP       = const(4)    # maximal yaw step
+BLOB_SPIN_MS     = const(50)   # Spin duration when following
+```
+
 ### <a name="LookAround"></a> "Look around"
 
 Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert.
