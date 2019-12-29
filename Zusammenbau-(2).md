@@ -53,29 +53,29 @@ Bauteil | Beschreibung | Quelle
 | | | 
 3x Sharp Infrarot-Distanzsensor | GP2Y0AF15X , 1-15 cm Bereich, mit passendem Kabel, für den [alternativen Sensorhalter mit 3 IR-Sensoren](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_arm_3IR.stl) <br/> (als Ersatz für den GP2Y0A41SK0F) | [digikey](https://www.digikey.de/product-detail/de/sharp-socle-technology/GP2Y0AF15X/1855-1054-ND/9741635)
 | | | 
-**Optional für "current sensing"** | | 
+*Optional für "current sensing"* | | 
 1x MAX4377T | 2-Kanal-Stromsensor-IC (SOIC-8-N) | [Conrad](https://www.conrad.de/de/maxim-integrated-linear-ic-operationsverstaerker-max4377tasa-stromsensor-soic-8-n-1121225.html)
 2x 0.5 Ω | Hochlast-Widerstand | [Conrad](https://www.conrad.de/de/bourns-pwr220t-20-r500f-hochlast-widerstand-05-radial-bedrahtet-to-220-20-w-1-1-st-1055838.html)
 
 ### <a name="#Optionen2"></a> Komponenten für ["find light"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#FindLight)
 
-Bauteil_______________ | Beschreibung_________________________________ | Quelle (Beispiele)
+Bauteil | Beschreibung | Quelle
 :--- | :--- | :---
-**Teile aus dem 3D-Drucker** | |
+*Teile aus dem 3D-Drucker* | |
 1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
 | | | 
-**Elektronikteile** | |
+*Elektronikteile* | |
 2x SFH 203 | Photodiode | [Reichelt](https://www.reichelt.de/fotodiode-80-a-400-1100nm-sfh-203-p60568.html?&trstct=pos_0)
 2x 1MΩ | Widerstand | 
 
 ### <a name="#Optionen3"></a> Komponenten für ["look at blob"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#SeekBlob)
 
-Bauteil_______________ | Beschreibung_________________________________ | Quelle (Beispiele)
+Bauteil | Beschreibung | Quelle
 :--- | :--- | :---
-**Teile aus dem 3D-Drucker**  |
+*Teile aus dem 3D-Drucker*  |
 1x Halter  | für die AMG88XX Wärmebildkamera | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl)
 | | | 
-**Elektronikteile** | |
+*Elektronikteile* | |
 1x AMG88XX | Wärmebildkamera| [Adafruit](https://www.adafruit.com/product/3538)
 
 Weiter zu [Zusammenbau - HexBug-Spinne zerlegen](https://github.com/teuler/robotling/wiki/Zusammenbau-(3))    
