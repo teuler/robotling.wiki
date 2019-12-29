@@ -45,8 +45,8 @@ Bauteil<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.
 ### **<a name="Optionen1">Optionale bzw. alternative Komponente</a>**
 > Hinweis: _Ab der Boardversion v1.2._ 
 
-Bauteil | Beschreibung | Quelle
-:--------- | :--------------------------- | :---------
+Bauteil<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="40"/> | Beschreibung<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="40"/> | Quelle<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="10"/>
+|:---|:---|:---
 1x CMPS12 | Neigungskompensierter Kompass <br> (als Ersatz für das Flora LSM303-Modul) | [EXP Tech](https://www.exp-tech.de/sensoren/beschleunigung/8641/cmps12-tilt-compensated-compass)
 | | | 
 1x U1V11F5 | 5V Step-Up-Spannungsregler mit Shutdown-Pin (als Ersatz für den U1V10F5) | [Pololu](https://www.pololu.com/product/2562)
@@ -62,7 +62,7 @@ Bauteil | Beschreibung | Quelle
 
 ### <a name="#Optionen2"></a> Komponenten für ["find light"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#FindLight)
 
-___ Bauteil __________ |___ Beschreibung ________________________________ |___ Quelle _______
+Bauteil<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="40"/> | Beschreibung<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="40"/> | Quelle<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="10"/>
 |:---|:---|:---
 *Teile aus dem 3D-Drucker* | |
 1x Halter  | für die Photodioden, inkl. Abschirmung | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_photodiode_shield.stl)
@@ -73,7 +73,7 @@ ___ Bauteil __________ |___ Beschreibung ________________________________ |___ Q
 
 ### <a name="#Optionen3"></a> Komponenten für ["look at blob"-Verhalten](https://github.com/teuler/robotling/wiki/Verhalten#SeekBlob)
 
-Bauteil | Beschreibung | Quelle
+Bauteil<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="40"/> | Beschreibung<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="40"/> | Quelle<img src="https://github.com/teuler/robotling/blob/master/pictures/blank.png" width="10"/>
 |:---|:---|:---
 *Teile aus dem 3D-Drucker*  |
 1x Halter  | für die AMG88XX Wärmebildkamera | [3D-Druck](https://github.com/teuler/robotling/blob/master/printed_parts/hexbug_adapter_2_b_AMG88xx_holder.stl)
