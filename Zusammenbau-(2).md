@@ -6,9 +6,9 @@
 - [Komponenten für "look at blob"-Verhalten](#Optionen3)
 
 
-Bauteil_______________ | Beschreibung_________________________________ | Quelle (Beispiele)
-:--- | :--- | :---
 **<a name="Minimum"></a> Grundausstattung** | | 
+Bauteil | Beschreibung | Quelle (Beispiele)
+:--- | :--- | :---
 1x HexBug spider |  | [HexBug](https://www.hexbug.com/hexbug-spider.html)
 | | | 
 *Teile aus dem 3D-Drucker* | |
