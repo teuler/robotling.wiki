@@ -1,9 +1,9 @@
 In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) können weitere "Verhaltensweisen" aktiviert werden. Folgende Verhalten sind derzeit implementiert:
 
 - ["Look at blob"](#SeekBlob)
-- ["Look around"](#LookAround)
-- ["Take a nap"](#TakeANap)
 - ["Find light"](#FindLight)
+- ["Take a nap"](#TakeANap)
+- ["Look around"](#LookAround)
 
 > Hinweis: _Diese Verhalten benötigen gegebenenfalls weitere 
 [Sensoren](https://github.com/teuler/robotling/wiki/Sensoren-etc) oder andere
@@ -37,40 +37,6 @@ BLOB_YSTEP       = const(4)    # maximal yaw step
 BLOB_SPIN_MS     = const(50)   # Spin duration when following
 ```
 
-### <a name="LookAround"></a> "Look around"
-
-Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert.
-Dieses Verhalten hat keinen weiteren Nutzen, außer dass es den Roboter "lebendiger"
-wirken lässt. Die Häufigkeit, mit der das Verhalten aufgerufen wird, kann man über
-die Konstante `DO_LOOK_AROUND` in `hexbug_config.py` steuern:
-```
-DO_LOOK_AROUND   = const(30)   # =probabilty ([‰]) to activate behaviour
-```
-Der Wert wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus.
-
-### <a name="TakeANap"></a> "Take a nap"
-
-Wenn dieses Verhalten aktiviert ist, schaltet sich der Roboter von Zeit zu
-Zeit ab. Dieses Verhalten demonstriert die Verwendung der Schlafmodi
-([`deepsleep`, `lightsleep`](https://micropython-docs-esp32.readthedocs.io/en/esp32_doc/esp32/quickref.html#deep-sleep-mode))
-des ESP32. Um zu "schlafen", schaltet der Roboter die 5V-Versorgung des Boards
-ab und versetzt sich in einen Schlafmodus (derzeit mit `lightsleep`). Nach einer
-zufälligen Anzahl von Sekunden, wacht er wieder auf und läuft weiter.
-```
-DO_TAKE_NAPS     = const(0)    # =probability ([‰]) to activate behaviour
-NAP_FROM_S       = const(5)    # range of random numbers to sleep ...
-NAP_TO_S         = const(50)   # ... in [s]
-```
-Der Wert von `DO_TAKE_NAPS` wird in Promille angegeben; ein Wert von `0` schaltet
-das Verhalten aus. Die Konstanten `NAP_FROM_S` und `NAP_TO_S` legen den Bereich
-der Zufallswerte für die Schlafzeit fest (`random.randint(NAP_FROM_S, NAP_TO_S)`).
-
-Um das Board abschalten zu können, muss ein 5V-Spannungsregler mit Shutdown-Pin
-([U1V11F5](https://www.pololu.com/product/2562),
-siehe [Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2))
-unter "Optional") verwendet und die Konstante `USE_POWER_SHD` auf den Wert `1`
-gesetzt werden.
-
 ### <a name="FindLight"></a> "Find light"
 
 Wenn aktiviert, steuert der Roboter auf die hellste Lichtquelle zu. Dazu vergleicht
@@ -99,5 +65,40 @@ AI_CH_LIGHT_L    = const(2)
 Ein Wert von `1` in `DO_FIND_LIGHT` aktiviert das Verhalten. Die Nummern der
 analogen Eingänge (Pins) müssen in `AI_CH_LIGHT_R` und `AI_CH_LIGHT_R`
 gesetzt werden.
+
+### <a name="TakeANap"></a> "Take a nap"
+
+Wenn dieses Verhalten aktiviert ist, schaltet sich der Roboter von Zeit zu
+Zeit ab. Dieses Verhalten demonstriert die Verwendung der Schlafmodi
+([`deepsleep`, `lightsleep`](https://micropython-docs-esp32.readthedocs.io/en/esp32_doc/esp32/quickref.html#deep-sleep-mode))
+des ESP32. Um zu "schlafen", schaltet der Roboter die 5V-Versorgung des Boards
+ab und versetzt sich in einen Schlafmodus (derzeit mit `lightsleep`). Nach einer
+zufälligen Anzahl von Sekunden, wacht er wieder auf und läuft weiter.
+```
+DO_TAKE_NAPS     = const(0)    # =probability ([‰]) to activate behaviour
+NAP_FROM_S       = const(5)    # range of random numbers to sleep ...
+NAP_TO_S         = const(50)   # ... in [s]
+```
+Der Wert von `DO_TAKE_NAPS` wird in Promille angegeben; ein Wert von `0` schaltet
+das Verhalten aus. Die Konstanten `NAP_FROM_S` und `NAP_TO_S` legen den Bereich
+der Zufallswerte für die Schlafzeit fest (`random.randint(NAP_FROM_S, NAP_TO_S)`).
+
+Um das Board abschalten zu können, muss ein 5V-Spannungsregler mit Shutdown-Pin
+([U1V11F5](https://www.pololu.com/product/2562),
+siehe [Bauteile](https://github.com/teuler/robotling/wiki/Zusammenbau-(2))
+unter "Optional") verwendet und die Konstante `USE_POWER_SHD` auf den Wert `1`
+gesetzt werden.
+
+### <a name="LookAround"></a> "Look around"
+
+Von Zeit zu Zeit "schaut" der Roboter umher, während die LED gelb pulsiert.
+Dieses Verhalten hat keinen weiteren Nutzen, außer dass es den Roboter "lebendiger"
+wirken lässt. Die Häufigkeit, mit der das Verhalten aufgerufen wird, kann man über
+die Konstante `DO_LOOK_AROUND` in `hexbug_config.py` steuern:
+```
+DO_LOOK_AROUND   = const(30)   # =probabilty ([‰]) to activate behaviour
+```
+Der Wert wird in Promille angegeben; ein Wert von `0` schaltet das Verhalten aus.
+
 
 Weiter zu [Sensoren etc.](https://github.com/teuler/robotling/wiki/Sensoren-etc) 
