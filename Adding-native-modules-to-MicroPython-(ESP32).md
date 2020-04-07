@@ -15,7 +15,7 @@ Since the respective websites are not straight forward to follow, the following 
 
 ### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
 
-    1. Install the dependencies
+   1. Install the dependencies
 
        ```
        sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
