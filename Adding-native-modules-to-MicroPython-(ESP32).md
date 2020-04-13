@@ -130,6 +130,30 @@ make erase
 make deploy
 ```
 
+## <a name="AddULab"></a> Adding [ulab](https://micropython-ulab.readthedocs.io/en/latest/index.html) to the MicroPython firmware
+
+Make file for TinyPico:
+```
+ESPIDF = $(HOME)/esp/esp-idf
+BOARD = TINYPICO
+PORT = /dev/ttyUSB0
+FLASH_MODE = dio
+FLASH_SIZE = 4MB
+#CROSS_COMPILE = xtensa-esp32-elf-
+
+include Makefile
+```
+In `~/micropython/ports/esp32/Makefile` change `CFLAGS_COMMON` by removing flag `Werror`, otherwise 
+compiling `ulab` does not compile because of its many warnings.
+Assuming that `ulab` is in `~/modules/`, compile using:
+```
+make -j 16 USER_C_MODULES=../../../modules/ulab CFLAGS_EXTRA=-DMODULE_ULAB_ENABLED=1 all
+```
+```
+
+
+
+
 ## <a name="NativeMpy"></a> Generating a .mpy MicroPython library from C code
 
 While this is a very elegant method for adding fast (e.g. C code), custom modules to MicroPython without having to compile an own firmware version, there are currently a number of [limitations](http://docs.micropython.org/en/latest/develop/natmod.html), in particular with respect to memory access. These need to be considered before deciding whether to add a module to the firmware (see above) or to generate a native .mpy file. For the latter, MicroPython contains a number of [examples](https://github.com/micropython/micropython/tree/master/examples/natmod) with increasing complexity that may serve as templates. 
