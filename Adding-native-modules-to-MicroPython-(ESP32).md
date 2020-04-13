@@ -8,6 +8,7 @@ Since the respective websites are not straight forward to follow, the following 
 
 - [Compiling the MicroPython firmware](#CompilingFirmware)
 - [Adding own C code modules to the MicroPython firmware](#AddCCodeModules)
+- [Adding `ulab` to to MicroPython](#AddULab)
 - [Generating a .mpy MicroPython library from C code ...](#NativeMpy)
 
 
