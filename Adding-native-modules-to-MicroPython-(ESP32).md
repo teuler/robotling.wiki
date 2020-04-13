@@ -150,9 +150,6 @@ Assuming that `ulab` is in `~/modules/`, compile using:
 ```
 make -j 16 USER_C_MODULES=../../../modules/ulab CFLAGS_EXTRA=-DMODULE_ULAB_ENABLED=1 all
 ```
-```
-
-
 
 
 ## <a name="NativeMpy"></a> Generating a .mpy MicroPython library from C code
