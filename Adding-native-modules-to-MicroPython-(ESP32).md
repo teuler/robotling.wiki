@@ -144,8 +144,6 @@ FLASH_SIZE = 4MB
 
 include Makefile
 ```
-In `~/micropython/ports/esp32/Makefile` change `CFLAGS_COMMON` by removing flag `Werror`, otherwise 
-compiling `ulab` does not compile because of its many warnings.
 
 Assuming that `ulab` is in `~/modules/`, compile using:
 ```
