@@ -41,7 +41,7 @@ Since the respective websites are not straight forward to follow, the following 
 Get this version first; later the version required for the used MicroPython version will be checked out. Also, install some Python requirements.
 ```
 cd ~/esp
-git clone -b v3.3.1 --recursive https://github.com/espressif/esp-idf.git
+git clone -b v3.3.2 --recursive https://github.com/espressif/esp-idf.git
 cd esp-idf
 git submodule update --init --recursive
 python -m pip install --user -r requirements.txt
@@ -148,6 +148,15 @@ include Makefile
 Assuming that `ulab` is in `~/modules/`, compile using:
 ```
 make -j 16 USER_C_MODULES=../../../modules/ulab CFLAGS_EXTRA=-DMODULE_ULAB_ENABLED=1 all
+```
+
+To use double precision, change in file `mpconfigport.h` in folder `micropython/ports/esp32` the following line:
+```
+#define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_FLOAT)
+```
+... to ...
+```
+#define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_DOUBLE)
 ```
 
 
