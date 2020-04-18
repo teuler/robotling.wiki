@@ -154,7 +154,7 @@ To use double precision, change in file `mpconfigport.h` in folder `micropython/
 ```
 #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_FLOAT)
 ```
-... to ...
+to:
 ```
 #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_DOUBLE)
 ```
