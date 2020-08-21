@@ -4,11 +4,11 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 ### Vorbereiten, ...
 
-1. Die Demo funktioniert mit beiden Platinenversion (v1.0 und v1.2); die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling/robotling_board_version.py)):
+1. Die Demo sollte mit allen Platinenversion funktionieren, empfohlen wird die Neuste. Die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling/robotling_board_version.py)):
    ```
    [...]
    # Robotling board version
-   BOARD_VER = const(120)
+   BOARD_VER = const(130)
    ```
 2. Die Datei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) enthält Parameter, die man an den eigenen HexBug-Roboter anpassen muss. Diese befinden sich im Bereich `USER SECTION`. Am wichtigsten sind die folgenden Einstellungen, da sie von der verbauten Hardware abhängen:
    
