@@ -4,13 +4,15 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 ### Vorbereiten, ...
 
-1. Die Demo sollte mit allen Platinenversion funktionieren, empfohlen wird die Neuste. Die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling/robotling_board_version.py)):
+1. Zusätzlich zu den Dateien in `code/robotling` wird eine aktuelle Version der Treiberbibliothek [`robotling_lib`](https://github.com/teuler/robotling_lib) benötigt. Diese lädt man am einfachsten als .zip-Datei von der Repository-Seite und entpackt sie im Ordner `code/robotling` auf dem Entwicklungs-PC (-> `code/robotling/robotling_lib`). 
+
+2. Die Demo sollte mit allen Platinenversion funktionieren, empfohlen wird die Neuste. Die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling/robotling_board_version.py)):
    ```
    [...]
    # Robotling board version
    BOARD_VER = const(130)
    ```
-2. Die Datei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) enthält Parameter, die man an den eigenen HexBug-Roboter anpassen muss. Diese befinden sich im Bereich `USER SECTION`. Am wichtigsten sind die folgenden Einstellungen, da sie von der verbauten Hardware abhängen:
+3. Die Datei [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) enthält Parameter, die man an den eigenen HexBug-Roboter anpassen muss. Diese befinden sich im Bereich `USER SECTION`. Am wichtigsten sind die folgenden Einstellungen, da sie von der verbauten Hardware abhängen:
    
    - `IR_SCAN_BIAS_F` - Da der "Kopf" des Roboters beim Laufen hin und her schwenkt, aber sich dabei nicht notwendigerweise in beiden Richtungen gleich schnell dreht, kann es sein, dass der Roboter anstatt geradeaus eine Kurve läuft. Mit `IR_SCAN_BIAS_F` kann man versuchen, dies zu kompensieren. Zum Beispiel bewirkt ein Wert von `-0.1`, dass der Kopf kürzer (90%) in positiver und länger (110%) in negativer Richtung gedreht wird.  
    - `MIN_US_SERVO`, `MAX_US_SERVO` - Diese Werte hängen vom verwendeten Servo ab. Die Werte müssen so eingestellt werden, dass der Sensorarm bei `MIN_US_SERVO` in einem 45°-Winkel nach schräg oben bzw. bei `MAX_US_SERVO` 45° nach schräg unten zeigt.  
@@ -128,7 +130,7 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
    # ----------------------------------------------------------------------------
    ```
 
-3. Die Demo verwendet in den Standardeinstellungen kein WLAN. Man kann eine WLAN-Verbindung einfach aktivieren,
+4. Die Demo verwendet in den Standardeinstellungen kein WLAN. Man kann eine WLAN-Verbindung einfach aktivieren,
    indem man "wlan" zur Liste `MORE_DEVICES` in 
    [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) 
    hinzufügt (siehe oben). Wenn sich das HUZZAH32-Modul mit dem WLAN zu verbinden versucht, wird dies durch ein 
