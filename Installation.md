@@ -61,8 +61,6 @@ Um eine einfachere Syntax zu verwenden, kann man die Schnittstelle festlegen:
 
 Das `pymakr` Plugin macht aus [Atom](https://atom.io/) eine bequeme Entwicklungsumgebung für MicroPython auf dem ESP32. 
 
-> Hinweis: _Derzeit (Stand 23.7.2019) verträgt sich `pymakr` nicht mit der aktuellen Version von Atom (1.39 und höher); bis das Problem gelöst ist, kann man auf [v1.38](https://github.com/atom/atom/releases/tag/v1.38.2) ausweichen._ 
-
 ![](https://github.com/teuler/robotling/blob/master/pictures/Atom_w_pymakr_sm.png)  
 
 Man kann über eine USB-Verbindung via REPL mit dem ESP32 interagieren, Dateien und/oder ganze Verzeichnisse hochladen, und `.py` Skripte direkt ausführen. Dabei kann man genau definieren, welche Arten von Dateien hochgeladen werden.
