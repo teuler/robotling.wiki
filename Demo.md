@@ -4,7 +4,7 @@ Nachdem MicroPython auf dem HUZZAH32 installiert wurde, kann man die Demo-Softwa
 
 ### Vorbereiten, ...
 
-1. Zusätzlich zu den Dateien in `code/robotling` wird eine aktuelle Version der Treiberbibliothek [`robotling_lib`](https://github.com/teuler/robotling_lib) benötigt. Diese lädt man am einfachsten als .zip-Datei von der Repository-Seite und entpackt sie im Ordner `code/robotling` auf dem Entwicklungs-PC (-> `code/robotling/robotling_lib`). 
+1. **WICHTIG**: Zusätzlich zu den Dateien in `code/robotling` wird eine aktuelle Version der Treiberbibliothek [`robotling_lib`](https://github.com/teuler/robotling_lib) benötigt. Diese lädt man am einfachsten als .zip-Datei von der Repository-Seite und entpackt sie im Ordner `code/robotling` auf dem Entwicklungs-PC (-> `code/robotling/robotling_lib`). 
 
 2. Die Demo sollte mit allen Platinenversion funktionieren, empfohlen wird die Neuste. Die Version muss man der Demo mitteilen (in [`robotling_board_version.py`](https://github.com/teuler/robotling/blob/master/code/robotling/robotling_board_version.py)):
    ```
