@@ -15,7 +15,18 @@ In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotl
 
 Dieses Verhalten benötigt eine kleine Wärmebildkamera vom Typ AMG88xx (["GRID-Eye IR 8x8 thermal camera"](https://learn.adafruit.com/adafruit-amg8833-8x8-thermal-camera-sensor?view=all)), die z.B. bei Adafruit als Breakout verfügbar ist. Diese Kamera liefert 8x8 Pixel-Wärmebilder mit bis zu 10 Hz, wobei jeder Pixel einen Temperaturwert repräsentiert. Basierend auf einem Treiber von Adafruit, kann der Roboter diese Bilder auslesen und zur Navigation verwenden. 
 
-Da die Bildverarbeitung auf dem ESP32 unter Python zu langsam läuft, wurde der MicroPython-Firmware ein einfaches, in C geschriebenes Modul namens [`blob`](https://github.com/teuler/robotling/tree/master/code/modules/blob) hinzugefügt, das in einem Wärmebild "Objekte" erkennt und deren Position und Größe zurück liefert. Damit ist es dem Roboter möglich, die Kamera auf den größten "blob" im Blickfeld auszurichten. Dies ist im [Video](https://youtu.be/qpSQO51BuJs) zu sehen; die Kamera folgt der Bewegung des heißen Teebechers. Im Hintergrund wird das Wärmebild, dass der Roboter "sieht" angezeigt. Es wird gleichzeitig über [MQTT-Telemetrie](https://github.com/teuler/robotling/wiki/Telemetrie-%C3%BCber-das-MQTT-Protokoll) an den PC übermittelt; die Detektion der "blobs" läuft aber autonom auf dem ESP32.
+Die Bildverarbeitung auf dem ESP32 unter Python läuft langsam. Um zu demonstrieren, welche Möglichkeiten es gibt, dies zu beschleunigen, gibt es 3 Versionen des Codes zur Blob-Detektion: 
+
+- [`blob.py`](https://github.com/teuler/robotling_lib/blob/master/misc/blob.py) ist in Python geschrieben und benötigt keine Änderungen an der Firmware. Diese Version wird automatisch genommen, wenn [`ulab`](https://micropython-ulab.readthedocs.io/en/latest/ulab.html), eine an [`numpy`](https://numpy.org/) angelehnte Mathematik-Bibliothek für Array-Berechnungen unter MicroPython, nicht geladen werden kann.
+
+- [`blob_ulab.py`](https://github.com/teuler/robotling_lib/blob/master/misc/blob_ulab.py) ist ebenfalls in Python geschrieben, verwendet aber zur Beschleunigung der Berechnungen Funktionen aus `ulab` und benötigt damit eine [erweiterte Firmware](https://github.com/teuler/robotling/wiki/Adding-native-modules-to-MicroPython-(ESP32)#AddULab), in die `ulab` eingebunden wurde. 
+
+- [`blob_ulab2.py`](https://github.com/teuler/robotling_lib/blob/master/misc/blob_ulab.py) schleißlich verwendet spezielle, in C geschriebene Funktionen zum Filtern und zur Blob-Detektion, die in `ulab` eingebunden wurden (siehe [hier](https://github.com/teuler/robotling/tree/master/code/modules/blob_ulab)). 
+
+In allen drei Fällen werden in einem Wärmebild "Objekte" erkannt und deren Position und Größe zurück geliefert. Damit ist es dem Roboter möglich, die Kamera auf den größten "blob" im Blickfeld auszurichten. Dies ist im [Video](https://youtu.be/qpSQO51BuJs) zu sehen; die Kamera folgt der Bewegung des heißen Teebechers. Im Hintergrund wird das Wärmebild, dass der Roboter "sieht" angezeigt. Es wird gleichzeitig über [MQTT-Telemetrie](https://github.com/teuler/robotling/wiki/Telemetrie-%C3%BCber-das-MQTT-Protokoll) an den PC übermittelt; die Detektion der "blobs" läuft aber autonom auf dem ESP32.
+
+> Hinweis: _Es gibt sicherlich bessere Verfahren, Blobs zu detektieren und auch der Python bzw. C-Code ist nicht optimal. Hier geht es nur darum, welche Geschwindigkeitsvorteile man durch die verschiedenen Lösungen erreichen kann._
+
 
 Das momentan implementierte Verhalten besteht darin, dass der Roboter in regelmäßigen Abständen anhält, sich in Richtung der größten Wärmequelle ausrichtet und dann weiterläuft ([Video](https://youtu.be/tlYXab0FZrY)).
 
@@ -30,7 +41,9 @@ BLOB_ROUNDS      = const(30)   # In behavour, how many rounds to look for blobs
 BLOB_MIN_AREA    = const(5)    # # of pixels
 BLOB_MIN_PROB    = const(50)   # [%]
 BLOB_MIN_XY_OFFS = 0.1
-BLOB_FILTER      = const(0)    # 0=no filer (currenly only 0 valid)
+BLOB_FILTER      = [[0.0625,0.125,0.0625], # Gaussian smooth, None=disable filtering
+                    [0.125, 0.25, 0.125 ],
+                    [0.0625,0.125,0.0625]]
 BLOB_MIN_N_SD    = 0.5
 BLOB_TSF         = const(2)    # Turn speed factor, increase to follow faster
 BLOB_YSTEP       = const(4)    # maximal yaw step
