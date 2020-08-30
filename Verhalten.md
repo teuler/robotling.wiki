@@ -15,7 +15,7 @@ In der Konfigurationsdatei [`hexbug_config.py`](https://github.com/teuler/robotl
 
 Dieses Verhalten benötigt eine kleine Wärmebildkamera vom Typ AMG88xx (["GRID-Eye IR 8x8 thermal camera"](https://learn.adafruit.com/adafruit-amg8833-8x8-thermal-camera-sensor?view=all)), die z.B. bei Adafruit als Breakout verfügbar ist. Diese Kamera liefert 8x8 Pixel-Wärmebilder mit bis zu 10 Hz, wobei jeder Pixel einen Temperaturwert repräsentiert. Basierend auf einem Treiber von Adafruit, kann der Roboter diese Bilder auslesen und zur Navigation verwenden. 
 
-Die Bildverarbeitung auf dem ESP32 unter Python läuft langsam. Um zu demonstrieren, welche Möglichkeiten es gibt, dies zu beschleunigen, gibt es 3 Versionen des Codes zur Blob-Detektion: 
+Die Bildverarbeitung auf dem ESP32 unter Python läuft langsam. Um zu demonstrieren, welche Möglichkeiten es gibt, dies zu beschleunigen, gibt es drei Versionen des Codes zur Blob-Detektion: 
 
 - [`blob.py`](https://github.com/teuler/robotling_lib/blob/master/misc/blob.py) ist in Python geschrieben und benötigt keine Änderungen an der Firmware. Diese Version wird automatisch genommen, wenn [`ulab`](https://micropython-ulab.readthedocs.io/en/latest/ulab.html), eine an [`numpy`](https://numpy.org/) angelehnte Mathematik-Bibliothek für Array-Berechnungen unter MicroPython, nicht geladen werden kann.
 
