@@ -21,7 +21,7 @@ Die Bildverarbeitung auf dem ESP32 unter Python läuft langsam. Um zu demonstrie
 
 - [`blob_ulab.py`](https://github.com/teuler/robotling_lib/blob/master/misc/blob_ulab.py) ist ebenfalls in Python geschrieben, verwendet aber zur Beschleunigung der Berechnungen Funktionen aus `ulab` und benötigt damit eine [erweiterte Firmware](https://github.com/teuler/robotling/wiki/Adding-native-modules-to-MicroPython-(ESP32)#AddULab), in die `ulab` eingebunden wurde. 
 
-- [`blob_ulab2.py`](https://github.com/teuler/robotling_lib/blob/master/misc/blob_ulab.py) schleißlich verwendet spezielle, in C geschriebene Funktionen zum Filtern und zur Blob-Detektion, die in `ulab` eingebunden wurden (siehe [hier](https://github.com/teuler/robotling/tree/master/code/modules/blob_ulab)). 
+- [`blob_ulab2.py`](https://github.com/teuler/robotling_lib/blob/master/misc/blob_ulab2.py) schleißlich verwendet spezielle, in C geschriebene Funktionen zum Filtern und zur Blob-Detektion, die in `ulab` eingebunden wurden (siehe [hier](https://github.com/teuler/robotling/tree/master/code/modules/blob_ulab)). 
 
 In allen drei Fällen werden in einem Wärmebild "Objekte" erkannt und deren Position und Größe zurück geliefert. Damit ist es dem Roboter möglich, die Kamera auf den größten "blob" im Blickfeld auszurichten. Dies ist im [Video](https://youtu.be/qpSQO51BuJs) zu sehen; die Kamera folgt der Bewegung des heißen Teebechers. Im Hintergrund wird das Wärmebild, dass der Roboter "sieht" angezeigt. Es wird gleichzeitig über [MQTT-Telemetrie](https://github.com/teuler/robotling/wiki/Telemetrie-%C3%BCber-das-MQTT-Protokoll) an den PC übermittelt; die Detektion der "blobs" läuft aber autonom auf dem ESP32.
 
