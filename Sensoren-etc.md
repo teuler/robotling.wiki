@@ -13,7 +13,7 @@
 
 [<img align="right" src="https://cdn-learn.adafruit.com/assets/assets/000/043/014/medium640/temperature_AMG8833.jpg?1498492692" alt="Drawing" width="128"/>](https://cdn-learn.adafruit.com/assets/assets/000/043/014/medium640/temperature_AMG8833.jpg?1498492692)
 <a name="AMG88XX"></a> **AMG88XX** - ["GRID-Eye IR 8x8 thermal camera"](https://learn.adafruit.com/adafruit-amg8833-8x8-thermal-camera-sensor?view=all), eine kleine Wärmebildkamera mit 8x8 Pixeln, die als Breakout-Board von Adafruit erhältlich ist.
-- Zum Einbinden `"amg88xx"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) hinzufügen und z.B. mittels der Klasse `Camera` in [`camera_thermal.py`](https://github.com/teuler/robotling_lib/blob/master/sensors/camera_thermal.py) verwenden. Achtung: Die diese Klasse (aber nicht der AMG88XX-Treiber) benötigt das externe Modul [`blob`](https://github.com/teuler/robotling/tree/master/code/modules/blob) zur "Objekterkennung" in der MicroPython-Firmware.
+- Zum Einbinden `"amg88xx"` zur Liste `MORE_DEVICES` in [`hexbug_config.py`](https://github.com/teuler/robotling/blob/master/code/robotling/hexbug_config.py) hinzufügen und z.B. mittels der Klasse `Camera` in [`camera_thermal.py`](https://github.com/teuler/robotling_lib/blob/master/sensors/camera_thermal.py) verwenden. Achtung: Die diese Klasse (aber nicht der AMG88XX-Treiber) benötigt das externe Modul [`blob`](https://github.com/teuler/robotling_lib/blob/master/misc/blob.py) zur "Objekterkennung" in der MicroPython-Firmware.
 - Treiber: [`amg88xx.py`](https://github.com/teuler/robotling_lib/blob/master/driver/amg88xx.py)
 
 ### Distanzsensoren
