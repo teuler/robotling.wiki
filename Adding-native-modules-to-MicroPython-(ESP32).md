@@ -31,12 +31,15 @@ The following procedure was tested with a freshly installed Ubuntu 18.04 LTS run
        sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
        sudo apt-get install gawk gperf grep gettext python python-dev automake bison flex texinfo help2man libtool libtool-bin make   
        ```
-   3. It may be necessary to explicitely install a
-pip install 'pyparsing>=2.0.3,<2.4.0'
-sudo apt install python3-pip
-pip3 install 'pyparsing>=2.0.3,<2.4.0'
 
-   2. Download the toolchain
+   3. It may be necessary to explicitly install a specific version of `pyparsing` also for Python 3:
+      
+       ```  
+       sudo apt install python3-pip
+       pip3 install 'pyparsing>=2.0.3,<2.4.0'
+       ```
+
+   3. Download the toolchain
       ```
       mkdir ~/Downloads
       cd ~/Downloads
@@ -46,8 +49,13 @@ pip3 install 'pyparsing>=2.0.3,<2.4.0'
       tar -xzf ~/Downloads/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
       ```
    
-   3. Add path to toolchain `export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"` and `export PATH=$PATH:$HOME/esp/crosstool-NG/builds/xtensa-esp32-elf/bin` to the end of 
-      the `~/.profile` file.
+   3. Add the following paths to the end of the `~/.profile` file (e.g. using `nano ~/.profile`).
+      
+      ```
+      export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"
+      export PATH=$PATH:$HOME/esp/crosstool-NG/builds/xtensa-esp32-elf/bin`
+      ```
+
       > Important: _Log out and back in - restarting the shell does not activate the change._
 
 ### Get ESP32 specific API / libraries 
