@@ -41,7 +41,7 @@ Since the respective websites are not straight forward to follow, the following 
       tar -xzf ~/Downloads/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
       ```
    
-   3. Add path to toolchain `export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"` to the end of 
+   3. Add path to toolchain `export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"` and `export PATH=$PATH:$HOME/esp/crosstool-NG/builds/xtensa-esp32-elf/bin` to the end of 
       the `~/.profile` file.
       > Important: _Log out and back in - restarting the shell does not activate the change._
 
