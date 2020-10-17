@@ -30,6 +30,9 @@ Since the respective websites are not straight forward to follow, the following 
        sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
        sudo apt-get install gawk gperf grep gettext python python-dev automake bison flex texinfo help2man libtool libtool-bin make   
        ```
+pip install 'pyparsing>=2.0.3,<2.4.0'
+sudo apt install python3-pip
+pip3 install 'pyparsing>=2.0.3,<2.4.0'
 
    2. Download the toolchain
       ```
