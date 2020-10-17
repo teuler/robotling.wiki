@@ -25,33 +25,19 @@ Since the respective websites are not straight forward to follow, the following 
        sudo apt install make    
        ```
 
-       ```
-       mkdir esp
-       mkdir Downloads
-       cd ~/Downloads/
-       wget https://dl.espressif.com/dl/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
-       cd ~/esp/
-       tar -xzf ~/Downloads/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
-       export ESPIDF=$HOME/esp/esp-idf
-       mkdir -p $ESPIDF
-       cd $ESPIDF
-       git clone https://github.com/espressif/esp-idf.git $ESPIDF
-       ```
+
 
 
    1. Install the dependencies
 
-       ```
-       sudo pip install -r $ESPIDF/requirements.txt
-       ```
-
-       ```
+        ```
        sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
        sudo apt-get install gawk gperf grep gettext python python-dev automake bison flex texinfo help2man libtool libtool-bin make   
        ```
 
    2. Download the toolchain
       ```
+      mkdir ~/Downloads
       cd ~/Downloads
       wget https://dl.espressif.com/dl/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
       mkdir -p ~/esp
