@@ -155,32 +155,29 @@ make deploy
 
 ## <a name="AddULab"></a> Adding [ulab](https://micropython-ulab.readthedocs.io/en/latest/index.html) to the MicroPython firmware
 
-Make file for TinyPico:
-```
-ESPIDF = $(HOME)/esp/esp-idf
-BOARD = TINYPICO
-PORT = /dev/ttyUSB0
-FLASH_MODE = dio
-FLASH_SIZE = 4MB
-#CROSS_COMPILE = xtensa-esp32-elf-
+   1. Clone `ulab`:
 
-include Makefile
-```
+      ```
+      mkdir ~/modules
+      cd ~/modules
+      git clone https://github.com/v923z/micropython-ulab.git ulab   
+      ```
 
-Assuming that `ulab` is in `~/modules/`, compile using:
-```
-make -j 16 USER_C_MODULES=../../../modules/ulab CFLAGS_EXTRA=-DMODULE_ULAB_ENABLED=1 all
-```
+   2. OPTIONAL: To use double precision, change in file `mpconfigport.h` in folder `micropython/ports/esp32` the following line:
+      
+      ```
+      #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_FLOAT)
+      ```
+      to:
+      ```
+      #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_DOUBLE)
+      ```
 
-To use double precision, change in file `mpconfigport.h` in folder `micropython/ports/esp32` the following line:
-```
-#define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_FLOAT)
-```
-to:
-```
-#define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_DOUBLE)
-```
-
+   3. Assuming that `ulab` is in `~/modules/`, compile using:
+      
+      ```
+      make -j 16 USER_C_MODULES=../../../modules/ulab CFLAGS_EXTRA=-DMODULE_ULAB_ENABLED=1 all
+      ```
 
 ## <a name="NativeMpy"></a> Generating a .mpy MicroPython library from C code
 
