@@ -19,10 +19,6 @@ Since the respective websites are not straight forward to follow, the following 
        ```
        sudo apt-get update
        sudo apt-get upgrade
-       sudo apt-get python
-       curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-       sudo python get-pip.py                                     
-       sudo apt install make    
        ```
 
 
