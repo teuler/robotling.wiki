@@ -14,17 +14,18 @@ Since the respective websites are not straight forward to follow, the following 
 
 ## <a name="CompilingFirmware"></a> Compiling the MicroPython firmware
 
-### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
+### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html). 
 
+The following procedure was tested with a freshly installed Ubuntu 18.04 LTS running within the Windows 10 Linux subsystem. 
+
+   1. First update and upgrade your system   
+      
        ```
        sudo apt-get update
        sudo apt-get upgrade
        ```
 
-
-
-
-   1. Install the dependencies
+   2. Install the dependencies
 
         ```
        sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
