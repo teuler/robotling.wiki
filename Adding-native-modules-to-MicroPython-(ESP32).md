@@ -16,6 +16,29 @@ Since the respective websites are not straight forward to follow, the following 
 
 ### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
 
+       '''
+       sudo apt-get update
+       sudo apt-get upgrade
+       sudo apt-get python
+       curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+       sudo python get-pip.py                                     
+       sudo apt install make    
+       '''
+
+       '''
+       mkdir esp
+       mkdir Downloads
+       cd ~/Downloads/
+       wget https://dl.espressif.com/dl/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
+       cd ~/esp/
+       tar -xzf ~/Downloads/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
+       export ESPIDF=$HOME/esp/esp-idf
+       mkdir -p $ESPIDF
+       cd $ESPIDF
+       git clone https://github.com/espressif/esp-idf.git $ESPIDF
+   
+
+
    1. Install the dependencies
 
        ```
