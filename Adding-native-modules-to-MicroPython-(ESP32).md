@@ -16,16 +16,16 @@ Since the respective websites are not straight forward to follow, the following 
 
 ### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html).
 
-       '''
+       ```
        sudo apt-get update
        sudo apt-get upgrade
        sudo apt-get python
        curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
        sudo python get-pip.py                                     
        sudo apt install make    
-       '''
+       ```
 
-       '''
+       ```
        mkdir esp
        mkdir Downloads
        cd ~/Downloads/
@@ -36,10 +36,14 @@ Since the respective websites are not straight forward to follow, the following 
        mkdir -p $ESPIDF
        cd $ESPIDF
        git clone https://github.com/espressif/esp-idf.git $ESPIDF
-   
+       ```
 
 
    1. Install the dependencies
+
+       ```
+       sudo pip install -r $ESPIDF/requirements.txt
+       ```
 
        ```
        sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
