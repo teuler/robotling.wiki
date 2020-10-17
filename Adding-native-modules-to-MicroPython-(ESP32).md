@@ -53,7 +53,7 @@ The following procedure was tested with a freshly installed Ubuntu 18.04 LTS run
       
       ```
       export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"
-      export PATH=$PATH:$HOME/esp/crosstool-NG/builds/xtensa-esp32-elf/bin`
+      export PATH="$PATH:$HOME/esp/crosstool-NG/builds/xtensa-esp32-elf/bin"
       ```
 
       > Important: _Log out and back in - restarting the shell does not activate the change._
