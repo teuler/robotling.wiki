@@ -76,11 +76,11 @@ python -m pip install --user -r requirements.txt
       cd ~/micropython/ports/esp32
       make
       ```
-      Note down the hash (e.g. `6ccb4cf5b7d1fdddb8c2492f9cbc926abaf230df`) of the version 
+      Note down the hash (e.g. `9e70825d1e1cbf7988cf36981774300066580ea7`) of the version 
       required. Here, we stick with ESP-IDF 3.x for now. Now check out the respective version:
       ```
       cd ~/esp/esp-idf/
-      git checkout 6ccb4cf5b7d1fdddb8c2492f9cbc926abaf230df
+      git checkout 9e70825d1e1cbf7988cf36981774300066580ea7
       git submodule update --init --recursive
       ```
 
