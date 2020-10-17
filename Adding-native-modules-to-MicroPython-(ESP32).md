@@ -106,17 +106,19 @@ python -m pip install --user -r requirements.txt
       - `micropython-lib/umqtt.simple/umqtt/robust.py` -> `umqtt/simple.py` 
 
    5. Generate the following file as `makefile` in `micropython/ports/esp32` 
-      (this configuration is for the HUZZAH32):
+      (this configuration is for the HUZZAH32, assuming the device is connected under Windows to `COM3`):
       ```
       ESPIDF = $(HOME)/esp/esp-idf
       BOARD = GENERIC
-      PORT = /dev/ttyUSB0
+      PORT = /dev/ttyS3
+      BAUD = 460800
       FLASH_MODE = dio
       FLASH_SIZE = 4MB
       #CROSS_COMPILE = xtensa-esp32-elf-
 
       include Makefile
       ```
+      If the transmission fails, one can try a lower baud rate, such as `230400`.
 
    6. Allow user to access the HUZZAH32 via USB (replace `<username>`):
       ```
