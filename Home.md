@@ -24,6 +24,8 @@ In der [Make:](https://www.heise.de/make/) Ausgabe 02/2019 und 3/2019 wurden Mic
 [<img src="https://github.com/teuler/robotling/blob/master/pictures/Make_2_2019.png" alt="Drawing" width="232"/>](https://github.com/teuler/robotling/blob/master/pictures/Make_2_2019.png)
 [<img src="https://github.com/teuler/robotling/blob/master/pictures/Make_3_2019.png" alt="Drawing" width="232"/>](https://github.com/teuler/robotling/blob/master/pictures/Make_3_2019.png)
 [<img src="https://github.com/teuler/robotling/blob/master/pictures/Make_Sonderheft_Robotik-2019.png" alt="Drawing" width="232"/>](https://github.com/teuler/robotling/blob/master/pictures/Make_Sonderheft_Robotik-2019.png)
+[<img src="https://github.com/teuler/robotling/blob/master/pictures/Make_01_21.png" alt="Drawing" width="232"/>](https://github.com/teuler/robotling/blob/master/pictures/Make_01_21.png)
+
 
 _Cover-Fotos: Heise-Verlag. Zuständige Redakteurin: Helga Hansen._
 
