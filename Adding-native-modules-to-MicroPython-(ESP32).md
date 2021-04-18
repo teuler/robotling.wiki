@@ -1,18 +1,81 @@
-The following instructions were tested under Ubuntu 18.04 (64 bit) or 20.04 (64 bit), using these sources of information:
+The following instructions were tested under Ubuntu 20.04 (64 bit), using these sources of information:
 
 - [MicroPython port to the ESP32](https://github.com/micropython/micropython/tree/master/ports/esp32)
 - [Native machine code in .mpy files](https://docs.micropython.org/en/latest/develop/natmod.html)
 - [MicroPython external C modules](https://docs.micropython.org/en/latest/develop/cmodules.html)
+- [Building `ulab` for ESP32](https://github.com/v923z/micropython-ulab#esp32-based-boards)
 
-Since the respective websites are not straight forward to follow, the following step-by-step instruction summarizes the recipe that worked for me. This covers:
+> Note: _The details of the build process may change relatively quickly. The following recipies are also subject to change._
+
+- [Building MicroPython with `ulab` included](#AddULab)
 
 - [Compiling the MicroPython firmware](#CompilingFirmware)
 - [Adding own C code modules to the MicroPython firmware](#AddCCodeModules)
-- [Adding `ulab` to to MicroPython](#AddULab)
+- [Building MicroPython with `ulab` included](#AddULab)
 - [Generating a .mpy MicroPython library from C code ...](#NativeMpy)
+
+## <a name="AddULab"></a> Building MicroPython with [`ulab`](https://micropython-ulab.readthedocs.io/en/latest/index.html) included
+
+> Note: _With version 1.14, micropython switched to `cmake` on the ESP32 port, thus breaking compatibility with "standard" user modules. `ulab` can, however, still be compiled with release 1.14. The following describes how to do this._
+
+   1. First update and upgrade your system   
+      
+       ```
+       sudo apt-get update
+       sudo apt-get upgrade
+       ```
+
+   2. Currently, the easiest way to install the build chain for MicroPython and to include `ulab` is the script 
+      [`esp32.sh`](https://github.com/v923z/micropython-ulab/blob/master/build/esp32.sh) available from the `ulab` repository. 
+      Copy the script from the repository in to a file called `esp32.sh` and execute it:
+
+      ```
+      cd ~
+      bash ./esp32.sh
+      ```
+      This should successfully build the MicroPython firmware with `ulab` included.
+
+   The following steps modify the installation from 2., including `umqtt` and making it easier to re-build the firmware 
+   without always re-running the whole script.
+
+   3. ... 
+
+
+
+
+Clone `ulab`:
+
+      ```
+      mkdir ~/modules
+      cd ~/modules
+      git clone https://github.com/v923z/micropython-ulab.git ulab   
+      ```
+
+   2. OPTIONAL: To use double precision, change in file `mpconfigport.h` in folder `micropython/ports/esp32` the following line:
+      
+      ```
+      #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_FLOAT)
+      ```
+      to:
+      ```
+      #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_DOUBLE)
+      ```
+
+   3. Assuming that `ulab` is in `~/modules/`, compile using:
+      
+      ```
+      make -j 16 USER_C_MODULES=../../../modules/ulab CFLAGS_EXTRA=-DMODULE_ULAB_ENABLED=1 all
+
+
+
+
+
+
 
 
 ## <a name="CompilingFirmware"></a> Compiling the MicroPython firmware
+
+> Note: _The details of the build process may change relatively quickly. The following recipies are also subject to change._
 
 ### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html). 
 
