@@ -40,7 +40,7 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
    The following steps modify the installation from 2., including `umqtt` and making it easier to re-build the firmware 
    without always re-running the whole script. We assume here that `/micropython/` is located in the home folder (`~`).
 
-   3. Include the `umqtt` related modules:
+   1. Include the `umqtt` related modules:
 
       ```
       cd ~
@@ -50,14 +50,14 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       cp ~/micropython-lib/umqtt.simple/umqtt/simple.py ~/micropython/ports/esp32/modules/umqtt/simple.py
       ```
 
-   4. Add the following path to the end of the ~/.profile file (e.g. using `nano ~/.profile`)
+   2. Add the following path to the end of the ~/.profile file (e.g. using `nano ~/.profile`)
       ```
       export PATH="$HOME/micropython/esp32/esp-idf/xtensa-esp32-elf/bin:$PATH"
       ```
       > _Important: Under Windows 10, restart the Ubuntu/Linux subssystem to activate the change. 
       Under Ubuntu/Linux, restarting the shell is not sufficient, here log-out and -in again._
 
-   5. OPTIONAL: To use double precision, change in file `mpconfigport.h` in folder `micropython/ports/esp32` the following line:
+   3. OPTIONAL: To use double precision, change in file `mpconfigport.h` in folder `micropython/ports/esp32` the following line:
       ```
       #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_FLOAT)
       ```
@@ -66,7 +66,7 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_DOUBLE)
       ```
 
-   6. Generate the following file as `makefile` in `micropython/ports/esp32` 
+   4. Generate the following file as `makefile` in `micropython/ports/esp32` 
       (this configuration is for the HUZZAH32, assuming the device is connected under Windows to `COM4`):
       ```
       ESPIDF = $(HOME)/micropython/esp32/esp-idf
@@ -83,31 +83,29 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       In the Ubuntu/Linux subsystem, the transmission fails if the baud rate is too high. If `460800` does not work,
       try a lower baud rate, such as `230400`.
 
-   7. Allow user to access the HUZZAH32 via USB (replace `<username>`):
+   5. Allow user to access the HUZZAH32 via USB (replace `<username>`):
       ```
       sudo adduser <username> dialout
       ```
 
-### Build and deploy MicroPython
+   6. Build and deploy MicroPython
+      ```
+      cd ~/micropython/ports/esp32
+      make -j 8 submodules
+      make -j 8  
+      ```
+      > Note: _`-j 8` instructs to compiler to use up to 8 cores, which depending on the system, can accelerate the build process._
 
-```
-cd ~/micropython/ports/esp32
-make -j 8 submodules
-make -j 8  
-```
-> Note: _`-j 8` instructs to compiler to use up to 8 cores, which depending on the system, can accelerate the build process._
-
-The resulting firmware (`firmware.bin`) then resides in `micropython/ports/esp32/build-GENERIC/`. 
-To deploy it, run the following commands from the `esp32` folder:
-```
-make erase
-make deploy
-```
-
-To access it from the Windows host system:
-```
-explorer.exe .
-```
+   7. The resulting firmware (`firmware.bin`) then resides in `micropython/ports/esp32/build-GENERIC/`. 
+      To deploy it, run the following commands from the `esp32` folder:
+      ```
+      make erase
+      make deploy
+      ```
+      To access it from the Windows host system, run:
+      ```
+      explorer.exe .
+      ```
 
 ## <a name="AddCCodeModules"></a> Adding own C code modules to the MicroPython firmware
 
