@@ -8,10 +8,7 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
 > Note: _The details of the build process may change relatively quickly. The following recipies are also subject to change._
 
 - [Building MicroPython with `ulab` included](#AddULab)
-
-- [Compiling the MicroPython firmware](#CompilingFirmware)
 - [Adding own C code modules to the MicroPython firmware](#AddCCodeModules)
-- [Building MicroPython with `ulab` included](#AddULab)
 - [Generating a .mpy MicroPython library from C code ...](#NativeMpy)
 
 ## <a name="AddULab"></a> Building MicroPython with [`ulab`](https://micropython-ulab.readthedocs.io/en/latest/index.html) included
