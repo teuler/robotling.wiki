@@ -1,4 +1,4 @@
-The following instructions were tested under Ubuntu 18.04 (64 bit), using these sources of information:
+The following instructions were tested under Ubuntu 18.04 (64 bit) or 20.04 (64 bit), using these sources of information:
 
 - [MicroPython port to the ESP32](https://github.com/micropython/micropython/tree/master/ports/esp32)
 - [Native machine code in .mpy files](https://docs.micropython.org/en/latest/develop/natmod.html)
