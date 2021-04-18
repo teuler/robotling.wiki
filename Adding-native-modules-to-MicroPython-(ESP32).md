@@ -49,7 +49,8 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       ```
       export PATH="$HOME/micropython/esp32/esp-idf/xtensa-esp32-elf/bin:$PATH"
       ```
-      > _Important: Under Windows 10, restart the Ubuntu/Linux subssystem to activate the change. Under Ubuntu/Linux, log-out and -in._
+      > _Important: Under Windows 10, restart the Ubuntu/Linux subssystem to activate the change. 
+      Under Ubuntu/Linux, restarting the shell is not sufficient, here log-out and -in again._
 
 
 
