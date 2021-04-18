@@ -33,9 +33,23 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       This should successfully build the MicroPython firmware with `ulab` included.
 
    The following steps modify the installation from 2., including `umqtt` and making it easier to re-build the firmware 
-   without always re-running the whole script.
+   without always re-running the whole script. We assume here that `/micropython/` is located in the home folder (`~`).
 
-   3. ... 
+   3. Include the `umqtt` related modules:
+
+      ```
+      cd ~
+      git clone https://github.com/micropython/micropython-lib
+      mkdir ~/micropython/ports/esp32/modules/umqtt
+      cp ~/micropython-lib/umqtt.robust/umqtt/robust.py ~/micropython/ports/esp32/modules/umqtt/robust.py
+      cp ~/micropython-lib/umqtt.simple/umqtt/simple.py ~/micropython/ports/esp32/modules/umqtt/simple.py
+      ```
+
+   4. Add the following path to the end of the ~/.profile file (e.g. using `nano ~/.profile`)
+      ```
+      export PATH="$HOME/micropython/esp32/esp-idf/xtensa-esp32-elf/bin:$PATH"
+      ```
+
 
 
 
