@@ -49,7 +49,7 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       ```
       export PATH="$HOME/micropython/esp32/esp-idf/xtensa-esp32-elf/bin:$PATH"
       ```
-      > Important: Restarting the shell to activate the change._
+      > _Important: Restart the shell to activate the change._
 
 
 
