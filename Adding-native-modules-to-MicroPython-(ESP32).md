@@ -15,6 +15,8 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
 
 > Note: _With version 1.14, micropython switched to `cmake` on the ESP32 port, thus breaking compatibility with "standard" user modules. `ulab` can, however, still be compiled with release 1.14. The following describes how to do this._
 
+### Setting up the build chain
+
    1. First update and upgrade your system   
       
        ```
@@ -31,6 +33,9 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       bash ./esp32.sh
       ```
       This should successfully build the MicroPython firmware with `ulab` included.
+
+
+### Configure the build chain (`umqtt`, easy re-building etc.)
 
    The following steps modify the installation from 2., including `umqtt` and making it easier to re-build the firmware 
    without always re-running the whole script. We assume here that `/micropython/` is located in the home folder (`~`).
@@ -52,21 +57,7 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       > _Important: Under Windows 10, restart the Ubuntu/Linux subssystem to activate the change. 
       Under Ubuntu/Linux, restarting the shell is not sufficient, here log-out and -in again._
 
-
-
-
-
-
-Clone `ulab`:
-
-      ```
-      mkdir ~/modules
-      cd ~/modules
-      git clone https://github.com/v923z/micropython-ulab.git ulab   
-      ```
-
-   2. OPTIONAL: To use double precision, change in file `mpconfigport.h` in folder `micropython/ports/esp32` the following line:
-      
+   5. OPTIONAL: To use double precision, change in file `mpconfigport.h` in folder `micropython/ports/esp32` the following line:
       ```
       #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_FLOAT)
       ```
@@ -75,97 +66,46 @@ Clone `ulab`:
       #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_DOUBLE)
       ```
 
-   3. Assuming that `ulab` is in `~/modules/`, compile using:
-      
+   6. Generate the following file as `makefile` in `micropython/ports/esp32` 
+      (this configuration is for the HUZZAH32, assuming the device is connected under Windows to `COM4`):
       ```
-      make -j 16 USER_C_MODULES=../../../modules/ulab CFLAGS_EXTRA=-DMODULE_ULAB_ENABLED=1 all
-
-
-
-
-
-
-
-
-
-
-
-Get this version first; later the version required for the used MicroPython version will be checked out. Also, install some Python requirements.
-```
-cd ~/esp
-git clone -b v3.3.2 --recursive https://github.com/espressif/esp-idf.git
-cd esp-idf
-git submodule update --init --recursive
-python -m pip install --user -r requirements.txt
-```
-
-### Prepare to build MicroPython ...
-
-... largely following the [ESP32 port instructions](https://docs.micropython.org/en/latest/develop/natmod.html).
-
-   1. Clone MicroPython:
-      ```
-      cd ~
-      git clone https://github.com/micropython/micropython
-      git clone https://github.com/micropython/micropython-lib
-      ```
-
-   2. Determine ESP-IDF version required for MicroPython:
-      ```
-      cd ~/micropython/ports/esp32
-      make
-      ```
-      Note down the hash (e.g. `9e70825d1e1cbf7988cf36981774300066580ea7`) of the version 
-      required. Here, we stick with ESP-IDF 3.x for now. Now check out the respective version:
-      ```
-      cd ~/esp/esp-idf/
-      git checkout 9e70825d1e1cbf7988cf36981774300066580ea7
-      git submodule update --init --recursive
-      ```
-
-   3. Build the MicroPython cross-compiler:
-      ```
-      cd ~/micropython
-      make -C mpy-cross
-      git submodule init lib/berkeley-db-1.xx
-      git submodule update
-      ```
-  
-   4. Add the following folders and .py files to `micropython/ports/eps32/modules`:
-      - `micropython-lib/umqtt.robust/umqtt/robust.py` -> `umqtt/robust.py` 
-      - `micropython-lib/umqtt.simple/umqtt/robust.py` -> `umqtt/simple.py` 
-
-   5. Generate the following file as `makefile` in `micropython/ports/esp32` 
-      (this configuration is for the HUZZAH32, assuming the device is connected under Windows to `COM3`):
-      ```
-      ESPIDF = $(HOME)/esp/esp-idf
+      ESPIDF = $(HOME)/micropython/esp32/esp-idf
       BOARD = GENERIC
-      PORT = /dev/ttyS3
+      PORT = /dev/ttyS4
       BAUD = 460800
       FLASH_MODE = dio
       FLASH_SIZE = 4MB
       #CROSS_COMPILE = xtensa-esp32-elf-
+      USER_C_MODULES = $(HOME)/ulab
 
       include Makefile
       ```
-      If the transmission fails, one can try a lower baud rate, such as `230400`.
+      In the Ubuntu/Linux subsystem, the transmission fails if the baud rate is too high. If `460800` does not work,
+      try a lower baud rate, such as `230400`.
 
-   6. Allow user to access the HUZZAH32 via USB (replace `<username>`):
+   7. Allow user to access the HUZZAH32 via USB (replace `<username>`):
       ```
       sudo adduser <username> dialout
       ```
 
 ### Build and deploy MicroPython
+
 ```
 cd ~/micropython/ports/esp32
 make submodules
 make   
 ```
+
 The resulting firmware (`firmware.bin`) then resides in `micropython/ports/esp32/build-GENERIC/`. 
 To deploy it, run the following commands from the `esp32` folder:
 ```
 make erase
 make deploy
+```
+
+To access it from the Windows host system:
+```
+explorer.exe .
 ```
 
 ## <a name="AddCCodeModules"></a> Adding own C code modules to the MicroPython firmware
