@@ -49,7 +49,7 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       ```
       export PATH="$HOME/micropython/esp32/esp-idf/xtensa-esp32-elf/bin:$PATH"
       ```
-      > _Important: Restart the shell to activate the change._
+      > _Important: Under Windows 10, restart the Ubuntu/Linux subssystem to activate the change. Under Ubuntu/Linux, log-out and -in._
 
 
 
@@ -86,55 +86,8 @@ Clone `ulab`:
 
 
 
-## <a name="CompilingFirmware"></a> Compiling the MicroPython firmware
 
-> Note: _The details of the build process may change relatively quickly. The following recipies are also subject to change._
 
-### Set up the [ESP-IDF toolchain](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/linux-setup.html). 
-
-The following procedure was tested with a freshly installed Ubuntu 18.04 LTS running within the Windows 10 Linux subsystem. 
-
-   1. First update and upgrade your system   
-      
-       ```
-       sudo apt-get update
-       sudo apt-get upgrade
-       ```
-
-   2. Install the dependencies
-
-        ```
-       sudo apt-get install gcc git wget make libncurses-dev flex bison gperf python python-pip python-setuptools python-serial python-cryptography python-future python-pyparsing
-       sudo apt-get install gawk gperf grep gettext python python-dev automake bison flex texinfo help2man libtool libtool-bin make   
-       ```
-
-   3. It may be necessary to explicitly install a specific version of `pyparsing` also for Python 3:
-      
-       ```  
-       sudo apt install python3-pip
-       pip3 install 'pyparsing>=2.0.3,<2.4.0'
-       ```
-
-   3. Download the toolchain
-      ```
-      mkdir ~/Downloads
-      cd ~/Downloads
-      wget https://dl.espressif.com/dl/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
-      mkdir -p ~/esp
-      cd ~/esp
-      tar -xzf ~/Downloads/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz
-      ```
-   
-   3. Add the following paths to the end of the `~/.profile` file (e.g. using `nano ~/.profile`).
-      
-      ```
-      export PATH="$HOME/esp/xtensa-esp32-elf/bin:$PATH"
-      export PATH="$PATH:$HOME/esp/crosstool-NG/builds/xtensa-esp32-elf/bin"
-      ```
-
-      > Important: _Log out and back in - restarting the shell does not activate the change._
-
-### Get ESP32 specific API / libraries 
 
 Get this version first; later the version required for the used MicroPython version will be checked out. Also, install some Python requirements.
 ```
