@@ -92,9 +92,10 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
 
 ```
 cd ~/micropython/ports/esp32
-make submodules
-make   
+make -j 8 submodules
+make -j 8  
 ```
+> Note: _`-j 8` instructs to compiler to use up to 8 cores, which depending on the system, can accelerate the build process._
 
 The resulting firmware (`firmware.bin`) then resides in `micropython/ports/esp32/build-GENERIC/`. 
 To deploy it, run the following commands from the `esp32` folder:
@@ -110,8 +111,9 @@ explorer.exe .
 
 ## <a name="AddCCodeModules"></a> Adding own C code modules to the MicroPython firmware
 
-Follow the instructions in the official [documentation](https://docs.micropython.org/en/latest/develop/cmodules.html#). The prerequisite is, of course, that you were able to successfully build the firmware 
-without any additional modules first (see above). A couple of hints:
+> Note: _These instructions need to be updated._
+
+Follow the instructions in the official [documentation](https://docs.micropython.org/en/latest/develop/cmodules.html#). The prerequisite is, of course, that you were able to successfully build the firmware without any additional modules first (see above). A couple of hints:
 
 - If the build process does not throw any errors but the new module cannot be imported, delete the module's
   folder from `micropython/ports/esp32/build-GENERIC/` and start a clean built (`make clean`, and then the 
@@ -125,33 +127,9 @@ make erase
 make deploy
 ```
 
-## <a name="AddULab"></a> Adding [ulab](https://micropython-ulab.readthedocs.io/en/latest/index.html) to the MicroPython firmware
-
-   1. Clone `ulab`:
-
-      ```
-      mkdir ~/modules
-      cd ~/modules
-      git clone https://github.com/v923z/micropython-ulab.git ulab   
-      ```
-
-   2. OPTIONAL: To use double precision, change in file `mpconfigport.h` in folder `micropython/ports/esp32` the following line:
-      
-      ```
-      #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_FLOAT)
-      ```
-      to:
-      ```
-      #define MICROPY_FLOAT_IMPL    (MICROPY_FLOAT_IMPL_DOUBLE)
-      ```
-
-   3. Assuming that `ulab` is in `~/modules/`, compile using:
-      
-      ```
-      make -j 16 USER_C_MODULES=../../../modules/ulab CFLAGS_EXTRA=-DMODULE_ULAB_ENABLED=1 all
-      ```
-
 ## <a name="NativeMpy"></a> Generating a .mpy MicroPython library from C code
+
+> Note: _These instructions need to be updated._
 
 While this is a very elegant method for adding fast (e.g. C code), custom modules to MicroPython without having to compile an own firmware version, there are currently a number of [limitations](http://docs.micropython.org/en/latest/develop/natmod.html), in particular with respect to memory access. These need to be considered before deciding whether to add a module to the firmware (see above) or to generate a native .mpy file. For the latter, MicroPython contains a number of [examples](https://github.com/micropython/micropython/tree/master/examples/natmod) with increasing complexity that may serve as templates. 
 
