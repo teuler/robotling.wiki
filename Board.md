@@ -15,7 +15,7 @@
 
 ### Aktuelle Platine
 
-Die aktuelle Platine **v1.2**. In der oberen Abbildung sind Kompassmodul (CMPS12), HUZZAH32 und 5V-Step-Up-Spannungswandler sind noch nicht aufgesteckt.
+Die Platine **v1.2** wird gezeigt - die aktuelle Version v1.3 hat nur einen weiteren Jumper, siehe unten. In der oberen Abbildung sind Kompassmodul (CMPS12), HUZZAH32 und 5V-Step-Up-Spannungswandler sind noch nicht aufgesteckt.
 
 ![](https://github.com/teuler/robotling/blob/master/pictures/pic_board_1_2_a_sm.png) 
 
