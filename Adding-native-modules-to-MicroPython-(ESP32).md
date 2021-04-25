@@ -7,12 +7,12 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
 
 > Note: _The details of the build process may change relatively quickly. The following recipies are also subject to change._
 
-- [Building MicroPython with `ulab` included - up to v1.14](#AddULab)
-- [Building MicroPython with `ulab` included - v1.15 and higher](#AddULab115)
+- [Building MicroPython v1.14 with `ulab` included](#AddULab)
+- [Building MicroPython >=v1.15 with `ulab` included](#AddULab115)
 - [Adding own C code modules to the MicroPython firmware](#AddCCodeModules)
 - [Generating a .mpy MicroPython library from C code ...](#NativeMpy)
 
-## <a name="AddULab"></a> Building MicroPython 1.14 with [`ulab`](https://micropython-ulab.readthedocs.io/en/latest/index.html) included
+## <a name="AddULab"></a> Building MicroPython v1.14 with [`ulab`](https://micropython-ulab.readthedocs.io/en/latest/index.html) included
 
 > Note: _With version 1.14, micropython switched to `cmake` on the ESP32 port, thus breaking compatibility with "standard" user modules. `ulab` can, however, still be compiled with release 1.14. The following describes how to do this._
 
