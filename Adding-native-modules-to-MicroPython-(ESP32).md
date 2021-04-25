@@ -8,13 +8,13 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
 > Note: _The details of the build process may change relatively quickly. The following recipies are also subject to change._
 
 - [Building MicroPython v1.14 with `ulab` included](#AddULab)
-- [Building MicroPython >=v1.15 with `ulab` included](#AddULab115)
+- [Building MicroPython v1.15 and higher with `ulab` included](#AddULab115)
 - [Adding own C code modules to the MicroPython firmware](#AddCCodeModules)
 - [Generating a .mpy MicroPython library from C code ...](#NativeMpy)
 
 ## <a name="AddULab"></a> Building MicroPython v1.14 with [`ulab`](https://micropython-ulab.readthedocs.io/en/latest/index.html) included
 
-> Note: _With version 1.14, micropython switched to `cmake` on the ESP32 port, thus breaking compatibility with "standard" user modules. `ulab` can, however, still be compiled with release 1.14. The following describes how to do this._
+> Note: _With version 1.14, MicroPython switched to `cmake` on the ESP32 port, thus breaking compatibility with "standard" user modules. `ulab` can, however, still be compiled with release 1.14. The following describes how to do this._
 
 ### Setting up the build chain
 
@@ -108,7 +108,83 @@ The following instructions were tested under Ubuntu 20.04 (64 bit), using these 
       explorer.exe .
       ```
 
-## <a name="AddULab"></a> Building MicroPython >=1.15 with [`ulab`](https://micropython-ulab.readthedocs.io/en/latest/index.html) included
+## <a name="AddULab"></a> Building MicroPython v1.15 and higher with [`ulab`](https://micropython-ulab.readthedocs.io/en/latest/index.html) included
+
+The following procedure builds the MicroPython firmware for ESP32
+microcontrollers based on the latest version of MicroPython (currently 1.15)
+and includes `ulab`.
+
+It has been tested with Ubuntu 20.04 installed in the Linux subsystem of
+Windows 10 (64 bit).
+
+_Note: The only limitation I noticed is that deploying the firmware seems
+not to work with the standard baud rate `460800`, however, reducing this to
+`230400` works reliably (see below)._
+
+1.  The first part largely follows the [instructions for the ESP32](https://github.com/micropython/micropython/tree/master/ports/esp32#micropython-port-to-the-esp32) in the MicroPython repository.
+    ```
+    export BUILD_DIR=$(pwd)
+
+    git clone https://github.com/v923z/micropython-ulab.git ulab
+    git clone https://github.com/micropython/micropython.git
+
+    cd $BUILD_DIR/micropython/
+
+    git clone -b v4.0.2 --recursive https://github.com/espressif/esp-idf.git
+
+    cd esp-idf
+    ./install.sh    
+    . ./export.sh
+
+    cd $BUILD_DIR/micropython/
+    make -C mpy-cross
+    cd $BUILD_DIR/micropython/ports/esp32
+    make submodules
+    ```
+
+    Run `make` to check if the installation was successful.
+
+2.  In the following steps, we generate a configuration file and a script to    
+    facilitate re-building the firmware and to include `ulab`:
+
+    Still in `$BUILD_DIR/micropython/ports/esp32` create a `makefile` e.g.
+    using `nano makefile`:
+    ```
+    BOARD = GENERIC
+    PORT = /dev/ttyS4
+    BAUD = 460800
+    USER_C_MODULES = $(BUILD_DIR)/ulab/code/micropython.cmake
+
+    include Makefile
+    ```
+    `BOARD` selects the board type (e.g. `GENERIC` or `TINYPICO` etc.); `PORT`
+    needs to be changed according to COM port your board connects to (here,
+    e.g. COM4 under Windows). Now, MicroPython can be re-built with `ulab` and
+    deployed:
+    ```
+    make clean
+    make
+    make deploy
+    ```
+    If deploy fails, try changing the baud rate in `makefile` to `230400`.
+    This seems to be an issue when deploying from the Windows 10 Linux
+    subsystem.
+
+    The export of the esp-idf paths is here not permanent. To facilitate
+    re-building the firmware in a new session, the following script helps to
+    set the stage. In `$BUILD_DIR` create a file e.g. using `nano prep.sh`
+    containing:
+    ```
+    export BUILD_DIR=$(pwd)
+    cd $BUILD_DIR/micropython/esp-idf
+    source export.sh
+    cd $BUILD_DIR/micropython/ports/esp32
+    ```
+
+    When starting a new session, source `prep.sh` from your build folder
+    (`. prep.sh`), which will export the esp-idf paths and bring you to
+    directly to `$BUILD_DIR/micropython/ports/esp32`.
+
 
 
 ## <a name="AddCCodeModules"></a> Adding own C code modules to the MicroPython firmware
