@@ -171,7 +171,7 @@ _Note: The only limitation I noticed is that deploying the firmware seems not to
 
 ### TINYPICO
 
-When selecting `BOARD=TINYPICO", the firmware is built but deploy fails, because with ulab, the firmware is too large for the standard partition. To address this issue:
+When selecting `BOARD=TINYPICO`, the firmware is built but deploy fails, because with ulab, the firmware is too large for the standard partition. To address this issue:
 
 1. Add a new partition table file named `partitions_ulab.cvs` to `$BUILD_DIR/micropython/ports/esp32/`. It increases the size of the partition `factory` by 128 kB and decreases the size `vfs` by the same amount.
    ```
