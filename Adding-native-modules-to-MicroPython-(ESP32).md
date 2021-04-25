@@ -169,6 +169,30 @@ _Note: The only limitation I noticed is that deploying the firmware seems not to
 
     When starting a new session, source `prep.sh` from your build folder (`. prep.sh`), which will export the esp-idf paths and bring you directly to `$BUILD_DIR/micropython/ports/esp32`.
 
+### TINYPICO
+
+When selecting `BOARD=TINYPICO", the firmware is built but deploy fails, because with ulab, the firmware is too large for the standard partition. To address this issue:
+
+1. Add a new partition table file named `partitions_ulab.cvs` to `$BUILD_DIR/micropython/ports/esp32/`. It increases the size of the partition `factory` by 128 kB and decreases the size `vfs` by the same amount.
+   ```
+   # Notes: the offset of the partition table itself is set in
+   # $ESPIDF/components/partition_table/Kconfig.projbuild and the
+   # offset of the factory/ota_0 partition is set in makeimg.py
+   # Name,   Type, SubType, Offset,  Size, Flags
+   nvs,      data, nvs,     0x9000,  0x6000,
+   phy_init, data, phy,     0xf000,  0x1000,
+   factory,  app,  factory, 0x10000, 0x200000,
+   vfs,      data, fat,     0x220000, 0x180000,
+   ``` 
+
+2. Change `sdkconfig.board` in `$BUILD_DIR/micropython/ports/esp32/boards/TINYPICO` by adding following two lines:
+   ```
+   CONFIG_PARTITION_TABLE_CUSTOM=y
+   CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions_ulab.csv"
+   ```
+
+3. Finally, make sure that `makefile` in `$BUILD_DIR/micropython/ports/esp32/` contains the correct board type (`BOARD = TINYPICO`).
+
 
 ## <a name="AddCCodeModules"></a> Adding own C code modules to the MicroPython firmware
 
