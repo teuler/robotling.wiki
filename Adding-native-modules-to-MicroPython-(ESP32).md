@@ -126,7 +126,7 @@ _Note: The only limitation I noticed is that deploying the firmware seems not to
 
     cd $BUILD_DIR/micropython/
 
-    git clone -b v4.0.2 --recursive https://github.com/espressif/esp-idf.git
+    git clone -b v4.2.1 --recursive https://github.com/espressif/esp-idf.git
 
     cd esp-idf
     ./install.sh    
@@ -151,7 +151,7 @@ _Note: The only limitation I noticed is that deploying the firmware seems not to
 
     include Makefile
     ```
-    `BOARD` selects the board type (e.g. `GENERIC` or `TINYPICO` etc.); `PORT` needs to be changed according to COM port your board connects to (here, e.g. COM4 under Windows). Now, MicroPython can be re-built with `ulab` and deployed:
+    `BOARD` selects the board type (e.g. `GENERIC` or `UM_TINYPICO` etc.); `PORT` needs to be changed according to COM port your board connects to (here, e.g. COM4 under Windows). Now, MicroPython can be re-built with `ulab` and deployed:
     ```
     make clean
     make
@@ -171,7 +171,7 @@ _Note: The only limitation I noticed is that deploying the firmware seems not to
 
 ### TINYPICO
 
-When selecting `BOARD=TINYPICO`, the firmware is built but deploy fails, because with ulab, the firmware is too large for the standard partition. To address this issue:
+When selecting `BOARD=UM_TINYPICO`, the firmware is built but deploy fails, because with ulab, the firmware is too large for the standard partition. To address this issue:
 
 1. Add a new partition table file named `partitions_ulab.cvs` to `$BUILD_DIR/micropython/ports/esp32/`. It increases the size of the partition `factory` by 128 kB and decreases the size `vfs` by the same amount.
    ```
@@ -185,13 +185,13 @@ When selecting `BOARD=TINYPICO`, the firmware is built but deploy fails, because
    vfs,      data, fat,     0x220000, 0x180000,
    ``` 
 
-2. Change `sdkconfig.board` in `$BUILD_DIR/micropython/ports/esp32/boards/TINYPICO` by adding following two lines:
+2. Change `sdkconfig.board` in `$BUILD_DIR/micropython/ports/esp32/boards/UM_TINYPICO` by adding following two lines:
    ```
    CONFIG_PARTITION_TABLE_CUSTOM=y
    CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions_ulab.csv"
    ```
 
-3. Finally, make sure that `makefile` in `$BUILD_DIR/micropython/ports/esp32/` contains the correct board type (`BOARD = TINYPICO`).
+3. Finally, make sure that `makefile` in `$BUILD_DIR/micropython/ports/esp32/` contains the correct board type (`BOARD=UM_TINYPICO`).
 
 
 ## <a name="AddCCodeModules"></a> Adding own C code modules to the MicroPython firmware
